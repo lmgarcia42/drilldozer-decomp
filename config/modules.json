@@ -356,6 +356,32 @@
       ]
     },
     {
+      "name": "engine_1cf78",
+      "src": "src/engine_1cf78.c",
+      "start": "0x0801CF78",
+      "end": "0x0801D174",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_1d174",
+      "src": "src/engine_1d174.c",
+      "start": "0x0801D174",
+      "end": "0x0801D460",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_1e004",
       "src": "src/engine_1e004.c",
       "start": "0x0801E004",
@@ -1291,6 +1317,19 @@
       "src": "src/engine_7bad4.c",
       "start": "0x0807BAD4",
       "end": "0x0807CC54",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7cc54",
+      "src": "src/engine_7cc54.c",
+      "start": "0x0807CC54",
+      "end": "0x0807DF58",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",

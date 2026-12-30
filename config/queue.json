@@ -249,9 +249,25 @@
       "name": "engine_1cf78",
       "src": "src/engine_1cf78.c",
       "start": "0x0801CF78",
+      "end": "0x0801D174",
+      "status": "done",
+      "notes": "Flying enemy shot, use-trigger object, default enemy class callbacks (17 functions, 508 B, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_1d174",
+      "src": "src/engine_1d174.c",
+      "start": "0x0801D174",
+      "end": "0x0801D460",
+      "status": "done",
+      "notes": "Drilled-block list and breakable-block lookup (10 functions, 748 B, 1 FAKEMATCH: r0 pin in Sub_0801D364)"
+    },
+    {
+      "name": "engine_1d460",
+      "src": "src/engine_1d460.c",
+      "start": "0x0801D460",
       "end": "0x0801E004",
       "status": "next",
-      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+      "notes": "Rest of the gap (2,980 B); starts with palette helpers and a gauge/colour fade; split as needed"
     },
     {
       "name": "engine_18e94",

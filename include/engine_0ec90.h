@@ -7,15 +7,10 @@
 #include "game_state.h"
 #include "player_ctrl.h"
 #include "engine_22050.h"
+#include "engine_1d174.h"
 
 // Linked-layer clearing, breakable-block rect sweep, breakable-block object
 // spawning, and per-hit block durability dispatch.
-
-struct BlockBreakInfo
-{
-    /* 0x0 */ u16 position;
-    /* 0x2 */ u8 unk2[10];
-};
 
 struct BreakBlockTiles
 {

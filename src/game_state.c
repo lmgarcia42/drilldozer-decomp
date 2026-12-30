@@ -2,6 +2,7 @@
 #include "dma_heap.h"
 #include "math_rng.h"
 #include "sprite_core.h"
+#include "engine_1d174.h"
 
 extern struct GameState gGameState;             // 0x020345C8
 extern u8 gDebugMap;                            // 0x0203472C
@@ -122,8 +123,6 @@ void Sub_0801B6A8(void);
 void Sub_0801B6D4(void);
 void Sub_0801B700(struct GameState *gs);
 void Sub_0801C158(void);
-void Sub_0801D174(void);
-void Sub_0801D24C(struct GameState *gs);
 void Sub_08020814(struct GameState *gs);
 void Sub_08021B98(struct GameState *gs);
 void Sub_0802A180(void);

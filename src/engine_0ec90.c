@@ -10,10 +10,6 @@ extern void Sub_0800F1CC(struct Room *room, u32 position, const struct MapRect *
 extern s32 Sub_0800F27C(struct Room *room, s16 x, s16 y, u8 damage, u16 *outPosition);
 extern void Sub_080117FC(struct Room *room, u32 events);
 extern struct Enemy *Sub_0801B298(struct Room *room, u32 typeId, u32 param, s16 x, s16 y);
-extern s32 Sub_0801D1A0(struct Room *room, struct BlockBreakInfo *info, u32 a, u32 b);
-extern void Sub_0801D1E4(struct BlockBreakInfo *info);
-extern bool32 Sub_0801D2C0(struct BlockBreakInfo *info, u32 gear, s8 dir);
-extern s32 Sub_0801D364(struct MapLayer *layer, s16 x, s16 y, struct BlockBreakInfo *info);
 extern void Sub_0801D888(u16 position, s16 x, s16 y, u16 oldDurability, u16 newDurability, u16 maxDurability);
 extern void Sub_0802AF60(struct Room *room);
 extern void Sub_0802AF8C(struct Room *room);
@@ -86,7 +82,7 @@ void Sub_0800ECE8(struct Room *room, const struct MapRect *rect, u8 dir)
                 continue;
 
             a = Sub_0801D364(room->layer, x, y, &info);
-            b = Sub_0801D1A0(room, &info, 0, 0);
+            b = Sub_0801D1A0((struct GameState *)room, &info, 0, 0);
             if (a != 0 && b != 0)
             {
                 if (Sub_0801D2C0(&info, Sub_0800B468((struct GameState *)room), (s8)dir) == TRUE)
@@ -112,7 +108,7 @@ void Sub_0800ECE8(struct Room *room, const struct MapRect *rect, u8 dir)
                 }
                 else
                 {
-                    Sub_0800F1CC(room, info.position, rect, (s8)dir);
+                    Sub_0800F1CC(room, info.positions[0], rect, (s8)dir);
                 }
             }
             else if (a == 0)
@@ -142,7 +138,7 @@ void Sub_0800ECE8(struct Room *room, const struct MapRect *rect, u8 dir)
             else
             {
                 if (Sub_0801D2C0(&info, Sub_0800B468((struct GameState *)room), (s8)dir) == TRUE
-                 || Sub_080165BC(MapBlock_GetId(info.position)) == TRUE)
+                 || Sub_080165BC(MapBlock_GetId(info.positions[0])) == TRUE)
                     Sub_080117FC(room, 1);
                 else
                     Sub_080117FC(room, 64);

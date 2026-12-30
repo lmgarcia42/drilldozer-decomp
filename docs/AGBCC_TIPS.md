@@ -13,3 +13,5 @@
 4. **Type-based aliasing (`-O2`):** `agbcc` reorders loads/stores across distinct pointer types. Use exact `vu8`/`vu16`/`vu32` for MMIO & shared ISR globals.
 5. **Time-box rule:** Max 6 edit/build cycles per stubborn function. If still mismatched, log address + diff summary to `docs/BLOCKERS.md` and move to the next module so token burn stays bounded.
 6. **ROM reloads a halfword your build reuses across a loop back-edge:** give the two reads different widths, e.g. assign one to an `s32` local (`(objType = obj->type) == type`), so gcse cannot merge them (`Sub_08011D74`).
+7. **A call result compared twice against the same big constant:** if your build compares the second result with the first one's register, reuse one variable for both results (`index = A(); if (index == X) { index = B(); ...`) (`Sub_0801D1A0`).
+8. **Loop body blocks laid out in the wrong order around `return i`:** invert the test (`if (a != b) { cleanup; return NONE; } return i;`) (`Sub_0801D2E0`).
