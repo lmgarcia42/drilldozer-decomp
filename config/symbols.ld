@@ -130,3 +130,25 @@ PROVIDE(gMPlayTable               = 0x0850797C);
 PROVIDE(gSongTable                = 0x085079B8);
 PROVIDE(gNumMusicPlayers          = 5);
 PROVIDE(gMaxLines                 = 0);
+
+/* sprite_core */
+PROVIDE(gSpriteObjs             = 0x02021848);
+PROVIDE(gSpriteSortKeys         = 0x020230C8);
+PROVIDE(gSpriteTileBitmap       = 0x020231C8);
+PROVIDE(gSpriteTileCopies       = 0x02023248);
+PROVIDE(gSpriteAffineStates     = 0x02023848);
+PROVIDE(gSpriteTileCopyCount    = 0x020239C8);
+PROVIDE(gSpriteCameraX          = 0x020239CC);
+PROVIDE(gSpriteCameraY          = 0x020239CE);
+PROVIDE(gSpriteTileBase         = 0x020239D0);
+PROVIDE(gSpriteTileTags         = 0x03000A38);
+PROVIDE(gSpriteMatrixMask       = 0x03000D38);
+PROVIDE(gAnimCmdStartFuncs       = 0x080FAED8);
+PROVIDE(gAnimCmdEndFuncs         = 0x080FAEE4);
+PROVIDE(gAnimOffsetCmdStartFuncs = 0x080FAEF0);
+PROVIDE(gAnimOffsetCmdEndFuncs   = 0x080FAEFC);
+PROVIDE(gSpriteOffsetFuncs       = 0x080FAF08);
+PROVIDE(gAffineCmdFuncs          = 0x080FAF14);
+PROVIDE(gSpriteCenters           = 0x080FAFD8);
+PROVIDE(gSpriteShapeTileCounts   = 0x080FB008);
+PROVIDE(gSpriteShapeTable        = 0x080FB020);

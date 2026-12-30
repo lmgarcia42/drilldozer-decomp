@@ -93,18 +93,6 @@
 .global ObjAffineSet
 .thumb_set ObjAffineSet, 0x080F8714
 
-.global Sub_080065D0
-.thumb_set Sub_080065D0, 0x080065D0
-
-.global Sub_080066B8
-.thumb_set Sub_080066B8, 0x080066B8
-
-.global Sub_08006724
-.thumb_set Sub_08006724, 0x08006724
-
-.global Sub_0800686C
-.thumb_set Sub_0800686C, 0x0800686C
-
 .global LZ77UnCompWram
 .thumb_set LZ77UnCompWram, 0x080F8710
 

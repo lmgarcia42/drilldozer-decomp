@@ -88,6 +88,19 @@
       ]
     },
     {
+      "name": "sprite_core",
+      "src": "src/sprite_core.c",
+      "start": "0x08005610",
+      "end": "0x08006BF4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
