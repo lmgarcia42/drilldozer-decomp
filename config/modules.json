@@ -101,6 +101,19 @@
       ]
     },
     {
+      "name": "map_layer",
+      "src": "src/map_layer.c",
+      "start": "0x08006C48",
+      "end": "0x0800896C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",

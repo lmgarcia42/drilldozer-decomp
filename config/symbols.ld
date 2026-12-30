@@ -162,3 +162,16 @@ PROVIDE(gRingFxGfx               = 0x0844CB30);
 PROVIDE(gGbpLogoPalette          = 0x0844D4B8);
 PROVIDE(gGbpLogoTiles            = 0x0844D6B8);
 PROVIDE(gGbpLogoTilemap          = 0x084516B8);
+
+/* map_layer */
+PROVIDE(gTilemapBuffers         = 0x020239D8);
+PROVIDE(gUnk_020239D4           = 0x020239D4);
+PROVIDE(gMapLayers              = 0x020259D8);
+PROVIDE(gMapScrollTiles         = 0x02025AE8);
+PROVIDE(gMapBlockBuffers        = 0x02025B68);
+PROVIDE(gMapBlocks              = 0x02030B30);
+PROVIDE(gUnk_080FF02C           = 0x080FF02C);
+PROVIDE(gBlockDurability        = 0x08101E9C);
+PROVIDE(gMapTable               = 0x0821B314);
+PROVIDE(gBgHofsRegs             = 0x08221208);
+PROVIDE(gBgVofsRegs             = 0x0822120C);

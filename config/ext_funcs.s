@@ -167,3 +167,52 @@
 
 .global Sub_0807EA20
 .thumb_set Sub_0807EA20, 0x0807EA20
+
+/* map_layer */
+.global Sub_0807E508
+.thumb_set Sub_0807E508, 0x0807E508
+
+.global Sub_08011728
+.thumb_set Sub_08011728, 0x08011728
+
+.global Sub_0800FC14
+.thumb_set Sub_0800FC14, 0x0800FC14
+
+.global Sub_0800CB9C
+.thumb_set Sub_0800CB9C, 0x0800CB9C
+
+.global Sub_0800B254
+.thumb_set Sub_0800B254, 0x0800B254
+
+.global Sub_0800B260
+.thumb_set Sub_0800B260, 0x0800B260
+
+.global Sub_080117D4
+.thumb_set Sub_080117D4, 0x080117D4
+
+.global Sub_080117E8
+.thumb_set Sub_080117E8, 0x080117E8
+
+.global Sub_0800E14C
+.thumb_set Sub_0800E14C, 0x0800E14C
+
+.global Sub_0800E17C
+.thumb_set Sub_0800E17C, 0x0800E17C
+
+.global Sub_08010B58
+.thumb_set Sub_08010B58, 0x08010B58
+
+.global Sub_08012BAC
+.thumb_set Sub_08012BAC, 0x08012BAC
+
+.global Sub_08015D54
+.thumb_set Sub_08015D54, 0x08015D54
+
+.global Sub_08018E94
+.thumb_set Sub_08018E94, 0x08018E94
+
+.global Mod
+.thumb_set Mod, 0x080F8708
+
+.global memset
+.thumb_set memset, 0x080FAAC8
