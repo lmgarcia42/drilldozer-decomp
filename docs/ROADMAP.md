@@ -14,7 +14,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `input_replay` (`0x080C1F44–0x080C204C`, 264 B) — RLE demo/attract-mode input stream decoder
 - [x] `main_core` (`0x0800024C–0x08000508`, 700 B) — `AgbMain`, VBlank frame sync, IRQ init & callbacks
 - [ ] `dma_gfx` (`0x08000700–0x08001500`) — DMA3 transfer queue & display register sync
-- [ ] `rumble_mgr` (`0x080C31FC–0x080C376C`, 1,392 B) — High-level rumble pattern & haptic effect manager (`init` + `ctrl` matched: 656 B; `update` 736 B remaining)
+- [x] `rumble_mgr` (`0x080C31FC–0x080C376C`, 1,392 B) — High-level rumble pattern & 3-gear drill haptic manager (10 funcs, 100% natural C)
 - [ ] `sram_save` (`0x080F8964–0x080F8DE4`) — Nintendo SRAM library (`-O1`)
 - [ ] `m4a_audio` (`0x080F6E60–0x080F86F0`) — Nintendo MusicPlayer2000 C layer
 

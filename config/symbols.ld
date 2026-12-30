@@ -33,3 +33,6 @@ PROVIDE(gColdBootFlag      = 0x0203FFFC);
 
 PROVIDE(gIntrMainRom       = 0x0800010C);
 PROVIDE(gIntrTableRom      = 0x080FAB1C);
+PROVIDE(gDrillRumbleBase   = 0x08451BC0);
+PROVIDE(gDrillRumbleAmp    = 0x08451BC3);
+PROVIDE(gDrillRumbleFreq   = 0x08451BC6);

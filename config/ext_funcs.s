@@ -104,3 +104,30 @@
 
 .global Sub_080A234C
 .thumb_set Sub_080A234C, 0x080A234C
+
+.global Sin
+.thumb_set Sin, 0x080050F4
+
+.global Sub_0800B234
+.thumb_set Sub_0800B234, 0x0800B234
+
+.global Sub_0800B554
+.thumb_set Sub_0800B554, 0x0800B554
+
+.global Sub_08011934
+.thumb_set Sub_08011934, 0x08011934
+
+.global Sub_08011978
+.thumb_set Sub_08011978, 0x08011978
+
+.global Player_GetDrillGear
+.thumb_set Player_GetDrillGear, 0x080177F0
+
+.global Sub_080305D0
+.thumb_set Sub_080305D0, 0x080305D0
+
+.global Sub_080660D8
+.thumb_set Sub_080660D8, 0x080660D8
+
+.global GbpRumble_GetStatus
+.thumb_set GbpRumble_GetStatus, 0x080C2D80

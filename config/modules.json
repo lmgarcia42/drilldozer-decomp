@@ -38,22 +38,9 @@
       ]
     },
     {
-      "name": "rumble_mgr_init",
-      "src": "src/rumble_mgr_init.c",
+      "name": "rumble_mgr",
+      "src": "src/rumble_mgr.c",
       "start": "0x080C31FC",
-      "end": "0x080C32B4",
-      "cflags": [
-        "-mthumb-interwork",
-        "-Wimplicit",
-        "-Wparentheses",
-        "-O2",
-        "-fhex-asm"
-      ]
-    },
-    {
-      "name": "rumble_mgr_ctrl",
-      "src": "src/rumble_mgr_ctrl.c",
-      "start": "0x080C3594",
       "end": "0x080C376C",
       "cflags": [
         "-mthumb-interwork",
