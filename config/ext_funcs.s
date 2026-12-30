@@ -3,6 +3,15 @@
 .global _call_via_r0
 .thumb_set _call_via_r0, 0x080F8FB4
 
+.global _call_via_r2
+.thumb_set _call_via_r2, 0x080F8FBC
+
+.global _call_via_r3
+.thumb_set _call_via_r3, 0x080F8FC0
+
+.global _call_via_r5
+.thumb_set _call_via_r5, 0x080F8FC8
+
 .global CpuSet
 .thumb_set CpuSet, 0x080F86FC
 

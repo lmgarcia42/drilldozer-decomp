@@ -93,6 +93,19 @@ def check_module_diff(mod, built_rom_path, baserom_path):
         built = f.read(end - start)
 
     if orig == built:
+        if "rodata_start" in mod and "rodata_end" in mod:
+            r_start = int(mod["rodata_start"], 16) - ROM_BASE
+            r_end = int(mod["rodata_end"], 16) - ROM_BASE
+            with open(baserom_path, "rb") as f:
+                f.seek(r_start)
+                r_orig = f.read(r_end - r_start)
+            with open(built_rom_path, "rb") as f:
+                f.seek(r_start)
+                r_built = f.read(r_end - r_start)
+            if r_orig != r_built:
+                rdiffs = sum(1 for a, b in zip(r_orig, r_built) if a != b)
+                print(f"[DIFF ] {mod['name']}.rodata ({mod['rodata_start']}..{mod['rodata_end']}): {rdiffs}/{len(r_orig)} bytes differ")
+                return False
         print(f"[MATCH] {mod['name']} ({mod['start']}..{mod['end']}, {len(orig)} bytes identical!)")
         return True
 
@@ -137,24 +150,40 @@ def main():
 
     # Generate untouched binary slice assembly + linker script
     os.makedirs("build", exist_ok=True)
+    placements = []
+    total_c_bytes = 0
+    for m in modules:
+        m_start = int(m["start"], 16) - ROM_BASE
+        m_end = int(m["end"], 16) - ROM_BASE
+        o_posix = obj_map[m["name"]].replace("\\", "/")
+        total_c_bytes += (m_end - m_start)
+        if ("rodata_start" in m) != ("rodata_end" in m):
+            sys.exit(f"ERROR: Module '{m['name']}' must specify both rodata_start and rodata_end.")
+        if "rodata_start" in m and "rodata_end" in m:
+            r_start = int(m["rodata_start"], 16) - ROM_BASE
+            r_end = int(m["rodata_end"], 16) - ROM_BASE
+            placements.append((m_start, m_end, f"        {o_posix}(.text);"))
+            placements.append((r_start, r_end, f"        {o_posix}(.rodata);"))
+        else:
+            placements.append((m_start, m_end, f"        {o_posix}(.text .rodata);"))
+
+    placements.sort(key=lambda p: p[0])
+
     slice_asm = []
     ld_sections = []
     cursor = 0
     slice_idx = 0
-    total_c_bytes = 0
 
-    for m in modules:
-        m_start = int(m["start"], 16) - ROM_BASE
-        m_end = int(m["end"], 16) - ROM_BASE
-        if m_start > cursor:
+    for p_start, p_end, ld_line in placements:
+        if p_start < cursor:
+            sys.exit(f"ERROR: Overlapping placement at 0x{ROM_BASE + p_start:08X} (cursor 0x{ROM_BASE + cursor:08X})")
+        if p_start > cursor:
             sec = f".rom_slice_{slice_idx}"
-            slice_asm.append(f'.section {sec}, "ax"\n.incbin "baserom.gba", 0x{cursor:X}, 0x{m_start - cursor:X}\n')
+            slice_asm.append(f'.section {sec}, "ax"\n.incbin "baserom.gba", 0x{cursor:X}, 0x{p_start - cursor:X}\n')
             ld_sections.append(f"        build/slices.o({sec});")
             slice_idx += 1
-        o_posix = obj_map[m["name"]].replace("\\", "/")
-        ld_sections.append(f"        {o_posix}(.text .rodata);")
-        cursor = m_end
-        total_c_bytes += (m_end - m_start)
+        ld_sections.append(ld_line)
+        cursor = p_end
 
     if cursor < rom_size:
         sec = f".rom_slice_{slice_idx}"

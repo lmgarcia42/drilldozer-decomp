@@ -54,6 +54,7 @@ typedef u32 bool32;
 #define REG_KEYINPUT (*(vu16 *)(REG_BASE + 0x130))
 #define REG_IE       (*(vu16 *)(REG_BASE + 0x200))
 #define REG_IF       (*(vu16 *)(REG_BASE + 0x202))
+#define REG_WAITCNT  (*(vu16 *)(REG_BASE + 0x204))
 #define REG_IME      (*(vu16 *)(REG_BASE + 0x208))
 
 #endif // GUARD_GLOBAL_H

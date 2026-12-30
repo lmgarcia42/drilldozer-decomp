@@ -46,19 +46,27 @@
       "notes": "Complete 10-function haptic/drill-gear rumble manager (1,392 B, 100% natural C, 0 FAKEMATCH)"
     },
     {
+      "name": "agb_flash",
+      "src": "src/agb_flash.c",
+      "start": "0x080F8750",
+      "end": "0x080F8C50",
+      "status": "done",
+      "notes": "Complete 15-function Nintendo AGB Flash library (1,280 B .text + 112 B .rodata at 0x0864B6B8..0x0864B728, -O1, 0 FAKEMATCH)"
+    },
+    {
       "name": "sram_lib",
       "src": "src/sram.c",
-      "start": "0x080F8964",
+      "start": "0x080F8C50",
       "end": "0x080F8DE4",
-      "status": "next",
-      "notes": "Nintendo AGB SRAM library (likely -O1; contiguous right before src/rumble.c!)"
+      "status": "done",
+      "notes": "Complete 6-function Nintendo AGB SRAM library (404 B .text + 28 B .rodata SRAM_V113 at 0x0864B728..0x0864B744, -O1, 0 FAKEMATCH)"
     },
     {
       "name": "dma_core",
       "src": "src/dma.c",
       "start": "0x08000700",
       "end": "0x08001400",
-      "status": "queued",
+      "status": "next",
       "notes": "DMA3 transfer queue and VBlank graphics sync"
     }
   ]

@@ -15,7 +15,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `main_core` (`0x0800024C–0x08000508`, 700 B) — `AgbMain`, VBlank frame sync, IRQ init & callbacks
 - [ ] `dma_gfx` (`0x08000700–0x08001500`) — DMA3 transfer queue & display register sync
 - [x] `rumble_mgr` (`0x080C31FC–0x080C376C`, 1,392 B) — High-level rumble pattern & 3-gear drill haptic manager (10 funcs, 100% natural C)
-- [ ] `sram_save` (`0x080F8964–0x080F8DE4`) — Nintendo SRAM library (`-O1`)
+- [x] `agb_flash` + `sram_lib` (`0x080F8750–0x080F8DE4`, 1,684 B + 140 B `.rodata`) — Nintendo AGB Flash & SRAM libraries (`-O1`, 21 funcs, 0 FAKEMATCH)
 - [ ] `m4a_audio` (`0x080F6E60–0x080F86F0`) — Nintendo MusicPlayer2000 C layer
 
 ### Milestone 2 — Gameplay Core (Jill & the Red Dozer)

@@ -51,6 +51,36 @@
       ]
     },
     {
+      "name": "agb_flash",
+      "src": "src/agb_flash.c",
+      "start": "0x080F8750",
+      "end": "0x080F8C50",
+      "rodata_start": "0x0864B6B8",
+      "rodata_end": "0x0864B728",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O1",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "sram_lib",
+      "src": "src/sram.c",
+      "start": "0x080F8C50",
+      "end": "0x080F8DE4",
+      "rodata_start": "0x0864B728",
+      "rodata_end": "0x0864B744",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O1",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "rumble",
       "src": "src/rumble.c",
       "start": "0x080F8DE4",
