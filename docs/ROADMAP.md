@@ -12,7 +12,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `rumble` (`0x080F8DE4–0x080F8FB4`, 464 B) — Cartridge GPIO rumble + thermal PWM driver
 - [x] `input` (`0x08002C80–0x08002DA0`, 288 B) — `REG_KEYINPUT` polling, edge/repeat, replay hooks
 - [x] `input_replay` (`0x080C1F44–0x080C204C`, 264 B) — RLE demo/attract-mode input stream decoder
-- [ ] `main_core` (`0x0800024C–0x08000500`) — `AgbMain`, VBlank wait, IRQ dispatcher
+- [x] `main_core` (`0x0800024C–0x08000508`, 700 B) — `AgbMain`, VBlank frame sync, IRQ init & callbacks
 - [ ] `dma_gfx` (`0x08000700–0x08001500`) — DMA3 transfer queue & display register sync
 - [ ] `rumble_mgr` (`0x080C3200–0x080C3800`) — High-level rumble pattern & haptic effect manager
 - [ ] `sram_save` (`0x080F8964–0x080F8DE4`) — Nintendo SRAM library (`-O1`)

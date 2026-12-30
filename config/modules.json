@@ -13,6 +13,12 @@
   ],
   "modules": [
     {
+      "name": "main_core",
+      "src": "src/main.c",
+      "start": "0x0800024C",
+      "end": "0x08000508"
+    },
+    {
       "name": "input",
       "src": "src/input.c",
       "start": "0x08002C80",

@@ -33,17 +33,17 @@
       "name": "main_core",
       "src": "src/main.c",
       "start": "0x0800024C",
-      "end": "0x08000500",
-      "status": "next",
-      "notes": "AgbMain, main frame loop, VBlank & IRQ setup (calls Input_Init at 0x080002A0 and Input_Update at 0x08000300)"
+      "end": "0x08000508",
+      "status": "done",
+      "notes": "AgbMain, main frame loop, VBlank sync & IRQ init/callbacks (12 functions, 700 B)"
     },
     {
       "name": "rumble_mgr",
       "src": "src/rumble_mgr.c",
-      "start": "0x080C3200",
+      "start": "0x080C31FC",
       "end": "0x080C3740",
-      "status": "queued",
-      "notes": "High-level haptic/rumble pattern manager (calls Rumble_Init at 0x080C3234 & Rumble_Start x5)"
+      "status": "next",
+      "notes": "High-level haptic/rumble pattern manager (calls Rumble_Init(3) at 0x080C3234 & Rumble_Start x5; routes to Game Boy Player Serial IRQ when gBootCheckResult & 1)"
     },
     {
       "name": "dma_core",
