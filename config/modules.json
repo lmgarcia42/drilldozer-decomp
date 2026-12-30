@@ -315,6 +315,19 @@
       ]
     },
     {
+      "name": "engine_1a004",
+      "src": "src/engine_1a004.c",
+      "start": "0x0801A004",
+      "end": "0x0801CF78",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_1e004",
       "src": "src/engine_1e004.c",
       "start": "0x0801E004",
@@ -347,6 +360,19 @@
       "src": "src/engine_22050.c",
       "start": "0x08022050",
       "end": "0x080242E0",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_2704c",
+      "src": "src/engine_2704c.c",
+      "start": "0x0802704C",
+      "end": "0x0802A568",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",

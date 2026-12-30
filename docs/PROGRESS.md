@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 07:03
+- **Updated:** 2026-12-30 07:12
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **170,332 / 1,026,256 bytes (16.597%)** across **41** clean subsystem module(s)
+- **Matched Code:** **196,076 / 1,026,256 bytes (19.106%)** across **43** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -29,9 +29,11 @@
 | `engine_11338` | `src/engine_11338.c` | `0x08011338..0x08011704` | 972 | MATCH |
 | `engine_12000` | `src/engine_12000.c` | `0x08012008..0x08016034` | 16,428 | MATCH |
 | `player_ctrl` | `src/player_ctrl.c` | `0x08016034..0x08018E94` | 11,872 | MATCH |
+| `engine_1a004` | `src/engine_1a004.c` | `0x0801A004..0x0801CF78` | 12,148 | MATCH |
 | `engine_1e004` | `src/engine_1e004.c` | `0x0801E004..0x08020700` | 9,980 | MATCH |
 | `player_sprites` | `src/player_sprites.c` | `0x08020700..0x08021B98` | 5,272 | MATCH |
 | `engine_22050` | `src/engine_22050.c` | `0x08022050..0x080242E0` | 8,848 | MATCH |
+| `engine_2704c` | `src/engine_2704c.c` | `0x0802704C..0x0802A568` | 13,596 | MATCH |
 | `save` | `src/save.c` | `0x0802C010..0x0802C860` | 2,128 | MATCH |
 | `menu` | `src/menu.c` | `0x0802C860..0x0802E3AC` | 6,988 | MATCH |
 | `player_move` | `src/player_move.c` | `0x0802E3AC..0x08030684` | 8,920 | MATCH |
