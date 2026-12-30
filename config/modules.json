@@ -1,0 +1,48 @@
+{
+  "rom_sha1": "c1058cc2482b91204100cc8515da99aeb06773f5",
+  "rom_size": 8388608,
+  "code_start": "0x0800024C",
+  "code_end": "0x080FAB1C",
+  "default_cflags": [
+    "-mthumb-interwork",
+    "-Wimplicit",
+    "-Wparentheses",
+    "-O2",
+    "-fhex-asm",
+    "-fprologue-bugfix"
+  ],
+  "modules": [
+    {
+      "name": "input",
+      "src": "src/input.c",
+      "start": "0x08002C80",
+      "end": "0x08002DA0"
+    },
+    {
+      "name": "input_replay",
+      "src": "src/input_replay.c",
+      "start": "0x080C1F44",
+      "end": "0x080C204C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "rumble",
+      "src": "src/rumble.c",
+      "start": "0x080F8DE4",
+      "end": "0x080F8FB4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Multi-Model Handoff Snapshot (Gemini Neon <-> Claude Opus 5.6)
+
+> **Read this file FIRST on any fresh session or model switch.** Keep it under ~50 lines so prompt-cache overhead stays minimal.
+
+## 1. Project Identity & Hard Gate
+- **Repo:** `drilldozer-decomp/` (Clean-slate matching GBA decomp of *Drill Dozer* USA `V49E`)
+- **ROM:** `baserom.gba` (local only, `.gitignore`d), `8,388,608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`
+- **Compiler:** `tools/agbcc.exe` + `C:\devkitPro\devkitARM\bin\arm-none-eabi-*`
+- **Hard Verification Gate:** Every change MUST pass `python tools/build_rom.py` (`[OK] MATCH: All 8388608 bytes are 100% identical to baserom.gba!`).
+
+## 2. Multi-Model Orchestration & Failover Protocol
+This project runs across **two frontier providers** in T3 Code:
+- **Primary Builder / Fast Iteration:** `antigravity` / `gemini-4-neon` (Gemini Neon)
+- **Cross-Model Verifier / Hard-Function Specialist / Failover:** `claudeAgent` / `claude-opus-5-6` (Claude Opus 5.6)
+- **Bidirectional Failover Rule:**
+  - If **Gemini Neon** hits quota/rate limits, **Claude Opus 5.6** takes over the hourly sprint directly by reading this file + `config/queue.json` + `docs/AGBCC_TIPS.md` + `docs/PROGRESS.md`.
+  - If **Claude Opus 5.6** hits quota/rate limits, **Gemini Neon** takes over identically.
+- **Cross-Model Validation Rule:** After landing new matched subsystem(s), delegate a concise independent verification/review task to the *other* model (Opus 5.6 when Neon builds, or Neon when Opus builds) to:
+  1. Re-run `python tools/build_rom.py` and verify 100% byte-identical SHA-1.
+  2. Audit struct cleanliness (no stub soup / conflicting view structs), `config/ext_funcs.s` `.thumb_set` hygiene, and `.gitignore` safety.
+  3. Catch any missed compiler-flag optimizations or edge cases.
+
+## 3. Token & Cache Optimization Rules
+1. **Fresh session per hourly sprint** (`freshSession: true`) — never accumulate multi-hour 150K+ context threads.
+2. **Read minimally:** Only load `docs/HANDOFF.md`, `config/queue.json`, `docs/AGBCC_TIPS.md`, relevant `include/*.h`, and the single target ASM slice (`python tools/check_match.py --asm START END`).
+3. **Zero-token local flag sweep FIRST:** Run `python tools/test_flags.py <module>` before rewriting C to find the right `agbcc` flag flavor.
+4. **Strict time-box:** Max **6 edit/compile attempts** per stubborn function. If still mismatched, log address + diff into `docs/BLOCKERS.md` and advance to the next function/module.
+
+## 4. Exact 3-Command Sprint Loop
+```powershell
+python tools/check_match.py --asm <START> <END>   # Inspect target Thumb asm
+python tools/test_flags.py <module>               # Zero-token agbcc flag sweep
+python tools/build_rom.py                         # Full 8MB SHA-1 gate + updates docs/PROGRESS.md
+```
+
+## 5. Current State & Next Up
+- **Check `docs/PROGRESS.md`** for exact matched byte counts and **`config/queue.json`** for the next `"status": "next"` or `"queued"` subsystem.
+- **Active Blockers:** None (check `docs/BLOCKERS.md` if created). Find non-natural matches with `grep -rn FAKEMATCH src`.
+- **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
+- **Adding a module:** add `name/src/start/end` (plus `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.
+- **Interrupted `test_flags.py`:** it rewrites `config/modules.json` while running; if killed, check that module's `cflags`.
+- **Local-only files (gitignored):** `baserom.gba`, `tools/agbcc.exe`, `tools/agbcc/`. A fresh clone or worktree lacks them: copy them over, or rebuild agbcc with `tools/build_agbcc.bat`.
+- **Git:** check `git status` first. As of 2026-12-29 there are no commits, so all work exists only in this working tree.

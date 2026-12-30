@@ -1,0 +1,65 @@
+{
+  "policy": {
+    "max_attempts_per_function": 6,
+    "target_bytes_per_hourly_sprint": "300-1500",
+    "always_run_build_rom_gate": true
+  },
+  "queue": [
+    {
+      "name": "rumble",
+      "src": "src/rumble.c",
+      "start": "0x080F8DE4",
+      "end": "0x080F8FB4",
+      "status": "done",
+      "notes": "Complete 8-function GPIO rumble & thermal PWM driver"
+    },
+    {
+      "name": "input",
+      "src": "src/input.c",
+      "start": "0x08002C80",
+      "end": "0x08002DA0",
+      "status": "done",
+      "notes": "Complete 6-function REG_KEYINPUT + repeat + replay hook driver"
+    },
+    {
+      "name": "input_replay",
+      "src": "src/input_replay.c",
+      "start": "0x080C1F44",
+      "end": "0x080C204C",
+      "status": "done",
+      "notes": "Complete 5-function RLE input replay stream decoder; ReadToken has one FAKEMATCH (r1 pin)"
+    },
+    {
+      "name": "main_core",
+      "src": "src/main.c",
+      "start": "0x0800024C",
+      "end": "0x08000500",
+      "status": "next",
+      "notes": "AgbMain, main frame loop, VBlank & IRQ setup (calls Input_Init at 0x080002A0 and Input_Update at 0x08000300)"
+    },
+    {
+      "name": "rumble_mgr",
+      "src": "src/rumble_mgr.c",
+      "start": "0x080C3200",
+      "end": "0x080C3740",
+      "status": "queued",
+      "notes": "High-level haptic/rumble pattern manager (calls Rumble_Init at 0x080C3234 & Rumble_Start x5)"
+    },
+    {
+      "name": "dma_core",
+      "src": "src/dma.c",
+      "start": "0x08000700",
+      "end": "0x08001400",
+      "status": "queued",
+      "notes": "DMA3 transfer queue and VBlank graphics sync"
+    },
+    {
+      "name": "sram_lib",
+      "src": "src/sram.c",
+      "start": "0x080F8964",
+      "end": "0x080F8DE4",
+      "status": "queued",
+      "notes": "Nintendo AGB SRAM library (likely -O1)"
+    }
+  ]
+}

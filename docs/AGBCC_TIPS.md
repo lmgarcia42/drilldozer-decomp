@@ -1,0 +1,14 @@
+# Compact agbcc Matching Tips (Static Reference — Keep Concise for Prompt Cache)
+
+1. **Test compiler flags FIRST (0 LLM tokens):** Run `python tools/test_flags.py <module>` before rewriting C.
+   - Default Drill Dozer flags: `-mthumb-interwork -Wimplicit -Wparentheses -O2 -fhex-asm -fprologue-bugfix`
+   - Leaf keeps `push {lr}` or different epilogue (`pop {r0}; bx r0`): drop `-fprologue-bugfix` (e.g. `src/rumble.c`).
+   - Nintendo libraries (SRAM, audio helpers): often `-O1`.
+2. **External Thumb functions:** Always declare in `config/ext_funcs.s` with `.thumb_set Name, 0x08XXXXXX` (never `--defsym` or `symbols.ld` for functions, or GNU ld inserts an ARM veneer).
+3. **Register/operand swaps:**
+   - `cmp r0, r2` vs `cmp r2, r0`: flip `a == b` to `b == a`.
+   - Extra `lsls rX, rX, #24; lsrs rX, rX, #24` on param: widen `u8`/`u16` parameter to `u32` (or `s32`).
+   - Register shifted up by 1 across a block: check if `r0` is still live for a later function call!
+   - `r0`/`r1` swapped in `cmp x, BIG_CONST`: the short-lived constant is allocated first and takes `r0`. Rewriting temps did not help in `InputReplay_ReadToken`; last resort is `register u32 c asm("r1")`, tagged `// FAKEMATCH`.
+4. **Type-based aliasing (`-O2`):** `agbcc` reorders loads/stores across distinct pointer types. Use exact `vu8`/`vu16`/`vu32` for MMIO & shared ISR globals.
+5. **Time-box rule:** Max 6 edit/build cycles per stubborn function. If still mismatched, log address + diff summary to `docs/BLOCKERS.md` and move to the next module so token burn stays bounded.

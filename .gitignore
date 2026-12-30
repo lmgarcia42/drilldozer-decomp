@@ -1,0 +1,20 @@
+# Never commit copyrighted ROMs or compiled binaries
+baserom.gba
+*.gba
+*.elf
+*.map
+*.o
+*.d
+
+# Build & local toolchain outputs
+build/
+tools/agbcc/
+tools/objdiff*
+*.exe
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
