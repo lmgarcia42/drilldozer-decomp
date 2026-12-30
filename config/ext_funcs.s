@@ -36,8 +36,6 @@
 .global Sub_080A2364
 .thumb_set Sub_080A2364, 0x080A2364
 
-.global Sub_080486D8
-.thumb_set Sub_080486D8, 0x080486D8
 
 .global Sub_080A234C
 .thumb_set Sub_080A234C, 0x080A234C
@@ -108,8 +106,6 @@
 .global VBlankIntrWait
 .thumb_set VBlankIntrWait, 0x080F8748
 
-.global Sub_08049680
-.thumb_set Sub_08049680, 0x08049680
 
 .global Sub_0807E46C
 .thumb_set Sub_0807E46C, 0x0807E46C
@@ -358,23 +354,11 @@
 
 
 
-.global Sub_08048450
-.thumb_set Sub_08048450, 0x08048450
 
-.global Sub_08048AD8
-.thumb_set Sub_08048AD8, 0x08048AD8
 
-.global Sub_0804955C
-.thumb_set Sub_0804955C, 0x0804955C
 
-.global Sub_0804957C
-.thumb_set Sub_0804957C, 0x0804957C
 
-.global Sub_080495A4
-.thumb_set Sub_080495A4, 0x080495A4
 
-.global Sub_0804D450
-.thumb_set Sub_0804D450, 0x0804D450
 
 .global Sub_0805A330
 .thumb_set Sub_0805A330, 0x0805A330
@@ -613,23 +597,11 @@
 
 
 
-.global Sub_080481F0
-.thumb_set Sub_080481F0, 0x080481F0
 
-.global Sub_08048248
-.thumb_set Sub_08048248, 0x08048248
 
-.global Sub_08048278
-.thumb_set Sub_08048278, 0x08048278
 
-.global Sub_08048390
-.thumb_set Sub_08048390, 0x08048390
 
-.global Sub_08048684
-.thumb_set Sub_08048684, 0x08048684
 
-.global Sub_0804B118
-.thumb_set Sub_0804B118, 0x0804B118
 
 .global Sub_080673E0
 .thumb_set Sub_080673E0, 0x080673E0
@@ -908,20 +880,6 @@
 .thumb_set Sub_0802B660, 0x0802B660
 .global Sub_0802B668
 .thumb_set Sub_0802B668, 0x0802B668
-.global Sub_0804A710
-.thumb_set Sub_0804A710, 0x0804A710
-.global Sub_0804A780
-.thumb_set Sub_0804A780, 0x0804A780
-.global Sub_0804A7D0
-.thumb_set Sub_0804A7D0, 0x0804A7D0
-.global Sub_0804A894
-.thumb_set Sub_0804A894, 0x0804A894
-.global Sub_0804A934
-.thumb_set Sub_0804A934, 0x0804A934
-.global Sub_0804A9F8
-.thumb_set Sub_0804A9F8, 0x0804A9F8
-.global Sub_0804AFE4
-.thumb_set Sub_0804AFE4, 0x0804AFE4
 .global Sub_0806F72C
 .thumb_set Sub_0806F72C, 0x0806F72C
 .global Sub_080AD5EC
@@ -940,8 +898,6 @@
 .thumb_set Sub_080A2358, 0x080A2358
 
 /* Merged from w22b (0x0803C004..0x08042018) */
-.global Sub_0804CEDC
-.thumb_set Sub_0804CEDC, 0x0804CEDC
 .global Sub_0807DA84
 .thumb_set Sub_0807DA84, 0x0807DA84
 .global Sub_0807DC90
@@ -964,8 +920,6 @@
 .thumb_set Sub_080B2B0C, 0x080B2B0C
 .global Sub_0802B5F8
 .thumb_set Sub_0802B5F8, 0x0802B5F8
-.global Sub_08048A94
-.thumb_set Sub_08048A94, 0x08048A94
 .global Sub_080561FC
 .thumb_set Sub_080561FC, 0x080561FC
 .global Sub_0807DA10
@@ -1006,14 +960,6 @@
 .thumb_set Sub_0802B7E4, 0x0802B7E4
 .global Sub_0802B7F4
 .thumb_set Sub_0802B7F4, 0x0802B7F4
-.global Sub_0804804C
-.thumb_set Sub_0804804C, 0x0804804C
-.global Sub_080480C4
-.thumb_set Sub_080480C4, 0x080480C4
-.global Sub_08048134
-.thumb_set Sub_08048134, 0x08048134
-.global Sub_08048B48
-.thumb_set Sub_08048B48, 0x08048B48
 .global Sub_08062284
 .thumb_set Sub_08062284, 0x08062284
 .global Sub_08066150
@@ -1116,3 +1062,67 @@
 .thumb_set Sub_080F1F00, 0x080F1F00
 .global Sub_080F3CE4
 .thumb_set Sub_080F3CE4, 0x080F3CE4
+
+/* Merged from w24 (0x0804804C..0x0804E038) */
+.global Sqrt
+.thumb_set Sqrt, 0x080F8744
+.global ArcTan2
+.thumb_set ArcTan2, 0x080F86F0
+.global __floatsisf
+.thumb_set __floatsisf, 0x080FA8EC
+.global __fixsfsi
+.thumb_set __fixsfsi, 0x080FA94C
+.global __addsf3
+.thumb_set __addsf3, 0x080FA380
+.global __subsf3
+.thumb_set __subsf3, 0x080FA3AC
+.global __mulsf3
+.thumb_set __mulsf3, 0x080FA3E0
+.global __divsf3
+.thumb_set __divsf3, 0x080FA544
+.global __gtsf2
+.thumb_set __gtsf2, 0x080FA7CC
+.global __gesf2
+.thumb_set __gesf2, 0x080FA814
+.global __lesf2
+.thumb_set __lesf2, 0x080FA8A4
+.global __muldi3
+.thumb_set __muldi3, 0x080F918C
+.global __fixunssfsi
+.thumb_set __fixunssfsi, 0x080F9088
+.global Sub_0807E694
+.thumb_set Sub_0807E694, 0x0807E694
+.global Sub_0802B6B4
+.thumb_set Sub_0802B6B4, 0x0802B6B4
+.global Sub_0804E038
+.thumb_set Sub_0804E038, 0x0804E038
+.global Sub_0804E0F8
+.thumb_set Sub_0804E0F8, 0x0804E0F8
+.global Sub_0804E130
+.thumb_set Sub_0804E130, 0x0804E130
+.global Sub_0804E19C
+.thumb_set Sub_0804E19C, 0x0804E19C
+.global Sub_0804E220
+.thumb_set Sub_0804E220, 0x0804E220
+.global Sub_0804E2A0
+.thumb_set Sub_0804E2A0, 0x0804E2A0
+.global Sub_0804FF84
+.thumb_set Sub_0804FF84, 0x0804FF84
+.global Sub_08050058
+.thumb_set Sub_08050058, 0x08050058
+.global Sub_0805007C
+.thumb_set Sub_0805007C, 0x0805007C
+.global Sub_0806C470
+.thumb_set Sub_0806C470, 0x0806C470
+.global Sub_0806C4D4
+.thumb_set Sub_0806C4D4, 0x0806C4D4
+.global Sub_0806C550
+.thumb_set Sub_0806C550, 0x0806C550
+.global Sub_0806C5CC
+.thumb_set Sub_0806C5CC, 0x0806C5CC
+.global Sub_0806C61C
+.thumb_set Sub_0806C61C, 0x0806C61C
+.global Sub_08073F30
+.thumb_set Sub_08073F30, 0x08073F30
+.global Sub_0807CC74
+.thumb_set Sub_0807CC74, 0x0807CC74

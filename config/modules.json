@@ -683,6 +683,97 @@
       ]
     },
     {
+      "name": "engine_4804c",
+      "src": "src/engine_4804c.c",
+      "start": "0x0804804C",
+      "end": "0x08049710",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_49710",
+      "src": "src/engine_49710.c",
+      "start": "0x08049710",
+      "end": "0x0804A710",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_4a710",
+      "src": "src/engine_4a710.c",
+      "start": "0x0804A710",
+      "end": "0x0804AFF4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_4aff4",
+      "src": "src/engine_4aff4.c",
+      "start": "0x0804AFF4",
+      "end": "0x0804BB78",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_4bb78",
+      "src": "src/engine_4bb78.c",
+      "start": "0x0804BB78",
+      "end": "0x0804CEDC",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_4cedc",
+      "src": "src/engine_4cedc.c",
+      "start": "0x0804CEDC",
+      "end": "0x0804D450",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_4d450",
+      "src": "src/engine_4d450.c",
+      "start": "0x0804D450",
+      "end": "0x0804E038",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
