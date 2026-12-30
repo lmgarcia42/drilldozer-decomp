@@ -34,9 +34,9 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `361,248 / 1,026,256` bytes (`35.201%`) across 77 modules (`docs/PROGRESS.md` is authoritative).
+- **Progress:** `362,368 / 1,026,256` bytes (`35.310%`) across 78 modules (`docs/PROGRESS.md` is authoritative).
 - **Claude is currently driving** (Gemini quota out until ~13:27 EST 2026-12-30). Parallel workers own `0x080560B0..0x0806C144` in sandboxes `build/w26..w29`; do NOT touch their `src/engine_5*`/`engine_6*` files from the hourly sprint.
-- **In progress:** `engine_11ba8` (`0x08011BA8..0x08012008`, 1,120 B): WIP C in `src/`, config + `engine_12000.h` patch parked in `build/w30/`, not registered on `main` until it matches.
+- **Hourly sprint next:** `engine_21b98` (`0x08021B98..0x08022050`, 1,208 B), then the other gaps in `config/queue.json`. `engine_11ba8` is done.
 - **Next parallel block:** `0x0806C144+`. Merge finished sandboxes with `python build/merge_w.py w26 ...` (local helper), then run the full gate.
 - **Active Blockers:** `map_break_blocks` (`0x0800896C..0x08008DFC`, 2 funcs, 1,168 B) and `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 1 func, 180 B — `r5`/`r6` regalloc diff); see `docs/BLOCKERS.md`. Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.

@@ -234,8 +234,56 @@
       "src": "src/engine_11ba8.c",
       "start": "0x08011BA8",
       "end": "0x08012008",
+      "status": "done",
+      "notes": "Player settle task, room object queries/flags, object table accessors (19 functions, 1,120 B, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_21b98",
+      "src": "src/engine_21b98.c",
+      "start": "0x08021B98",
+      "end": "0x08022050",
       "status": "next",
-      "notes": "Final contiguous slice before engine_12000 (1,120 B; confirm boundaries with --asm)"
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+    },
+    {
+      "name": "engine_1cf78",
+      "src": "src/engine_1cf78.c",
+      "start": "0x0801CF78",
+      "end": "0x0801E004",
+      "status": "queued",
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+    },
+    {
+      "name": "engine_18e94",
+      "src": "src/engine_18e94.c",
+      "start": "0x08018E94",
+      "end": "0x0801A004",
+      "status": "queued",
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+    },
+    {
+      "name": "engine_2a568",
+      "src": "src/engine_2a568.c",
+      "start": "0x0802A568",
+      "end": "0x0802C010",
+      "status": "queued",
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+    },
+    {
+      "name": "engine_34480",
+      "src": "src/engine_34480.c",
+      "start": "0x08034480",
+      "end": "0x08036008",
+      "status": "queued",
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+    },
+    {
+      "name": "engine_242e0",
+      "src": "src/engine_242e0.c",
+      "start": "0x080242E0",
+      "end": "0x0802704C",
+      "status": "queued",
+      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
     }
   ]
 }

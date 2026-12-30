@@ -300,6 +300,21 @@
       ]
     },
     {
+      "name": "engine_11ba8",
+      "src": "src/engine_11ba8.c",
+      "start": "0x08011BA8",
+      "end": "0x08012008",
+      "rodata_start": "0x08227318",
+      "rodata_end": "0x08227320",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_12000",
       "src": "src/engine_12000.c",
       "start": "0x08012008",

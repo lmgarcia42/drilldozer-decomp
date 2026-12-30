@@ -59,7 +59,8 @@ struct RoomObjectTable
 {
     /* 0x00 */ const struct RoomObject *objects;
     /* 0x04 */ const struct RoomObject *extraObjects;   // indices continue after the first list
-    /* 0x08 */ u32 unk08[7];
+    /* 0x08 */ const struct RoomItem *items;
+    /* 0x0C */ u32 unk0C[6];
 };
 
 struct ObjectType
