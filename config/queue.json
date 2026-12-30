@@ -265,9 +265,17 @@
       "name": "engine_1d460",
       "src": "src/engine_1d460.c",
       "start": "0x0801D460",
+      "end": "0x0801D940",
+      "status": "done",
+      "notes": "Hit point gauge of enemies, objects and blocks (22 functions, 1,248 B .text + 16 B .rodata at 0x08236F04..0x08236F14, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_1d940",
+      "src": "src/engine_1d940.c",
+      "start": "0x0801D940",
       "end": "0x0801E004",
       "status": "next",
-      "notes": "Rest of the gap (2,980 B); starts with palette helpers and a gauge/colour fade; split as needed"
+      "notes": "Rest of the gap (1,732 B); looks like a second gauge built like engine_1d460 (level = value * 700 / max, 24-frame drain), likely the player energy bar"
     },
     {
       "name": "engine_18e94",

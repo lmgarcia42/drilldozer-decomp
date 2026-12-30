@@ -22,6 +22,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `engine_0f07c` + `engine_11338` + `engine_11704` + `engine_11ba8` (`0x0800F07C–0x08012008`, 12,172 B) — Block collisions, line probes, screen shake, player lifecycle, camera scroll clamping & player/room accessors/SFX helpers
 - [x] `engine_1cf78` (`0x0801CF78–0x0801D174`, 508 B) — Flying enemy shot, use trigger & default enemy callbacks
 - [x] `engine_1d174` (`0x0801D174–0x0801D460`, 748 B) — Drilled-block list & breakable-block lookup
+- [x] `engine_1d460` (`0x0801D460–0x0801D940`, 1,248 B) — Hit point gauge of enemies, objects & blocks
 - [x] `engine_21b98` (`0x08021B98–0x08022050`, 1,208 B) — Defeat cutscene & continue prompt
 - [x] `engine_5d46c` + `engine_5e420` (`0x0805D46C–0x08060144`, 11,480 B) — Flash effects, room doors & walking gun boss
 - [x] `engine_622ec` + `engine_6412c` + `engine_64c70` (`0x080622EC–0x08066104`, 15,896 B) — Dialog commands & story events

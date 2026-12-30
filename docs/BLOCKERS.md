@@ -19,3 +19,9 @@ Functions time-boxed after 6 edit/build attempts. Keep entries concise (address,
   - **ORIG:** `push {r4, r5, r6, lr}`; `lsrs r6, r0, #16` (`mapHeight` in `r6`); `ldrh r0, [r1, #0]; adds r5, r0, #0; subs r5, #120; strh r5, [r4, #0]`.
   - **BUILT:** `push {r4, r5, lr}`; `lsrs r5, r0, #16` (`mapHeight` in `r5`); `ldrh r0, [r1, #0]; subs r0, #120; strh r0, [r4, #0]` (2 B shorter before constant pool, padded by alignment `nop` at `0x0800EC52`).
   - Needs a natural C pattern that causes `agbcc` to keep `pos->x - 120` in `r5` (copying `r0 -> r5`) and bump `mapHeight` to `r6` without introducing `ldrsh` on `pos->x`.
+
+## `Sub_08076894` (232 B), `Sub_08076DD0` (356 B) & `Sub_080770C0` (772 B)
+- **Context:** Left out of `0x0807642C..0x08078004` (W32); everything around them matches. Standard flags. Works in progress are local only, in `build/w32/`.
+- **`Sub_08076894`** (`wip_76894.txt`): ORIG keeps two 8-byte vectors on the stack; BUILT keeps them in registers, or uses the wrong registers.
+- **`Sub_08076DD0`** (`wip_76dd0.c`): same size; only the two shifts extracting `hit->direction` come a few instructions early.
+- **`Sub_080770C0`** (`wip_770c0.c`): stack frame 4 bytes short (one address is not spilled), plus some register choices.
