@@ -209,6 +209,21 @@
       ]
     },
     {
+      "name": "player_ctrl",
+      "src": "src/player_ctrl.c",
+      "start": "0x08016034",
+      "end": "0x08018E94",
+      "rodata_start": "0x0822E3F0",
+      "rodata_end": "0x0822E4AE",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
