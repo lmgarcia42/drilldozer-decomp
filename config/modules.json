@@ -291,6 +291,60 @@
       ]
     },
     {
+      "name": "save",
+      "src": "src/save.c",
+      "start": "0x0802C010",
+      "end": "0x0802C860",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "menu",
+      "src": "src/menu.c",
+      "start": "0x0802C860",
+      "end": "0x0802E3AC",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ],
+      "rodata_start": "0x0824CC44",
+      "rodata_end": "0x0824CC4D"
+    },
+    {
+      "name": "player_move",
+      "src": "src/player_move.c",
+      "start": "0x0802E3AC",
+      "end": "0x08030684",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "player_anim",
+      "src": "src/player_anim.c",
+      "start": "0x08030684",
+      "end": "0x08031054",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
