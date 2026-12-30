@@ -70,6 +70,21 @@ struct MapHeader
     /* 0x1A */ s16 bottom;
 };
 
+// Scroll speed of the parallax background, relative to the map or automatic
+struct ParallaxConfig
+{
+    /* 0x0 */ s16 x;
+    /* 0x2 */ s16 y;
+    /* 0x4 */ u8 autoAxes:2;               // bit 0: x, bit 1: y
+              u8 priority:2;
+};
+
+struct ParallaxMapHeader
+{
+    /* 0x00 */ struct MapHeader header;
+    /* 0x1C */ struct ParallaxConfig config;
+};
+
 struct MapTableEntry
 {
     /* 0x00 */ u32 unk00[3];

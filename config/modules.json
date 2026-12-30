@@ -157,6 +157,19 @@
       ]
     },
     {
+      "name": "map_table_tilemap",
+      "src": "src/map_table_tilemap.c",
+      "start": "0x08009138",
+      "end": "0x0800969C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "game_init",
       "src": "src/game_init.c",
       "start": "0x0800969C",

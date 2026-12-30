@@ -173,6 +173,9 @@ PROVIDE(gMapBlocks              = 0x02030B30);
 PROVIDE(gUnk_080FF02C           = 0x080FF02C);
 PROVIDE(gBlockDurability        = 0x08101E9C);
 PROVIDE(gMapTable               = 0x0821B314);
+PROVIDE(gParallaxMapTable       = 0x0821DEF4);
+PROVIDE(gMapObjectLists         = 0x08221108);
+PROVIDE(gUnk_082211FC           = 0x082211FC);
 PROVIDE(gBgHofsRegs             = 0x08221208);
 PROVIDE(gBgVofsRegs             = 0x0822120C);
 

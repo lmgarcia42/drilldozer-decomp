@@ -34,7 +34,7 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `60,408 / 1,026,256` bytes (`5.886%`) across 19 modules (latest: `game_init` `0x0800969C..0x08009878`, 476 B, 12 funcs, 0 FAKEMATCH). Next up in `config/queue.json`: `map_table_tilemap` (`0x08009138..0x0800969C`).
+- **Progress:** `131,876 / 1,026,256` bytes (`12.850%`) across 29 modules (latest: `map_table_tilemap` `0x08009138..0x0800969C`, 1,380 B, 13 funcs, 0 FAKEMATCH). Next up in `config/queue.json`: `map_break_blocks` (`0x0800896C..0x08009138`).
 - **Active Blockers:** None (check `docs/BLOCKERS.md` if created). Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
 - **Adding a module:** add `name/src/start/end` (plus optional `rodata_start/rodata_end` for split `.rodata` and `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.

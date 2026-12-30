@@ -162,15 +162,15 @@
       "src": "src/map_table_tilemap.c",
       "start": "0x08009138",
       "end": "0x0800969C",
-      "status": "next",
-      "notes": "Tilemap block/table accessors (0x08009138..0x08009324) + tilemap rect updater (0x08009324..0x0800969C), closes gap toward map_layer"
+      "status": "done",
+      "notes": "Complete 13-function special-block, map/parallax table accessors & clipped tilemap edge updater (1,380 B, 0 FAKEMATCH)"
     },
     {
       "name": "map_break_blocks",
       "src": "src/map_break_blocks.c",
       "start": "0x0800896C",
       "end": "0x08009138",
-      "status": "queued",
+      "status": "next",
       "notes": "Breakable block uncovering & metatile update helpers right after map_layer"
     }
   ]

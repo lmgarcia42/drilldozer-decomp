@@ -129,15 +129,6 @@ struct RoomLayerConfig
     /* 0x04 */ struct BgTemplate bgs[4];
 };
 
-// Scroll speed of the parallax background, relative to the map or automatic
-struct ParallaxConfig
-{
-    /* 0x0 */ s16 x;
-    /* 0x2 */ s16 y;
-    /* 0x4 */ u8 autoAxes:2;            // bit 0: x, bit 1: y
-              u8 priority:2;
-};
-
 struct KeyOverride
 {
     /* 0x0 */ u8 active;
