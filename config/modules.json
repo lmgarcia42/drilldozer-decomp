@@ -237,6 +237,34 @@
       ]
     },
     {
+      "name": "engine_1e004",
+      "src": "src/engine_1e004.c",
+      "start": "0x0801E004",
+      "end": "0x08020700",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "player_sprites",
+      "src": "src/player_sprites.c",
+      "start": "0x08020700",
+      "end": "0x08021B98",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ],
+      "rodata_start": "0x0823E2F0",
+      "rodata_end": "0x0823E320"
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
