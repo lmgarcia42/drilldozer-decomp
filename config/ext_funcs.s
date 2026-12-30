@@ -33,9 +33,6 @@
 .global Sub_080F57F4
 .thumb_set Sub_080F57F4, 0x080F57F4
 
-.global Sub_080C2B94
-.thumb_set Sub_080C2B94, 0x080C2B94
-
 .global Sub_0802C7E8
 .thumb_set Sub_0802C7E8, 0x0802C7E8
 
@@ -134,3 +131,39 @@
 
 .global memcpy
 .thumb_set memcpy, 0x080FAA68
+
+.global VBlankIntrWait
+.thumb_set VBlankIntrWait, 0x080F8748
+
+.global Sub_08012810
+.thumb_set Sub_08012810, 0x08012810
+
+.global Sub_08049680
+.thumb_set Sub_08049680, 0x08049680
+
+.global Sub_0807E46C
+.thumb_set Sub_0807E46C, 0x0807E46C
+
+.global Sub_0807E4B4
+.thumb_set Sub_0807E4B4, 0x0807E4B4
+
+.global Sub_0807E618
+.thumb_set Sub_0807E618, 0x0807E618
+
+.global Sub_0807E61C
+.thumb_set Sub_0807E61C, 0x0807E61C
+
+.global Sub_0807E634
+.thumb_set Sub_0807E634, 0x0807E634
+
+.global Sub_0807E8E4
+.thumb_set Sub_0807E8E4, 0x0807E8E4
+
+.global Sub_0807E98C
+.thumb_set Sub_0807E98C, 0x0807E98C
+
+.global Sub_0807EA14
+.thumb_set Sub_0807EA14, 0x0807EA14
+
+.global Sub_0807EA20
+.thumb_set Sub_0807EA20, 0x0807EA20

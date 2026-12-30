@@ -152,3 +152,13 @@ PROVIDE(gAffineCmdFuncs          = 0x080FAF14);
 PROVIDE(gSpriteCenters           = 0x080FAFD8);
 PROVIDE(gSpriteShapeTileCounts   = 0x080FB008);
 PROVIDE(gSpriteShapeTable        = 0x080FB020);
+
+/* charge_fx */
+PROVIDE(gChargeFxTiles           = 0x020391BC);
+PROVIDE(gSparkFxTiles            = 0x020391C0);
+PROVIDE(gSparkFxGfx              = 0x0844C030);
+PROVIDE(gFireballFxGfx           = 0x0844C330);
+PROVIDE(gRingFxGfx               = 0x0844CB30);
+PROVIDE(gGbpLogoPalette          = 0x0844D4B8);
+PROVIDE(gGbpLogoTiles            = 0x0844D6B8);
+PROVIDE(gGbpLogoTilemap          = 0x084516B8);
