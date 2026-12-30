@@ -488,6 +488,45 @@
       ]
     },
     {
+      "name": "engine_36008",
+      "src": "src/engine_36008.c",
+      "start": "0x08036008",
+      "end": "0x08038678",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_38678",
+      "src": "src/engine_38678.c",
+      "start": "0x08038678",
+      "end": "0x0803A6D8",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_3a6d8",
+      "src": "src/engine_3a6d8.c",
+      "start": "0x0803A6D8",
+      "end": "0x0803C004",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_3c004",
       "src": "src/engine_3c004.c",
       "start": "0x0803C004",
