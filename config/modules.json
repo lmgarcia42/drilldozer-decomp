@@ -345,6 +345,45 @@
       ]
     },
     {
+      "name": "engine_31054",
+      "src": "src/engine_31054.c",
+      "start": "0x08031054",
+      "end": "0x080324A4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "title_screen",
+      "src": "src/title_screen.c",
+      "start": "0x080324A4",
+      "end": "0x08033E78",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_33e78",
+      "src": "src/engine_33e78.c",
+      "start": "0x08033E78",
+      "end": "0x08034480",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
