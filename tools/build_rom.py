@@ -39,15 +39,16 @@ def run(cmd, stdin_data=None):
     return res.stdout
 
 
-def compile_module(mod, default_cflags):
-    os.makedirs("build/obj", exist_ok=True)
+def compile_module(mod, default_cflags, build_dir="build"):
+    obj_dir = os.path.join(build_dir, "obj")
+    os.makedirs(obj_dir, exist_ok=True)
     name = mod["name"]
     src = mod["src"]
     cflags = mod.get("cflags", default_cflags)
 
-    i_path = os.path.join("build", "obj", f"{name}.i")
-    s_path = os.path.join("build", "obj", f"{name}.s")
-    o_path = os.path.join("build", "obj", f"{name}.o")
+    i_path = os.path.join(obj_dir, f"{name}.i")
+    s_path = os.path.join(obj_dir, f"{name}.s")
+    o_path = os.path.join(obj_dir, f"{name}.o")
 
     # 1. Preprocess with arm-none-eabi-cpp
     pp = run([CPP, "-nostdinc", "-Iinclude", src])
@@ -129,6 +130,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-module", help="Print detailed asm diff for a specific module if mismatched")
     ap.add_argument("--config", default="config/modules.json", help="Path to modules config JSON")
+    ap.add_argument("--symbols", default="config/symbols.ld", help="Path to symbols linker script")
+    ap.add_argument("--ext-funcs", default="config/ext_funcs.s", help="Path to external Thumb funcs asm")
+    ap.add_argument("--build-dir", default="build", help="Isolated build directory")
+    ap.add_argument("--out-rom", default="drilldozer.gba", help="Output ROM path")
+    ap.add_argument("--no-progress", action="store_true", help="Do not overwrite docs/PROGRESS.md")
     args = ap.parse_args()
 
     if not os.path.exists("baserom.gba"):
@@ -142,14 +148,16 @@ def main():
     rom_size = cfg["rom_size"]
     default_cflags = cfg["default_cflags"]
     modules = sorted(cfg["modules"], key=lambda m: int(m["start"], 16))
+    build_dir = args.build_dir
+    build_posix = build_dir.replace("\\", "/")
 
     # Compile all active C modules
     obj_map = {}
     for m in modules:
-        obj_map[m["name"]] = compile_module(m, default_cflags)
+        obj_map[m["name"]] = compile_module(m, default_cflags, build_dir)
 
     # Generate untouched binary slice assembly + linker script
-    os.makedirs("build", exist_ok=True)
+    os.makedirs(build_dir, exist_ok=True)
     placements = []
     total_c_bytes = 0
     for m in modules:
@@ -180,7 +188,7 @@ def main():
         if p_start > cursor:
             sec = f".rom_slice_{slice_idx}"
             slice_asm.append(f'.section {sec}, "ax"\n.incbin "baserom.gba", 0x{cursor:X}, 0x{p_start - cursor:X}\n')
-            ld_sections.append(f"        build/slices.o({sec});")
+            ld_sections.append(f"        {build_posix}/slices.o({sec});")
             slice_idx += 1
         ld_sections.append(ld_line)
         cursor = p_end
@@ -188,18 +196,26 @@ def main():
     if cursor < rom_size:
         sec = f".rom_slice_{slice_idx}"
         slice_asm.append(f'.section {sec}, "ax"\n.incbin "baserom.gba", 0x{cursor:X}, 0x{rom_size - cursor:X}\n')
-        ld_sections.append(f"        build/slices.o({sec});")
+        ld_sections.append(f"        {build_posix}/slices.o({sec});")
 
-    with open("build/slices.s", "w", encoding="utf-8") as f:
+    slices_s = os.path.join(build_dir, "slices.s")
+    slices_o = os.path.join(build_dir, "slices.o")
+    ext_o = os.path.join(build_dir, "ext_funcs.o")
+    ld_path = os.path.join(build_dir, "ld_script.ld")
+    map_path = os.path.join(build_dir, "drilldozer.map")
+    elf_path = os.path.join(build_dir, "drilldozer.elf")
+
+    with open(slices_s, "w", encoding="utf-8") as f:
         f.write("\n".join(slice_asm))
-    run([AS, "-mcpu=arm7tdmi", "-o", "build/slices.o", "build/slices.s"])
+    run([AS, "-mcpu=arm7tdmi", "-o", slices_o, slices_s])
     ext_args = []
-    if os.path.exists("config/ext_funcs.s"):
-        run([AS, "-mcpu=arm7tdmi", "-mthumb-interwork", "-o", "build/ext_funcs.o", "config/ext_funcs.s"])
-        ext_args = ["build/ext_funcs.o"]
+    if os.path.exists(args.ext_funcs):
+        run([AS, "-mcpu=arm7tdmi", "-mthumb-interwork", "-o", ext_o, args.ext_funcs])
+        ext_args = [ext_o]
 
+    symbols_posix = args.symbols.replace("\\", "/")
     ld_script = (
-        "INCLUDE config/symbols.ld\n"
+        f"INCLUDE {symbols_posix}\n"
         "SECTIONS {\n"
         "    . = 0x08000000;\n"
         "    .rom : {\n"
@@ -208,13 +224,16 @@ def main():
         "    /DISCARD/ : { *(.comment) *(.ARM.attributes) *(.note*) }\n"
         "}\n"
     )
-    with open("build/ld_script.ld", "w", encoding="utf-8") as f:
+    with open(ld_path, "w", encoding="utf-8") as f:
         f.write(ld_script)
 
-    run([LD, "-T", "build/ld_script.ld", "-Map", "build/drilldozer.map", "-o", "build/drilldozer.elf"] + ext_args)
-    run([OBJCOPY, "-O", "binary", "build/drilldozer.elf", "drilldozer.gba"])
+    run([LD, "-T", ld_path, "-Map", map_path, "-o", elf_path] + ext_args)
+    out_dir = os.path.dirname(args.out_rom)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+    run([OBJCOPY, "-O", "binary", elf_path, args.out_rom])
 
-    with open("drilldozer.gba", "rb") as f:
+    with open(args.out_rom, "rb") as f:
         built = f.read()
     sha1 = hashlib.sha1(built).hexdigest()
 
@@ -224,14 +243,14 @@ def main():
     ok_all = True
     for m in modules:
         if args.check_module is None or args.check_module == m["name"]:
-            if not check_module_diff(m, "drilldozer.gba", "baserom.gba"):
+            if not check_module_diff(m, args.out_rom, "baserom.gba"):
                 ok_all = False
 
-    print(f"\nBuilt drilldozer.gba ({len(built)} bytes)  SHA-1: {sha1}")
+    print(f"\nBuilt {args.out_rom} ({len(built)} bytes)  SHA-1: {sha1}")
     if len(built) == rom_size and sha1 == cfg["rom_sha1"]:
         print(f"[OK] MATCH: All {rom_size} bytes are 100% identical to baserom.gba!")
         print(f"Progress: {total_c_bytes} / {code_total} code bytes ({pct:.3f}%) in {len(modules)} matched C module(s).")
-        if args.check_module is None:
+        if args.check_module is None and not args.no_progress:
             os.makedirs("docs", exist_ok=True)
             now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
             lines = [

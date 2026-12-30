@@ -9,6 +9,7 @@ Usage:
     python tools/test_flags.py input_replay
 """
 
+import argparse
 import copy
 import json
 import os
@@ -25,18 +26,25 @@ PRESETS = {
 
 
 def main():
-    if len(sys.argv) < 2:
-        sys.exit("Usage: python tools/test_flags.py <module_name>")
-    target = sys.argv[1]
-    with open("config/modules.json", "r", encoding="utf-8") as f:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("module", help="Module name to test")
+    ap.add_argument("--config", default="config/modules.json")
+    ap.add_argument("--symbols", default="config/symbols.ld")
+    ap.add_argument("--ext-funcs", default="config/ext_funcs.s")
+    ap.add_argument("--build-dir", default="build")
+    args = ap.parse_args()
+
+    target = args.module
+    with open(args.config, "r", encoding="utf-8") as f:
         orig_cfg = json.load(f)
 
     idx = next((i for i, m in enumerate(orig_cfg["modules"]) if m["name"] == target), None)
     if idx is None:
-        sys.exit(f"Module '{target}' not found in config/modules.json")
+        sys.exit(f"Module '{target}' not found in {args.config}")
 
-    os.makedirs("build", exist_ok=True)
-    tmp_cfg = os.path.join("build", "_test_flags_modules.json")
+    os.makedirs(args.build_dir, exist_ok=True)
+    tmp_cfg = os.path.join(args.build_dir, "_test_flags_modules.json")
+    out_rom = os.path.join(args.build_dir, "_test_flags.gba")
     try:
         for label, flags in PRESETS.items():
             cfg = copy.deepcopy(orig_cfg)
@@ -44,7 +52,16 @@ def main():
             with open(tmp_cfg, "w", encoding="utf-8") as f:
                 json.dump(cfg, f, indent=2)
             res = subprocess.run(
-                [sys.executable, "tools/build_rom.py", "--config", tmp_cfg, "--check-module", target],
+                [
+                    sys.executable, "tools/build_rom.py",
+                    "--config", tmp_cfg,
+                    "--symbols", args.symbols,
+                    "--ext-funcs", args.ext_funcs,
+                    "--build-dir", args.build_dir,
+                    "--out-rom", out_rom,
+                    "--no-progress",
+                    "--check-module", target,
+                ],
                 capture_output=True, text=True,
             )
             summary = next(
@@ -54,8 +71,9 @@ def main():
             sz_line = next((l.strip() for l in res.stdout.splitlines() if "Size delta:" in l), "size OK")
             print(f"{label:<13s} -> {summary}  ({sz_line})")
     finally:
-        if os.path.exists(tmp_cfg):
-            os.remove(tmp_cfg)
+        for p in (tmp_cfg, out_rom):
+            if os.path.exists(p):
+                os.remove(p)
 
 
 if __name__ == "__main__":
