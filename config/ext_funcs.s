@@ -490,12 +490,6 @@
 .global Sub_0802BBF8
 .thumb_set Sub_0802BBF8, 0x0802BBF8
 
-.global Sub_08095C64
-.thumb_set Sub_08095C64, 0x08095C64
-
-.global Sub_08095D34
-.thumb_set Sub_08095D34, 0x08095D34
-
 .global __modsi3
 .thumb_set __modsi3, 0x080F90BC
 
@@ -618,8 +612,6 @@
 .thumb_set Sub_08084868, 0x08084868
 .global Sub_08093BA4
 .thumb_set Sub_08093BA4, 0x08093BA4
-.global Sub_08095ADC
-.thumb_set Sub_08095ADC, 0x08095ADC
 .global Sub_0809F810
 .thumb_set Sub_0809F810, 0x0809F810
 .global Sub_080A0814
@@ -854,28 +846,6 @@
 .thumb_set Sub_080ABBA4, 0x080ABBA4
 .global Sub_080B3400
 .thumb_set Sub_080B3400, 0x080B3400
-.global Sub_080910A4
-.thumb_set Sub_080910A4, 0x080910A4
-.global Sub_0809110C
-.thumb_set Sub_0809110C, 0x0809110C
-.global Sub_08091118
-.thumb_set Sub_08091118, 0x08091118
-.global Sub_08091144
-.thumb_set Sub_08091144, 0x08091144
-.global Sub_080913F8
-.thumb_set Sub_080913F8, 0x080913F8
-.global Sub_080903AC
-.thumb_set Sub_080903AC, 0x080903AC
-.global Sub_080909D0
-.thumb_set Sub_080909D0, 0x080909D0
-.global Sub_08090E64
-.thumb_set Sub_08090E64, 0x08090E64
-.global Sub_08091330
-.thumb_set Sub_08091330, 0x08091330
-.global Sub_08091554
-.thumb_set Sub_08091554, 0x08091554
-.global Sub_0809115C
-.thumb_set Sub_0809115C, 0x0809115C
 .global Sub_0809D244
 .thumb_set Sub_0809D244, 0x0809D244
 .global Sub_0809D400
@@ -902,3 +872,25 @@
 /* Merged from w32 */
 .global Sub_08076DD0
 .thumb_set Sub_08076DD0, 0x08076DD0
+
+/* Merged from w37 */
+.global Sub_0802B8CC
+.thumb_set Sub_0802B8CC, 0x0802B8CC
+.global Sub_0802BAEC
+.thumb_set Sub_0802BAEC, 0x0802BAEC
+.global Sub_0802BB38
+.thumb_set Sub_0802BB38, 0x0802BB38
+.global Sub_0802BBD0
+.thumb_set Sub_0802BBD0, 0x0802BBD0
+.global Sub_0802BBD8
+.thumb_set Sub_0802BBD8, 0x0802BBD8
+.global Sub_0802BBE8
+.thumb_set Sub_0802BBE8, 0x0802BBE8
+.global Sub_08092C88
+.thumb_set Sub_08092C88, 0x08092C88
+.global Sub_08094260
+.thumb_set Sub_08094260, 0x08094260
+.global Sub_080962CC
+.thumb_set Sub_080962CC, 0x080962CC
+.global Sub_08019928
+.thumb_set Sub_08019928, 0x08019928

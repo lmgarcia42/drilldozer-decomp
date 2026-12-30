@@ -25,3 +25,11 @@ Functions time-boxed after 6 edit/build attempts. Keep entries concise (address,
 - **`Sub_08076894`** (`wip_76894.txt`): ORIG keeps two 8-byte vectors on the stack; BUILT keeps them in registers, or uses the wrong registers.
 - **`Sub_08076DD0`** (`wip_76dd0.c`): same size; only the two shifts extracting `hit->direction` come a few instructions early.
 - **`Sub_080770C0`** (`wip_770c0.c`): stack frame 4 bytes short (one address is not spilled), plus some register choices.
+
+## Six gaps in `0x08090064..0x08095E60` (1,568 B, from W37)
+- `Sub_080923CC` (744 B): `r9`/`sl` swapped between `&ENEMY_PHASE(enemy)` and `roomRect.left`.
+- `Sub_080927D8` (52 B): extra `adds r1, r0, #0` before `cmp r1, #0`.
+- `Sub_08092C88` (184 B): `r5`/`r6` swapped between `enemy` and `&rect`.
+- `Sub_08092EDC` (92 B): `r1`/`r3` (`pos = 0`) and `r2`/`r3` (`i` vs `enemy->typeId`) swapped.
+- `Sub_08093BA4` (332 B): 4 B too long; `s16 y = Sub_08094304(data)` gets an extra register copy.
+- `Sub_08094260` (164 B): `r6`/`r7` swapped between `y` and `&view`.

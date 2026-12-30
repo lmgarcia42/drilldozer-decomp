@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 16:17
+- **Updated:** 2026-12-30 16:26
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **541,696 / 1,026,256 bytes (52.784%)** across **132** clean subsystem module(s)
+- **Matched Code:** **564,188 / 1,026,256 bytes (54.975%)** across **143** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -130,6 +130,17 @@
 | `engine_8d2bc` | `src/engine_8d2bc.c` | `0x0808D2BC..0x0808E268` | 4,012 | MATCH |
 | `engine_8e268` | `src/engine_8e268.c` | `0x0808E268..0x0808F364` | 4,348 | MATCH |
 | `engine_8f364` | `src/engine_8f364.c` | `0x0808F364..0x08090064` | 3,328 | MATCH |
+| `engine_90064` | `src/engine_90064.c` | `0x08090064..0x080910A4` | 4,160 | MATCH |
+| `engine_910a4` | `src/engine_910a4.c` | `0x080910A4..0x0809230C` | 4,712 | MATCH |
+| `engine_9230c` | `src/engine_9230c.c` | `0x0809230C..0x080923CC` | 192 | MATCH |
+| `engine_926b4` | `src/engine_926b4.c` | `0x080926B4..0x080927D8` | 292 | MATCH |
+| `engine_9280c` | `src/engine_9280c.c` | `0x0809280C..0x08092C88` | 1,148 | MATCH |
+| `engine_92d40` | `src/engine_92d40.c` | `0x08092D40..0x08092EDC` | 412 | MATCH |
+| `engine_92f38` | `src/engine_92f38.c` | `0x08092F38..0x08093410` | 1,240 | MATCH |
+| `engine_93410` | `src/engine_93410.c` | `0x08093410..0x08093BA4` | 1,940 | MATCH |
+| `engine_93cf0` | `src/engine_93cf0.c` | `0x08093CF0..0x08094260` | 1,392 | MATCH |
+| `engine_94304` | `src/engine_94304.c` | `0x08094304..0x08095118` | 3,604 | MATCH |
+| `engine_95118` | `src/engine_95118.c` | `0x08095118..0x08095E60` | 3,400 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
