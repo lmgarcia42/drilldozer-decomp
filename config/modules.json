@@ -75,6 +75,49 @@
       ]
     },
     {
+      "name": "blit",
+      "src": "src/blit.c",
+      "start": "0x08002E98",
+      "end": "0x080035E4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "window",
+      "src": "src/window.c",
+      "start": "0x080035E4",
+      "end": "0x08004224",
+      "rodata_start": "0x080FAB68",
+      "rodata_end": "0x080FAB70",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "text",
+      "src": "src/text.c",
+      "start": "0x08004224",
+      "end": "0x080050F4",
+      "rodata_start": "0x080FAB70",
+      "rodata_end": "0x080FAC70",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "math_rng",
       "src": "src/math_rng.c",
       "start": "0x080050F4",

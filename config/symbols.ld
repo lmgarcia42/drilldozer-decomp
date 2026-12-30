@@ -227,3 +227,16 @@ PROVIDE(gRoomLayerConfigs       = 0x08221DE4);
 PROVIDE(gUnk_082272F0           = 0x082272F0);
 PROVIDE(gCameraTargets          = 0x082272FC);
 PROVIDE(gCameraFuncs            = 0x08227308);
+
+/* blit / window / text */
+PROVIDE(gWindows                = 0x020212A8);
+PROVIDE(gWindowClearTile        = 0x03005360);
+PROVIDE(gWindowBgTilemaps       = 0x03005370);
+PROVIDE(gTempTextPrinter        = 0x02021428);
+PROVIDE(gTextPrinters           = 0x02021448);
+PROVIDE(gGlyphRowColors         = 0x03000978);
+PROVIDE(gTextBgColor            = 0x03000A1A);
+PROVIDE(gTextFgColor            = 0x03000A1C);
+PROVIDE(gTextShadowColor        = 0x03000A1E);
+PROVIDE(gFonts                  = 0x03005380);
+PROVIDE(gGlyph                  = 0x03005390);

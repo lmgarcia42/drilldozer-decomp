@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-29 23:12
+- **Updated:** 2026-12-29 23:13
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **69,300 / 1,026,256 bytes (6.753%)** across **20** clean subsystem module(s)
+- **Matched Code:** **78,096 / 1,026,256 bytes (7.610%)** across **23** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -11,6 +11,9 @@
 | `dma_heap` | `src/dma_heap.c` | `0x080010F8..0x08002AB8` | 6,592 | MATCH |
 | `oam` | `src/oam.c` | `0x08002AB8..0x08002C80` | 456 | MATCH |
 | `input` | `src/input.c` | `0x08002C80..0x08002E98` | 536 | MATCH |
+| `blit` | `src/blit.c` | `0x08002E98..0x080035E4` | 1,868 | MATCH |
+| `window` | `src/window.c` | `0x080035E4..0x08004224` | 3,136 | MATCH |
+| `text` | `src/text.c` | `0x08004224..0x080050F4` | 3,792 | MATCH |
 | `math_rng` | `src/math_rng.c` | `0x080050F4..0x08005610` | 1,308 | MATCH |
 | `sprite_core` | `src/sprite_core.c` | `0x08005610..0x08006BF4` | 5,604 | MATCH |
 | `map_layer` | `src/map_layer.c` | `0x08006C48..0x0800896C` | 7,460 | MATCH |

@@ -887,3 +887,6 @@
 
 .global Sub_080B39D0
 .thumb_set Sub_080B39D0, 0x080B39D0
+
+.global _call_via_r8
+.thumb_set _call_via_r8, 0x080F8FD4
