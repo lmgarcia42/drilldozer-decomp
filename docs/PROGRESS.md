@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 08:35
+- **Updated:** 2026-12-30 09:23
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **319,548 / 1,026,256 bytes (31.137%)** across **70** clean subsystem module(s)
+- **Matched Code:** **361,248 / 1,026,256 bytes (35.201%)** across **77** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -68,6 +68,13 @@
 | `engine_4f130` | `src/engine_4f130.c` | `0x0804F130..0x08050794` | 5,732 | MATCH |
 | `engine_50794` | `src/engine_50794.c` | `0x08050794..0x080537B0` | 12,316 | MATCH |
 | `engine_537b0` | `src/engine_537b0.c` | `0x080537B0..0x08054070` | 2,240 | MATCH |
+| `engine_54070` | `src/engine_54070.c` | `0x08054070..0x080560B0` | 8,256 | MATCH |
+| `engine_5a078` | `src/engine_5a078.c` | `0x0805A078..0x0805B9F0` | 6,520 | MATCH |
+| `engine_5b9f0` | `src/engine_5b9f0.c` | `0x0805B9F0..0x0805D46C` | 6,780 | MATCH |
+| `engine_60144` | `src/engine_60144.c` | `0x08060144..0x0806165C` | 5,400 | MATCH |
+| `engine_6165c` | `src/engine_6165c.c` | `0x0806165C..0x080622EC` | 3,216 | MATCH |
+| `engine_66104` | `src/engine_66104.c` | `0x08066104..0x0806763C` | 5,432 | MATCH |
+| `engine_6763c` | `src/engine_6763c.c` | `0x0806763C..0x08068E0C` | 6,096 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
