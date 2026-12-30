@@ -49,14 +49,21 @@ def compile_module(mod, default_cflags, build_dir="build"):
     i_path = os.path.join(obj_dir, f"{name}.i")
     s_path = os.path.join(obj_dir, f"{name}.s")
     o_path = os.path.join(obj_dir, f"{name}.o")
+    h_path = os.path.join(obj_dir, f"{name}.hash")
 
     # 1. Preprocess with arm-none-eabi-cpp
     pp = run([CPP, "-nostdinc", "-Iinclude", src])
+    cc = mod.get("cc", AGBCC)
+    cache_key = hashlib.sha256(pp + b"\0" + cc.encode() + b"\0" + " ".join(cflags).encode()).hexdigest()
+    if os.path.exists(o_path) and os.path.exists(s_path) and os.path.exists(h_path):
+        with open(h_path, "r", encoding="utf-8") as hf:
+            if hf.read().strip() == cache_key:
+                return o_path
+
     with open(i_path, "wb") as f:
         f.write(pp)
 
     # 2. Compile with pret/agbcc (or per-module cc such as tools/old_agbcc.exe)
-    cc = mod.get("cc", AGBCC)
     if not os.path.exists(cc):
         sys.exit(f"ERROR: {cc} not found for module '{name}'.")
     env = os.environ.copy()
@@ -72,6 +79,8 @@ def compile_module(mod, default_cflags, build_dir="build"):
 
     # 3. Assemble with arm-none-eabi-as
     run([AS, "-mcpu=arm7tdmi", "-mthumb-interwork", "-o", o_path, s_path])
+    with open(h_path, "w", encoding="utf-8") as hf:
+        hf.write(cache_key)
     return o_path
 
 
