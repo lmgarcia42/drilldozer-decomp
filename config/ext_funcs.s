@@ -168,9 +168,6 @@
 .global Sub_08011728
 .thumb_set Sub_08011728, 0x08011728
 
-.global Sub_0800FC14
-.thumb_set Sub_0800FC14, 0x0800FC14
-
 .global Sub_0800B254
 .thumb_set Sub_0800B254, 0x0800B254
 
@@ -182,9 +179,6 @@
 
 .global Sub_080117E8
 .thumb_set Sub_080117E8, 0x080117E8
-
-.global Sub_08010B58
-.thumb_set Sub_08010B58, 0x08010B58
 
 .global Sub_08012BAC
 .thumb_set Sub_08012BAC, 0x08012BAC
@@ -278,15 +272,6 @@
 
 .global Sub_0800C2CC
 .thumb_set Sub_0800C2CC, 0x0800C2CC
-
-.global Sub_0800F684
-.thumb_set Sub_0800F684, 0x0800F684
-
-.global Sub_0800F77C
-.thumb_set Sub_0800F77C, 0x0800F77C
-
-.global Sub_0800FBA0
-.thumb_set Sub_0800FBA0, 0x0800FBA0
 
 .global Sub_080117BC
 .thumb_set Sub_080117BC, 0x080117BC
@@ -407,30 +392,6 @@
 
 .global Sub_0800ECE8
 .thumb_set Sub_0800ECE8, 0x0800ECE8
-
-.global Sub_0800F96C
-.thumb_set Sub_0800F96C, 0x0800F96C
-
-.global Sub_0800FE4C
-.thumb_set Sub_0800FE4C, 0x0800FE4C
-
-.global Sub_0800FEEC
-.thumb_set Sub_0800FEEC, 0x0800FEEC
-
-.global Sub_08010A64
-.thumb_set Sub_08010A64, 0x08010A64
-
-.global Sub_08010C00
-.thumb_set Sub_08010C00, 0x08010C00
-
-.global Sub_08010CA4
-.thumb_set Sub_08010CA4, 0x08010CA4
-
-.global Sub_08010FD0
-.thumb_set Sub_08010FD0, 0x08010FD0
-
-.global Sub_08011004
-.thumb_set Sub_08011004, 0x08011004
 
 .global Sub_080118BC
 .thumb_set Sub_080118BC, 0x080118BC
@@ -734,3 +695,195 @@
 
 .global Sub_0808D2BC
 .thumb_set Sub_0808D2BC, 0x0808D2BC
+
+.global Sub_0800896C
+.thumb_set Sub_0800896C, 0x0800896C
+
+.global Sub_08009138
+.thumb_set Sub_08009138, 0x08009138
+
+.global Sub_0800B2A0
+.thumb_set Sub_0800B2A0, 0x0800B2A0
+
+.global Sub_0800B330
+.thumb_set Sub_0800B330, 0x0800B330
+
+.global Sub_0800B534
+.thumb_set Sub_0800B534, 0x0800B534
+
+.global Sub_0800EF14
+.thumb_set Sub_0800EF14, 0x0800EF14
+
+.global Sub_08011338
+.thumb_set Sub_08011338, 0x08011338
+
+.global Sub_08011600
+.thumb_set Sub_08011600, 0x08011600
+
+.global Sub_08011704
+.thumb_set Sub_08011704, 0x08011704
+
+.global Sub_08011720
+.thumb_set Sub_08011720, 0x08011720
+
+.global Sub_08011724
+.thumb_set Sub_08011724, 0x08011724
+
+.global Sub_080117FC
+.thumb_set Sub_080117FC, 0x080117FC
+
+.global Sub_08011890
+.thumb_set Sub_08011890, 0x08011890
+
+.global Sub_080118A8
+.thumb_set Sub_080118A8, 0x080118A8
+
+.global Sub_08011A1C
+.thumb_set Sub_08011A1C, 0x08011A1C
+
+.global Sub_08011A48
+.thumb_set Sub_08011A48, 0x08011A48
+
+.global Sub_08011AC4
+.thumb_set Sub_08011AC4, 0x08011AC4
+
+.global Sub_08011ACC
+.thumb_set Sub_08011ACC, 0x08011ACC
+
+.global Sub_08011B94
+.thumb_set Sub_08011B94, 0x08011B94
+
+.global Sub_08015BEC
+.thumb_set Sub_08015BEC, 0x08015BEC
+
+.global Sub_08015C38
+.thumb_set Sub_08015C38, 0x08015C38
+
+.global Sub_08015C7C
+.thumb_set Sub_08015C7C, 0x08015C7C
+
+.global Sub_08015F18
+.thumb_set Sub_08015F18, 0x08015F18
+
+.global Sub_08015F48
+.thumb_set Sub_08015F48, 0x08015F48
+
+.global Sub_08015F5C
+.thumb_set Sub_08015F5C, 0x08015F5C
+
+.global Sub_08015F70
+.thumb_set Sub_08015F70, 0x08015F70
+
+.global Sub_08016034
+.thumb_set Sub_08016034, 0x08016034
+
+.global Sub_080160D4
+.thumb_set Sub_080160D4, 0x080160D4
+
+.global Sub_080165BC
+.thumb_set Sub_080165BC, 0x080165BC
+
+.global Sub_080168B0
+.thumb_set Sub_080168B0, 0x080168B0
+
+.global Sub_0801694C
+.thumb_set Sub_0801694C, 0x0801694C
+
+.global Sub_08016998
+.thumb_set Sub_08016998, 0x08016998
+
+.global Sub_08017800
+.thumb_set Sub_08017800, 0x08017800
+
+.global Sub_08017EBC
+.thumb_set Sub_08017EBC, 0x08017EBC
+
+.global Sub_0801B298
+.thumb_set Sub_0801B298, 0x0801B298
+
+.global Sub_08020700
+.thumb_set Sub_08020700, 0x08020700
+
+.global Sub_08020784
+.thumb_set Sub_08020784, 0x08020784
+
+.global Sub_08020818
+.thumb_set Sub_08020818, 0x08020818
+
+.global Sub_08020920
+.thumb_set Sub_08020920, 0x08020920
+
+.global Sub_08020BF4
+.thumb_set Sub_08020BF4, 0x08020BF4
+
+.global Sub_08021638
+.thumb_set Sub_08021638, 0x08021638
+
+.global Sub_0802165C
+.thumb_set Sub_0802165C, 0x0802165C
+
+.global Sub_08021680
+.thumb_set Sub_08021680, 0x08021680
+
+.global Sub_0802A304
+.thumb_set Sub_0802A304, 0x0802A304
+
+.global Sub_0802A900
+.thumb_set Sub_0802A900, 0x0802A900
+
+.global Sub_0802A920
+.thumb_set Sub_0802A920, 0x0802A920
+
+.global Sub_0802AF60
+.thumb_set Sub_0802AF60, 0x0802AF60
+
+.global Sub_0802B8F0
+.thumb_set Sub_0802B8F0, 0x0802B8F0
+
+.global Sub_0802E3AC
+.thumb_set Sub_0802E3AC, 0x0802E3AC
+
+.global Sub_0802E478
+.thumb_set Sub_0802E478, 0x0802E478
+
+.global Sub_0802E7C4
+.thumb_set Sub_0802E7C4, 0x0802E7C4
+
+.global Sub_0802FCEC
+.thumb_set Sub_0802FCEC, 0x0802FCEC
+
+.global Sub_0802FF2C
+.thumb_set Sub_0802FF2C, 0x0802FF2C
+
+.global Sub_0803007C
+.thumb_set Sub_0803007C, 0x0803007C
+
+.global Sub_08030388
+.thumb_set Sub_08030388, 0x08030388
+
+.global Sub_0803591C
+.thumb_set Sub_0803591C, 0x0803591C
+
+.global Sub_080372E8
+.thumb_set Sub_080372E8, 0x080372E8
+
+.global Sub_0806D4FC
+.thumb_set Sub_0806D4FC, 0x0806D4FC
+
+.global Sub_0806D510
+.thumb_set Sub_0806D510, 0x0806D510
+
+.global Sub_0807523C
+.thumb_set Sub_0807523C, 0x0807523C
+
+.global Sub_080B342C
+.thumb_set Sub_080B342C, 0x080B342C
+
+.global Sub_080B34AC
+.thumb_set Sub_080B34AC, 0x080B34AC
+
+.global Sub_080B34E0
+.thumb_set Sub_080B34E0, 0x080B34E0
+
+.global Sub_080B39D0
+.thumb_set Sub_080B39D0, 0x080B39D0

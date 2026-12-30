@@ -218,3 +218,12 @@ PROVIDE(gUnk_08221BDC           = 0x08221BDC);
 PROVIDE(gUnk_08221BF0           = 0x08221BF0);
 PROVIDE(gUnk_08221C04           = 0x08221C04);
 PROVIDE(gUnk_08221C18           = 0x08221C18);
+
+/* engine_0f07c */
+PROVIDE(gScreenShake            = 0x0203476C);
+PROVIDE(gPlayer                 = 0x03000D40);
+PROVIDE(gRoomBlockProperties    = 0x0810182C);
+PROVIDE(gRoomLayerConfigs       = 0x08221DE4);
+PROVIDE(gUnk_082272F0           = 0x082272F0);
+PROVIDE(gCameraTargets          = 0x082272FC);
+PROVIDE(gCameraFuncs            = 0x08227308);

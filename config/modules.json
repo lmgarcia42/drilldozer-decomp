@@ -153,6 +153,19 @@
       ]
     },
     {
+      "name": "engine_0f07c",
+      "src": "src/engine_0f07c.c",
+      "start": "0x0800F07C",
+      "end": "0x08011338",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
