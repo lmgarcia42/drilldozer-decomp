@@ -8,8 +8,6 @@ extern u8 gDebugMap;                            // 0x0203472C
 extern u32 gPlayTime;                           // 0x02034730
 extern struct ExitRequest gExitRequest;         // 0x02034734
 extern u8 gDemoIndex;                           // 0x0203473C
-extern struct SpawnInfo gSpawnInfo;             // 0x02034748
-extern u32 gUnk_02034758[5];
 extern u32 gUnk_02035888;
 extern struct MapSize gUnk_02025A60;
 
@@ -1861,7 +1859,7 @@ void Sub_0800B45C(struct GameState *gs, u16 *out1, u16 *out2)
 }
 
 // 0x0800B468
-u8 Sub_0800B468(struct GameState *gs)
+s32 Sub_0800B468(struct GameState *gs)
 {
     return gs->unk73;
 }
@@ -2735,7 +2733,7 @@ void Spawn_SetMap(struct GameState *gs, s32 map, s32 entrance)
 {
     struct Vec2s pos;
 
-    CPU_FILL32(0, gUnk_02034758, sizeof(gUnk_02034758));
+    CPU_FILL32(0, &gUnk_02034758, sizeof(gUnk_02034758));
     Spawn_Set(gs, map, Sub_0800EB70(map, entrance, &pos), &pos);
 }
 

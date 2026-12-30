@@ -28,11 +28,14 @@ struct EnemySpawn
 };
 
 // Argument of the object search filter 0
+#ifndef GUARD_STRUCT_OBJECT_PARAM_MATCH
+#define GUARD_STRUCT_OBJECT_PARAM_MATCH
 struct ObjectParamMatch
 {
     /* 0x0 */ u16 value;
     /* 0x2 */ u8 part;                          // 1: high byte of the parameter, 2: low byte
 };
+#endif
 
 struct EnemyHit
 {

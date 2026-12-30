@@ -193,9 +193,49 @@
       "name": "engine_0e9e8",
       "src": "src/engine_0e9e8.c",
       "start": "0x0800E9E8",
+      "end": "0x0800EBDC",
+      "status": "done",
+      "notes": "Complete 2-function room warp/entrance resolver & bonus-room spawn override (500 B, 100% natural C, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_0ebdc",
+      "src": "src/engine_0ebdc.c",
+      "start": "0x0800EBDC",
+      "end": "0x0800EC90",
+      "status": "blocked",
+      "notes": "Time-boxed (1 func: Sub_0800EBDC camera clamp, 180 B); see docs/BLOCKERS.md for r5/r6 regalloc diff"
+    },
+    {
+      "name": "engine_0ec90",
+      "src": "src/engine_0ec90.c",
+      "start": "0x0800EC90",
       "end": "0x0800F07C",
+      "status": "done",
+      "notes": "Complete 6-function linked-layer clear, breakable-block rect sweep, object spawn & hit durability dispatch (1,004 B, 100% natural C, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_11338",
+      "src": "src/engine_11338.c",
+      "start": "0x08011338",
+      "end": "0x08011704",
       "status": "next",
-      "notes": "Remaining contiguous gap between engine_0e508 and engine_0f07c (9 functions, 1,684 B; confirm slice boundaries with --asm)"
+      "notes": "First contiguous slice after engine_0f07c (2 functions: Sub_08011338 + Sub_08011600, 972 B; confirm boundaries with --asm)"
+    },
+    {
+      "name": "engine_11704",
+      "src": "src/engine_11704.c",
+      "start": "0x08011704",
+      "end": "0x08011BA8",
+      "status": "queued",
+      "notes": "Contiguous player/room accessor & event helpers slice (1,188 B; confirm boundaries with --asm)"
+    },
+    {
+      "name": "engine_11ba8",
+      "src": "src/engine_11ba8.c",
+      "start": "0x08011BA8",
+      "end": "0x08012008",
+      "status": "queued",
+      "notes": "Final contiguous slice before engine_12000 (1,120 B; confirm boundaries with --asm)"
     }
   ]
 }

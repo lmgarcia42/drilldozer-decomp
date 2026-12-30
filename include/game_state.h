@@ -4,6 +4,7 @@
 #include "global.h"
 #include "irq_dma.h"
 #include "input.h"
+#include "spawn.h"
 
 // GameState.state (index into gGameStateFuncs)
 #define GAME_STATE_LOAD        0
@@ -145,19 +146,6 @@ struct GameState
     /* 0x15F */ u8 unk15FNext;
     /* 0x160 */ u8 unk160;
     /* 0x161 */ u8 unk161Next;
-};
-
-// Where the next map load places the player (0x02034748)
-struct SpawnInfo
-{
-    /* 0x0 */ u16 unk0;
-    /* 0x2 */ u16 unk2;
-    /* 0x4 */ u16 x;
-    /* 0x6 */ u16 y;
-    /* 0x8 */ u8 map;
-    /* 0x9 */ u8 entrance;
-    /* 0xA */ u16 unkA;
-    /* 0xC */ u32 unkC;
 };
 
 struct WarpInfo
@@ -326,7 +314,7 @@ u8 Sub_0800B43C(struct GameState *gs);
 u8 Sub_0800B444(struct GameState *gs);
 void Sub_0800B450(struct GameState *gs, u8 value);
 void Sub_0800B45C(struct GameState *gs, u16 *out1, u16 *out2);
-u8 Sub_0800B468(struct GameState *gs);
+s32 Sub_0800B468(struct GameState *gs);
 s32 GameState_GetGearCount(struct GameState *gs);
 bool32 Sub_0800B490(struct GameState *gs, u32 id);
 bool32 Sub_0800B4B0(struct GameState *gs, u32 id);

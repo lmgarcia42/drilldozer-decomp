@@ -73,17 +73,21 @@ struct ObjectType
 };
 
 // Argument of Sub_080123C8
+#ifndef GUARD_STRUCT_OBJECT_PARAM_MATCH
+#define GUARD_STRUCT_OBJECT_PARAM_MATCH
 struct ObjectParamMatch
 {
     /* 0x0 */ u16 value;
     /* 0x2 */ u8 part;          // 1: high byte of the parameter, 2: low byte, else all of it
 };
+#endif
 
 struct RoomItem
 {
     /* 0x0 */ s16 x;
     /* 0x2 */ s16 y;
-    /* 0x4 */ u32 unk4;
+    /* 0x4 */ u16 destMap;
+    /* 0x6 */ u16 destId;
     /* 0x8 */ u8 unk8;
     /* 0xA */ u16 id;           // 0xFFFF ends the list
     /* 0xC */ u32 unkC;

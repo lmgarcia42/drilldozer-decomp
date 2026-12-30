@@ -57,7 +57,7 @@ bool32 Sub_0800B2A0(struct Room *room);
 bool32 Sub_0800B330(struct Room *room);
 const struct PlayerInput *Sub_0800B534(struct Room *room);
 u32 Sub_0800D814(struct Room *room, s16 x, s16 y);
-void Sub_0800EF14(struct Room *room, u32 blockId, u32 position, const struct MapOffset *pos);
+bool32 Sub_0800EF14(struct Room *room, u32 blockId, u32 position, const struct MapOffset *pos);
 void Sub_080117FC(struct Room *room, u32 events);
 u8 Sub_080118A8(struct Room *room);
 void Sub_08011B94(struct Room *room, u32 sound);
@@ -177,7 +177,7 @@ void Sub_0800F16C(struct Room *room, u32 position)
 }
 
 // 0x0800F1CC
-void Sub_0800F1CC(struct Room *room, u32 position)
+void Sub_0800F1CC(struct Room *room, u32 position, const struct MapRect *rect, s8 dir)
 {
     struct MapOffset pos;
     struct MapOffset blockPos;
@@ -1275,7 +1275,7 @@ u16 Sub_08010A44(void)
 {
     if (!gUnk_02034758.active)
         return 0xFFFF;
-    return gUnk_02034758.value;
+    return gUnk_02034758.warpType;
 }
 
 // 0x08010A64

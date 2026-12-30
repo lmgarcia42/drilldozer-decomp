@@ -4,6 +4,7 @@
 #include "global.h"
 #include "irq_dma.h"
 #include "map_layer.h"
+#include "spawn.h"
 
 // Block collisions, line probes, screen shake and the player object's
 // lifecycle / camera follow.
@@ -129,12 +130,6 @@ struct RoomLayerConfig
     /* 0x04 */ struct BgTemplate bgs[4];
 };
 
-struct KeyOverride
-{
-    /* 0x0 */ u8 active;
-    /* 0x2 */ u16 value;
-};
-
 struct ScreenShake
 {
     u32 vertical:1;
@@ -145,7 +140,6 @@ struct ScreenShake
     u32 cycles:16;
 };
 
-extern struct KeyOverride gUnk_02034758;                    // 0x02034758
 extern struct ScreenShake gScreenShake;                     // 0x0203476C
 extern struct MapOffset gParallaxFactor;                    // 0x02034778
 extern struct Player gPlayer;                               // 0x03000D40
@@ -159,7 +153,7 @@ extern const PlayerFunc gCameraFuncs[];                     // 0x08227308
 void Sub_0800F07C(struct Room *room);
 void Sub_0800F0BC(struct Room *room, u32 position);
 void Sub_0800F16C(struct Room *room, u32 position);
-void Sub_0800F1CC(struct Room *room, u32 position);
+void Sub_0800F1CC(struct Room *room, u32 position, const struct MapRect *rect, s8 dir);
 s32 Sub_0800F27C(struct Room *room, s16 x, s16 y, u8 damage, u16 *outPosition);
 bool32 Sub_0800F470(struct Room *room, const struct MapRect *rect, u32 damage, u32 breakSpecial);
 void Sub_0800F684(struct Room *room);

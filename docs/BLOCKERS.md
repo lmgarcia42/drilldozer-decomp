@@ -11,3 +11,11 @@ Functions time-boxed after 6 edit/build attempts. Keep entries concise (address,
   - **ORIG:** After `bl Sub_08015CCC(layer, pos.x, pos.y + 32)`, emits `lsls r0, r0, #24; lsrs r4, r0, #24` (no `adds r4, r0, #0`), then after the second `Sub_08015CCC` emits `lsls r1, r4, #3; adds r1, r1, r5; ...; mov r8, r1` (or `lsrs r7, r1, #16` in `BreakAt`) for `tile0` and `ldr r4, [r0, #0]` for `tile1` (preserving `r5` = `gBlockProps` in `UpdateBroken`, and putting `layer`/`&pos` in `r5`/`r6` instead of `r6`/`r7` in `BreakAt`).
   - **BUILT:** Emits `adds r4, r0, #0; lsls r4, r4, #24; lsrs r4, r4, #24` (+2 B) and reuses `r4` for `tile0` (`lsls r4, r4, #3`) and `r5` for `tile1` (using `u8`/`s32`/`u32` locals).
   - Also in `MapBlock_BreakAt` 16x16 (`0x08008C04`), inline `gBlockProps[Sub_08015CCC(...)].tile` hoists `ldr r4, =gBlockProps` before the call, whereas ORIG loads `ldr r1, =gBlockProps` at `0x08008C1A` after the call.
+
+## `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 180 B)
+- **Context:** Single function between matched `engine_0e9e8` (`0x0800E9E8..0x0800EBDC`, 500 B) and `engine_0ec90` (`0x0800EC90..0x0800F07C`, 1,004 B). Computes initial clamped camera position from `gMapTable[map].header` and `pos`. Compiles under `-mthumb-interwork -Wimplicit -Wparentheses -O2 -fhex-asm`.
+- **What already matches:** Exact 180-byte size, every load/compare/clamp instruction from `0x0800EBDE..0x0800EBFA` and `0x0800EC06..0x0800EC8E`.
+- **Remaining diff (`0x0800EBDC`, `0x0800EBFC..0x0800EC04`, `0x0800EC28`):**
+  - **ORIG:** `push {r4, r5, r6, lr}`; `lsrs r6, r0, #16` (`mapHeight` in `r6`); `ldrh r0, [r1, #0]; adds r5, r0, #0; subs r5, #120; strh r5, [r4, #0]`.
+  - **BUILT:** `push {r4, r5, lr}`; `lsrs r5, r0, #16` (`mapHeight` in `r5`); `ldrh r0, [r1, #0]; subs r0, #120; strh r0, [r4, #0]` (2 B shorter before constant pool, padded by alignment `nop` at `0x0800EC52`).
+  - Needs a natural C pattern that causes `agbcc` to keep `pos->x - 120` in `r5` (copying `r0 -> r5`) and bump `mapHeight` to `r6` without introducing `ldrsh` on `pos->x`.
