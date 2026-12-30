@@ -175,3 +175,27 @@ PROVIDE(gBlockDurability        = 0x08101E9C);
 PROVIDE(gMapTable               = 0x0821B314);
 PROVIDE(gBgHofsRegs             = 0x08221208);
 PROVIDE(gBgVofsRegs             = 0x0822120C);
+
+/* engine_0c428 */
+PROVIDE(gRoomLayers              = 0x020259D8);
+PROVIDE(gRoomScroll              = 0x02034740);
+PROVIDE(gParallaxFactor          = 0x02034778);
+PROVIDE(gRoomState               = 0x02034748);
+PROVIDE(gUnk_0203477C            = 0x0203477C);
+PROVIDE(gRoomTileset             = 0x02034780);
+PROVIDE(gRoomMapHeader           = 0x020347A0);
+PROVIDE(gBlockProps              = 0x0810182C);
+PROVIDE(gRoomTable               = 0x0821B314);
+PROVIDE(gBgEnableBits            = 0x08221210);
+PROVIDE(gRoomBgConfigs           = 0x08221DE4);
+PROVIDE(gUnk_082221C4            = 0x082221C4);
+PROVIDE(gUnk_082225EC            = 0x082225EC);
+PROVIDE(gUnk_08222A14            = 0x08222A14);
+PROVIDE(gUnk_08222B74            = 0x08222B74);
+PROVIDE(gUnk_08222CD4            = 0x08222CD4);
+PROVIDE(gUnk_08222E34            = 0x08222E34);
+PROVIDE(gUnk_08222F94            = 0x08222F94);
+PROVIDE(gUnk_082230F4            = 0x082230F4);
+PROVIDE(gUnk_08224A5C            = 0x08224A5C);
+PROVIDE(gUnk_08224BFC            = 0x08224BFC);
+PROVIDE(gUnk_08227150            = 0x08227150);

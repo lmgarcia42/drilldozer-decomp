@@ -114,6 +114,19 @@
       ]
     },
     {
+      "name": "engine_0c428",
+      "src": "src/engine_0c428.c",
+      "start": "0x0800C428",
+      "end": "0x0800E508",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
