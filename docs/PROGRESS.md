@@ -1,16 +1,18 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-29 21:56
+- **Updated:** 2026-12-29 22:08
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **9,156 / 1,026,256 bytes (0.892%)** across **9** clean subsystem module(s)
+- **Matched Code:** **11,188 / 1,026,256 bytes (1.090%)** across **11** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
 | `main_core` | `src/main.c` | `0x0800024C..0x08000508` | 700 | MATCH |
 | `irq_dma` | `src/irq_dma.c` | `0x08000508..0x080010F8` | 3,056 | MATCH |
-| `input` | `src/input.c` | `0x08002C80..0x08002DA0` | 288 | MATCH |
+| `oam` | `src/oam.c` | `0x08002AB8..0x08002C80` | 456 | MATCH |
+| `input` | `src/input.c` | `0x08002C80..0x08002E98` | 536 | MATCH |
 | `math_rng` | `src/math_rng.c` | `0x080050F4..0x08005610` | 1,308 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
+| `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
 | `rumble_mgr` | `src/rumble_mgr.c` | `0x080C31FC..0x080C376C` | 1,392 | MATCH |
 | `agb_flash` | `src/agb_flash.c` | `0x080F8750..0x080F8C50` | 1,280 | MATCH |
 | `sram_lib` | `src/sram.c` | `0x080F8C50..0x080F8DE4` | 404 | MATCH |

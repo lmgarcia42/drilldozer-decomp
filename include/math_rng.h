@@ -2,31 +2,13 @@
 #define GUARD_MATH_RNG_H
 
 #include "global.h"
+#include "oam.h"
 
 struct Dma0Config
 {
     u32 src;
     u32 dst;
     u32 cnt;
-};
-
-union OamData
-{
-    u32 words[2];
-    struct {
-        u16 attr0;
-        u16 attr1;
-        u16 attr2;
-        u16 affineParam;
-    } raw;
-    struct {
-        u16 attr0;
-        u16 attr1;
-        u16 tileNum:10;
-        u16 priority:2;
-        u16 paletteNum:4;
-        u16 affineParam;
-    } bits;
 };
 
 struct SpriteTemplate

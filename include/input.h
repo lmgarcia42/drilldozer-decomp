@@ -31,5 +31,11 @@ void Input_Update(void);
 void Input_StartReplay(void *replayPtr);
 void Input_StopReplay(void);
 u8   Input_IsReplaying(void);
+void Input_SetRepeatParams(u8 delay, u8 interval);
+void Input_SetTriggerMask(u16 mask);
+u16  Input_GetTriggered(void);
+struct KeyState *Input_GetKeyState(void);
+u8   Input_KeyMaskToId(u16 mask);
+u8   Input_GetMatchedKeyId(u16 pressedMask, u16 heldMask, u16 repeatedMask);
 
 #endif // GUARD_INPUT_H

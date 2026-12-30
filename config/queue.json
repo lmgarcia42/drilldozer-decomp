@@ -17,9 +17,9 @@
       "name": "input",
       "src": "src/input.c",
       "start": "0x08002C80",
-      "end": "0x08002DA0",
+      "end": "0x08002E98",
       "status": "done",
-      "notes": "Complete 6-function REG_KEYINPUT + repeat + replay hook driver"
+      "notes": "Complete 12-function REG_KEYINPUT + repeat + replay + key-ID decoder driver (536 B, 0 FAKEMATCH)"
     },
     {
       "name": "input_replay",
@@ -62,12 +62,52 @@
       "notes": "Complete 6-function Nintendo AGB SRAM library (404 B .text + 28 B .rodata SRAM_V113 at 0x0864B728..0x0864B744, -O1, 0 FAKEMATCH)"
     },
     {
-      "name": "dma_core",
-      "src": "src/dma.c",
-      "start": "0x08000700",
-      "end": "0x08001400",
+      "name": "irq_dma",
+      "src": "src/irq_dma.c",
+      "start": "0x08000508",
+      "end": "0x080010F8",
+      "status": "done",
+      "notes": "Complete 50-function IRQ handlers, task pool, BG config & display register queue (3,056 B + 4 B .rodata)"
+    },
+    {
+      "name": "math_rng",
+      "src": "src/math_rng.c",
+      "start": "0x080050F4",
+      "end": "0x08005610",
+      "status": "done",
+      "notes": "Complete 26-function Sin/Cos, RNG, CRC16, DMA0 & Sprite alloc core (1,308 B)"
+    },
+    {
+      "name": "oam",
+      "src": "src/oam.c",
+      "start": "0x08002AB8",
+      "end": "0x08002C80",
+      "status": "done",
+      "notes": "Complete 8-function OAM buffer & affine matrix manager (456 B .text + 16 B .rodata at 0x080FAB58..0x080FAB68, 0 FAKEMATCH)"
+    },
+    {
+      "name": "gbp_rumble",
+      "src": "src/gbp_rumble.c",
+      "start": "0x080C2CCC",
+      "end": "0x080C31FC",
+      "status": "done",
+      "notes": "Complete 11-function Game Boy Player rumble serial handshake & Timer3 driver (1,328 B .text + 8 B .rodata at 0x08451BB8..0x08451BC0, 0 FAKEMATCH)"
+    },
+    {
+      "name": "dma_heap",
+      "src": "src/dma_heap.c",
+      "start": "0x080010F8",
+      "end": "0x08001800",
       "status": "next",
-      "notes": "DMA3 transfer queue and VBlank graphics sync"
+      "notes": "DMA3 transfer queue (0x080010F8..0x080014EC) and heap allocator"
+    },
+    {
+      "name": "m4a_audio",
+      "src": "src/m4a.c",
+      "start": "0x080F6E60",
+      "end": "0x080F86F0",
+      "status": "queued",
+      "notes": "Nintendo MusicPlayer2000 C layer"
     }
   ]
 }

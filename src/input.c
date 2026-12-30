@@ -85,3 +85,63 @@ u8 Input_IsReplaying(void)
 {
     return gInputCtrl.replayMode;
 }
+
+// 0x08002DA0
+void Input_SetRepeatParams(u8 delay, u8 interval)
+{
+    gInputCtrl.repeatDelay = delay;
+    gInputCtrl.repeatInterval = interval;
+}
+
+// 0x08002DB4
+void Input_SetTriggerMask(u16 mask)
+{
+    gInputCtrl.triggered = 0;
+    gInputCtrl.triggerMask = mask;
+}
+
+// 0x08002DC4
+u16 Input_GetTriggered(void)
+{
+    return gInputCtrl.triggered;
+}
+
+// 0x08002DD0
+struct KeyState *Input_GetKeyState(void)
+{
+    return &gKeyState;
+}
+
+// 0x08002DD8
+u8 Input_KeyMaskToId(u16 mask)
+{
+    if (mask & 0x0001)
+        return 1;
+    if (mask & 0x0002)
+        return 2;
+    if (mask & 0x0004)
+        return 6;
+    if (mask & 0x0008)
+        return 5;
+    if (mask & 0x0010)
+        return 8;
+    if (mask & 0x0020)
+        return 7;
+    if (mask & 0x0040)
+        return 9;
+    if (mask & 0x0080)
+        return 10;
+    if (mask & 0x0100)
+        return 4;
+    if (mask & 0x0200)
+        return 3;
+    return 0;
+}
+
+// 0x08002E64
+u8 Input_GetMatchedKeyId(u16 pressedMask, u16 heldMask, u16 repeatedMask)
+{
+    return Input_KeyMaskToId((pressedMask & gKeyState.pressed)
+                           | (heldMask & gKeyState.held)
+                           | (repeatedMask & gKeyState.repeated));
+}

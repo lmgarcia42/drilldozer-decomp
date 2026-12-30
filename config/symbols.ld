@@ -79,3 +79,17 @@ PROVIDE(gSpriteAffineReservedCount = 0x080FAF38);
 PROVIDE(gDefaultSprite          = 0x080FAF48);
 PROVIDE(gSpriteOamTemplates     = 0x080FAF78);
 PROVIDE(gSpriteAnimFuncs        = 0x080FAFD8);
+
+/* oam */
+PROVIDE(gOamBuffer              = 0x02020DA4);
+PROVIDE(gOamAffineBuffer        = 0x020211A4);
+PROVIDE(gOamCount               = 0x020212A4);
+
+/* gbp_rumble */
+PROVIDE(gGbpHandshake           = 0x030019E0);
+PROVIDE(gGbpSendData            = 0x030019EC);
+PROVIDE(gGbpRecvData            = 0x030019F0);
+PROVIDE(gGbpState               = 0x030019F4);
+PROVIDE(gGbpLinkMode            = 0x030019F5);
+PROVIDE(gGbpDeviceParam         = 0x030019F8);
+PROVIDE(gRumblePort             = 0x020391C8);

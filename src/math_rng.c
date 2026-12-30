@@ -42,7 +42,6 @@ extern const struct Sprite gDefaultSprite;
 extern const union OamData gSpriteOamTemplates[];
 extern const u32 gSpriteAnimFuncs[];
 
-void Sub_08002AB8(void);
 u16 Sub_080065D0(u16 arg0, u16 arg1, u16 arg2);
 void Sub_080066B8(u16 tileNum, u16 tileCount);
 void Sub_08006724(u32 arg0, u32 arg1);
@@ -218,7 +217,7 @@ void Sprite_InitAffinePool(u8 mode)
 void Sprite_InitSystem(u8 mode)
 {
     gSpriteUnk_020239C8 = 0;
-    Sub_08002AB8();
+    Oam_Reset();
     Sprite_ResetPool();
     Sprite_ResetOrder();
     Sprite_InitAffinePool(mode);

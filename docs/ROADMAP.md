@@ -10,11 +10,13 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 
 ### Milestone 1 — Hardware & Engine Core (~0x0800024C–0x08003500 & ~0x080F5EE0–0x080F8FB4)
 - [x] `rumble` (`0x080F8DE4–0x080F8FB4`, 464 B) — Cartridge GPIO rumble + thermal PWM driver
-- [x] `input` (`0x08002C80–0x08002DA0`, 288 B) — `REG_KEYINPUT` polling, edge/repeat, replay hooks
+- [x] `oam` + `input` (`0x08002AB8–0x08002E98`, 992 B + 16 B `.rodata`) — OAM buffer/affine matrix manager + complete `REG_KEYINPUT` polling, edge/repeat, replay hooks & key-ID decoder
 - [x] `input_replay` (`0x080C1F44–0x080C204C`, 264 B) — RLE demo/attract-mode input stream decoder
 - [x] `main_core` (`0x0800024C–0x08000508`, 700 B) — `AgbMain`, VBlank frame sync, IRQ init & callbacks
-- [ ] `dma_gfx` (`0x08000700–0x08001500`) — DMA3 transfer queue & display register sync
-- [x] `rumble_mgr` (`0x080C31FC–0x080C376C`, 1,392 B) — High-level rumble pattern & 3-gear drill haptic manager (10 funcs, 100% natural C)
+- [x] `irq_dma` (`0x08000508–0x080010F8`, 3,056 B + 4 B `.rodata`) — IRQ handlers, task pool, BG config & display register sync
+- [ ] `dma_heap` (`0x080010F8–0x08001800`) — DMA3 transfer queue & heap allocator
+- [x] `math_rng` (`0x080050F4–0x08005610`, 1,308 B) — Sin/Cos, RNG, CRC16, DMA0 & Sprite alloc core
+- [x] `gbp_rumble` + `rumble_mgr` (`0x080C2CCC–0x080C376C`, 2,720 B + 8 B `.rodata`) — Game Boy Player serial rumble driver & high-level 3-gear drill haptic manager (21 funcs, 0 FAKEMATCH)
 - [x] `agb_flash` + `sram_lib` (`0x080F8750–0x080F8DE4`, 1,684 B + 140 B `.rodata`) — Nintendo AGB Flash & SRAM libraries (`-O1`, 21 funcs, 0 FAKEMATCH)
 - [ ] `m4a_audio` (`0x080F6E60–0x080F86F0`) — Nintendo MusicPlayer2000 C layer
 

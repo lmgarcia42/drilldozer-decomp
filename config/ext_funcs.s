@@ -24,9 +24,6 @@
 .global InputReplay_LoadStream
 .thumb_set InputReplay_LoadStream, 0x080051C4
 
-.global Input_GetKeyState
-.thumb_set Input_GetKeyState, 0x08002DD0
-
 .global Heap_Init
 .thumb_set Heap_Init, 0x080016B0
 
@@ -47,18 +44,6 @@
 
 .global Sub_080C2B94
 .thumb_set Sub_080C2B94, 0x080C2B94
-
-.global GbpRumble_InitA
-.thumb_set GbpRumble_InitA, 0x080C2CCC
-
-.global GbpRumble_InitB
-.thumb_set GbpRumble_InitB, 0x080C2CD8
-
-.global GbpRumble_SerialIsr
-.thumb_set GbpRumble_SerialIsr, 0x080C2D8C
-
-.global GbpRumble_Timer3Isr
-.thumb_set GbpRumble_Timer3Isr, 0x080C31C0
 
 .global Sub_0802C7E8
 .thumb_set Sub_0802C7E8, 0x0802C7E8
@@ -99,9 +84,6 @@
 .global Sub_080660D8
 .thumb_set Sub_080660D8, 0x080660D8
 
-.global GbpRumble_GetStatus
-.thumb_set GbpRumble_GetStatus, 0x080C2D80
-
 .global SoftReset
 .thumb_set SoftReset, 0x080F871C
 
@@ -126,8 +108,8 @@
 .global __umodsi3
 .thumb_set __umodsi3, 0x080F9274
 
-.global Sub_08002AB8
-.thumb_set Sub_08002AB8, 0x08002AB8
+.global ObjAffineSet
+.thumb_set ObjAffineSet, 0x080F8714
 
 .global Sub_080065D0
 .thumb_set Sub_080065D0, 0x080065D0
