@@ -941,3 +941,108 @@
 
 .global Sub_08080A74
 .thumb_set Sub_08080A74, 0x08080A74
+
+.global Sub_08006BF4
+.thumb_set Sub_08006BF4, 0x08006BF4
+
+.global Sub_08011A20
+.thumb_set Sub_08011A20, 0x08011A20
+
+.global Sub_08011F10
+.thumb_set Sub_08011F10, 0x08011F10
+
+.global Sub_0801AEF0
+.thumb_set Sub_0801AEF0, 0x0801AEF0
+
+.global Sub_0801AF20
+.thumb_set Sub_0801AF20, 0x0801AF20
+
+.global Sub_0801B064
+.thumb_set Sub_0801B064, 0x0801B064
+
+.global Sub_0801B0B4
+.thumb_set Sub_0801B0B4, 0x0801B0B4
+
+.global Sub_0801B2F4
+.thumb_set Sub_0801B2F4, 0x0801B2F4
+
+.global Sub_0801B5E0
+.thumb_set Sub_0801B5E0, 0x0801B5E0
+
+.global Sub_0801BF48
+.thumb_set Sub_0801BF48, 0x0801BF48
+
+.global Sub_0801BF58
+.thumb_set Sub_0801BF58, 0x0801BF58
+
+.global Sub_0801BF68
+.thumb_set Sub_0801BF68, 0x0801BF68
+
+.global Sub_0801BF7C
+.thumb_set Sub_0801BF7C, 0x0801BF7C
+
+.global Sub_0801C084
+.thumb_set Sub_0801C084, 0x0801C084
+
+.global Sub_0801CE04
+.thumb_set Sub_0801CE04, 0x0801CE04
+
+.global Sub_0801CE10
+.thumb_set Sub_0801CE10, 0x0801CE10
+
+.global Sub_080242E0
+.thumb_set Sub_080242E0, 0x080242E0
+
+.global Sub_080243E0
+.thumb_set Sub_080243E0, 0x080243E0
+
+.global Sub_0802443C
+.thumb_set Sub_0802443C, 0x0802443C
+
+.global Sub_08024494
+.thumb_set Sub_08024494, 0x08024494
+
+.global Sub_080244BC
+.thumb_set Sub_080244BC, 0x080244BC
+
+.global Sub_08024570
+.thumb_set Sub_08024570, 0x08024570
+
+.global Sub_08024584
+.thumb_set Sub_08024584, 0x08024584
+
+.global Sub_0802479C
+.thumb_set Sub_0802479C, 0x0802479C
+
+.global Sub_0802BBF8
+.thumb_set Sub_0802BBF8, 0x0802BBF8
+
+.global Sub_080305C0
+.thumb_set Sub_080305C0, 0x080305C0
+
+.global Sub_080560D8
+.thumb_set Sub_080560D8, 0x080560D8
+
+.global Sub_08056110
+.thumb_set Sub_08056110, 0x08056110
+
+.global Sub_08056134
+.thumb_set Sub_08056134, 0x08056134
+
+.global Sub_08056150
+.thumb_set Sub_08056150, 0x08056150
+
+.global Sub_080762F8
+.thumb_set Sub_080762F8, 0x080762F8
+
+.global Sub_080763D4
+.thumb_set Sub_080763D4, 0x080763D4
+
+.global Sub_08095C64
+.thumb_set Sub_08095C64, 0x08095C64
+
+.global Sub_08095D34
+.thumb_set Sub_08095D34, 0x08095D34
+
+.global __modsi3
+.thumb_set __modsi3, 0x080F90BC

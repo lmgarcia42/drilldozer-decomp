@@ -265,6 +265,19 @@
       "rodata_end": "0x0823E320"
     },
     {
+      "name": "engine_22050",
+      "src": "src/engine_22050.c",
+      "start": "0x08022050",
+      "end": "0x080242E0",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",

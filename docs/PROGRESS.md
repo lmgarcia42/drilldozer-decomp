@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-29 23:40
+- **Updated:** 2026-12-29 23:55
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **121,648 / 1,026,256 bytes (11.854%)** across **27** clean subsystem module(s)
+- **Matched Code:** **130,496 / 1,026,256 bytes (12.716%)** across **28** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -25,6 +25,7 @@
 | `player_ctrl` | `src/player_ctrl.c` | `0x08016034..0x08018E94` | 11,872 | MATCH |
 | `engine_1e004` | `src/engine_1e004.c` | `0x0801E004..0x08020700` | 9,980 | MATCH |
 | `player_sprites` | `src/player_sprites.c` | `0x08020700..0x08021B98` | 5,272 | MATCH |
+| `engine_22050` | `src/engine_22050.c` | `0x08022050..0x080242E0` | 8,848 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
