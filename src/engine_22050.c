@@ -378,7 +378,7 @@ void Sub_0802268C(struct GameState *gs)
     }
 }
 
-void Sub_080226F0(void)
+void Sub_080226F0(struct GameState *gs)
 {
     s32 i;
     struct MoneyDisplay *display;

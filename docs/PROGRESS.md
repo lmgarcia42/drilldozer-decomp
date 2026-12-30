@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 09:53
+- **Updated:** 2026-12-30 10:04
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **375,480 / 1,026,256 bytes (36.587%)** across **82** clean subsystem module(s)
+- **Matched Code:** **404,064 / 1,026,256 bytes (39.373%)** across **88** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -34,6 +34,7 @@
 | `engine_1a004` | `src/engine_1a004.c` | `0x0801A004..0x0801CF78` | 12,148 | MATCH |
 | `engine_1e004` | `src/engine_1e004.c` | `0x0801E004..0x08020700` | 9,980 | MATCH |
 | `player_sprites` | `src/player_sprites.c` | `0x08020700..0x08021B98` | 5,272 | MATCH |
+| `engine_21b98` | `src/engine_21b98.c` | `0x08021B98..0x08022050` | 1,208 | MATCH |
 | `engine_22050` | `src/engine_22050.c` | `0x08022050..0x080242E0` | 8,848 | MATCH |
 | `engine_2704c` | `src/engine_2704c.c` | `0x0802704C..0x0802A568` | 13,596 | MATCH |
 | `save` | `src/save.c` | `0x0802C010..0x0802C860` | 2,128 | MATCH |
@@ -72,8 +73,13 @@
 | `engine_54070` | `src/engine_54070.c` | `0x08054070..0x080560B0` | 8,256 | MATCH |
 | `engine_5a078` | `src/engine_5a078.c` | `0x0805A078..0x0805B9F0` | 6,520 | MATCH |
 | `engine_5b9f0` | `src/engine_5b9f0.c` | `0x0805B9F0..0x0805D46C` | 6,780 | MATCH |
+| `engine_5d46c` | `src/engine_5d46c.c` | `0x0805D46C..0x0805E420` | 4,020 | MATCH |
+| `engine_5e420` | `src/engine_5e420.c` | `0x0805E420..0x08060144` | 7,460 | MATCH |
 | `engine_60144` | `src/engine_60144.c` | `0x08060144..0x0806165C` | 5,400 | MATCH |
 | `engine_6165c` | `src/engine_6165c.c` | `0x0806165C..0x080622EC` | 3,216 | MATCH |
+| `engine_622ec` | `src/engine_622ec.c` | `0x080622EC..0x0806412C` | 7,744 | MATCH |
+| `engine_6412c` | `src/engine_6412c.c` | `0x0806412C..0x08064C70` | 2,884 | MATCH |
+| `engine_64c70` | `src/engine_64c70.c` | `0x08064C70..0x08066104` | 5,268 | MATCH |
 | `engine_66104` | `src/engine_66104.c` | `0x08066104..0x0806763C` | 5,432 | MATCH |
 | `engine_6763c` | `src/engine_6763c.c` | `0x0806763C..0x08068E0C` | 6,096 | MATCH |
 | `engine_68e0c` | `src/engine_68e0c.c` | `0x08068E0C..0x08069EC0` | 4,276 | MATCH |

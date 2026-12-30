@@ -34,11 +34,12 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `375,480 / 1,026,256` bytes (`36.587%`) across 82 modules (`docs/PROGRESS.md` is authoritative).
-- **Claude is currently driving** (Gemini quota out until ~13:27 EST 2026-12-30). Parallel workers own `0x080560B0..0x08066104` (`build/w26..w28`) and `0x0806C144..0x08072100` (`build/w31`); do NOT touch their `src/engine_5*`..`engine_7*` files from the hourly sprint.
-- **Hourly sprint next:** `engine_21b98` (`0x08021B98..0x08022050`, 1,208 B), then the other gaps in `config/queue.json`. `engine_11ba8` is done.
-- **Next parallel block:** `0x08072100+`. Merge finished sandboxes with `python build/merge_w.py w26 ...` (local helper), then run the full gate.
+- **Progress:** `404,064 / 1,026,256` bytes (`39.373%`) across 88 modules (`docs/PROGRESS.md` is authoritative).
+- **Claude is currently driving** (Gemini quota out until ~13:27 EST 2026-12-30). w27/w28 are merged. Parallel workers still own `0x080560B0..0x0805A078` (`build/w26`) and `0x0806C144..0x08072100` (`build/w31`); do NOT touch their uncommitted `src/engine_5*`..`engine_7*` files from the hourly sprint.
+- **Hourly sprint next:** `engine_1cf78` (`0x0801CF78..0x0801E004`, 4,236 B; split it), then the other gaps in `config/queue.json`. `engine_21b98` is done.
+- **Next parallel block:** `0x08072100+`. Merge finished sandboxes with `python build/merge_w.py w26` (local helper), then run the full gate.
 - **Active Blockers:** `map_break_blocks` (`0x0800896C..0x08008DFC`, 2 funcs, 1,168 B) and `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 1 func, 180 B — `r5`/`r6` regalloc diff); see `docs/BLOCKERS.md`. Find non-natural matches with `grep -rn FAKEMATCH src`.
+- **Struct cleanup owed:** `BossWork60144` (full layout in `engine_5e420.h`, reduced in `engine_60144.h`); `StoryEvent` (`engine_64c70.h`) = `Unk66104` (`engine_66104.h`).
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
 - **Adding a module:** add `name/src/start/end` (plus optional `rodata_start/rodata_end` for split `.rodata` and `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.
 - **Zero-mutation flag test:** `tools/test_flags.py` writes a temporary `build/_test_flags_modules.json` and passes `--config` to `build_rom.py`, leaving `config/modules.json` untouched.

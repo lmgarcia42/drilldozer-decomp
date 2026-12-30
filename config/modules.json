@@ -384,6 +384,19 @@
       "rodata_end": "0x0823E320"
     },
     {
+      "name": "engine_21b98",
+      "src": "src/engine_21b98.c",
+      "start": "0x08021B98",
+      "end": "0x08022050",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_22050",
       "src": "src/engine_22050.c",
       "start": "0x08022050",
@@ -880,6 +893,32 @@
       ]
     },
     {
+      "name": "engine_5d46c",
+      "src": "src/engine_5d46c.c",
+      "start": "0x0805D46C",
+      "end": "0x0805E420",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_5e420",
+      "src": "src/engine_5e420.c",
+      "start": "0x0805E420",
+      "end": "0x08060144",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_60144",
       "src": "src/engine_60144.c",
       "start": "0x08060144",
@@ -897,6 +936,45 @@
       "src": "src/engine_6165c.c",
       "start": "0x0806165C",
       "end": "0x080622EC",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_622ec",
+      "src": "src/engine_622ec.c",
+      "start": "0x080622EC",
+      "end": "0x0806412C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_6412c",
+      "src": "src/engine_6412c.c",
+      "start": "0x0806412C",
+      "end": "0x08064C70",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_64c70",
+      "src": "src/engine_64c70.c",
+      "start": "0x08064C70",
+      "end": "0x08066104",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",

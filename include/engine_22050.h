@@ -126,9 +126,12 @@ struct ItemScene
     /* 0x08 */ struct SpriteObj *spriteB;
     /* 0x0C */ u8 unk0C[0x3C];
     /* 0x48 */ u8 burstDone;
-    /* 0x49 */ u8 unk49[2];
+    /* 0x49 */ u8 state;
+    /* 0x4A */ u8 timer;
     /* 0x4B */ u8 lettersDone;
     /* 0x4C */ u8 ending;
+    /* 0x4D */ u8 choice;                       // answer given to the continue prompt, 0: continue
+    /* 0x50 */ s32 promptDone;
 };
 
 struct SceneShake
@@ -325,7 +328,7 @@ const u8 *Sub_080225B8(void);
 const u8 *Sub_080225C0(void);
 void Sub_080225C8(struct GameState *gs);
 void Sub_0802268C(struct GameState *gs);
-void Sub_080226F0(void);
+void Sub_080226F0(struct GameState *gs);
 void Sub_08022730(struct Task *task, void *arg);
 bool32 Sub_08022734(struct ItemScene *scene, s32 x, s32 y, s32 kind);
 void Sub_08022854(struct Task *task, struct SceneDebris *debris);

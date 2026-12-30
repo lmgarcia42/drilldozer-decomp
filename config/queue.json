@@ -242,15 +242,15 @@
       "src": "src/engine_21b98.c",
       "start": "0x08021B98",
       "end": "0x08022050",
-      "status": "next",
-      "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
+      "status": "done",
+      "notes": "Defeat cutscene + continue prompt task (3 functions, 1,208 B, 100% natural C, 0 FAKEMATCH)"
     },
     {
       "name": "engine_1cf78",
       "src": "src/engine_1cf78.c",
       "start": "0x0801CF78",
       "end": "0x0801E004",
-      "status": "queued",
+      "status": "next",
       "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
     },
     {
