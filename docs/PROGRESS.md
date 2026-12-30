@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 11:08
+- **Updated:** 2026-12-30 14:42
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **498,408 / 1,026,256 bytes (48.566%)** across **110** clean subsystem module(s)
+- **Matched Code:** **505,816 / 1,026,256 bytes (49.288%)** across **113** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -108,6 +108,9 @@
 | `engine_7eb3c` | `src/engine_7eb3c.c` | `0x0807EB3C..0x0807FE6C` | 4,912 | MATCH |
 | `engine_7fe6c` | `src/engine_7fe6c.c` | `0x0807FE6C..0x08080DE4` | 3,960 | MATCH |
 | `engine_80de4` | `src/engine_80de4.c` | `0x08080DE4..0x080821B0` | 5,068 | MATCH |
+| `engine_821b0` | `src/engine_821b0.c` | `0x080821B0..0x08083010` | 3,680 | MATCH |
+| `engine_83010` | `src/engine_83010.c` | `0x08083010..0x08083B50` | 2,880 | MATCH |
+| `engine_83b50` | `src/engine_83b50.c` | `0x08083B50..0x08083EA0` | 848 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |

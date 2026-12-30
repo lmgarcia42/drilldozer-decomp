@@ -297,9 +297,6 @@
 .global Sub_0807CD3C
 .thumb_set Sub_0807CD3C, 0x0807CD3C
 
-.global Sub_08082BC4
-.thumb_set Sub_08082BC4, 0x08082BC4
-
 .global Sub_080A2288
 .thumb_set Sub_080A2288, 0x080A2288
 
@@ -574,9 +571,6 @@
 
 
 
-
-.global Sub_08083858
-.thumb_set Sub_08083858, 0x08083858
 
 .global Sub_0809AD7C
 .thumb_set Sub_0809AD7C, 0x0809AD7C
@@ -916,3 +910,9 @@
 .thumb_set Sub_08076894, 0x08076894
 .global Sub_0807697C
 .thumb_set Sub_0807697C, 0x0807697C
+
+/* Merged from w34 */
+.global Sub_08019DC8
+.thumb_set Sub_08019DC8, 0x08019DC8
+.global Sub_080B5228
+.thumb_set Sub_080B5228, 0x080B5228

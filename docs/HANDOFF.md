@@ -34,10 +34,10 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `498,408 / 1,026,256` bytes (`48.566%`) across 110 modules (`docs/PROGRESS.md` is authoritative).
-- **Claude Code is driving again** (since 14:15 EST 2026-12-30). Lighter-model worker trial: w32 Sonnet 5.6 low, w33 Haiku 5.5 medium, w34 Opus 5.6 low, w35 Sonnet 5.6 medium; measure with `python build/usage.py`. Parallel workers own `0x0807642C..0x08078004` (`build/w32`), `0x0807BA04..0x0807BAD4` + `0x0807CC54..0x0807DF58` (`build/w33`), `0x080821B0..0x08083EA0` (`build/w34`), `0x08083EA0..0x0808A130` (`build/w35`); do NOT touch their uncommitted `src/engine_7*`/`engine_8*` files from the hourly sprint.
+- **Progress:** `505,816 / 1,026,256` bytes (`49.288%`) across 113 modules (`docs/PROGRESS.md` is authoritative).
+- **Claude Code is driving again** (since 14:15 EST 2026-12-30). Lighter-model worker trial: w32 Sonnet 5.6 low, w33 Haiku 5.5 medium (gave up after 420 B; rest reassigned to Sonnet 5.6 medium), w34 Opus 5.6 low (done, all matched), w36 Opus 5.6 low, w35 Sonnet 5.6 medium; measure with `python build/usage.py`. Parallel workers own `0x0807642C..0x08078004` (`build/w32`), `0x0807CC54..0x0807DF58` (`build/w33`), `0x08083EA0..0x0808A130` (`build/w35`), `0x0808A130..0x08090064` (`build/w36`); `0x0807BA04..0x0807BAD4` is one hard function still open; do NOT touch their uncommitted `src/engine_7*`..`engine_90*` files from the hourly sprint.
 - **Hourly sprint next:** `engine_1cf78` (`0x0801CF78..0x0801E004`, 4,236 B; split it), then the other gaps in `config/queue.json`. `engine_21b98` is done.
-- **Next parallel block:** `0x0808A130+`. Merge finished sandboxes with `python build/merge_w.py w26` (local helper), then run the full gate.
+- **Next parallel block:** `0x08090064+` (worker rules: `build/WORKER_RULES.md`). Merge finished sandboxes with `python build/merge_w.py w26` (local helper), then run the full gate.
 - **Active Blockers:** `map_break_blocks` (`0x0800896C..0x08008DFC`, 2 funcs, 1,168 B) and `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 1 func, 180 B — `r5`/`r6` regalloc diff); see `docs/BLOCKERS.md`. Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **Struct cleanup owed:** `BossWork60144` (full layout in `engine_5e420.h`, reduced in `engine_60144.h`); `StoryEvent` (`engine_64c70.h`) = `Unk66104` (`engine_66104.h`).
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
