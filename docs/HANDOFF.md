@@ -34,7 +34,7 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `169,360 / 1,026,256` bytes (`16.503%`) across 40 modules (latest: `engine_0e9e8` `0x0800E9E8..0x0800EBDC` 500 B / 2 funcs + `engine_0ec90` `0x0800EC90..0x0800F07C` 1,004 B / 6 funcs, 0 FAKEMATCH). Next up in `config/queue.json`: `engine_11338` (`0x08011338..0x08011704`, 972 B).
+- **Progress:** `170,332 / 1,026,256` bytes (`16.597%`) across 41 modules (latest: `engine_11338` `0x08011338..0x08011704` 972 B / 2 funcs, 0 FAKEMATCH). Next up in `config/queue.json`: `engine_11704` (`0x08011704..0x08011BA8`, 1,188 B).
 - **Active Blockers:** `map_break_blocks` (`0x0800896C..0x08008DFC`, 2 funcs, 1,168 B) and `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 1 func, 180 B — `r5`/`r6` regalloc diff); see `docs/BLOCKERS.md`. Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
 - **Adding a module:** add `name/src/start/end` (plus optional `rodata_start/rodata_end` for split `.rodata` and `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.

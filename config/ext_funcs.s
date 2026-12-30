@@ -582,12 +582,6 @@
 .global Sub_0800B534
 .thumb_set Sub_0800B534, 0x0800B534
 
-.global Sub_08011338
-.thumb_set Sub_08011338, 0x08011338
-
-.global Sub_08011600
-.thumb_set Sub_08011600, 0x08011600
-
 .global Sub_08011704
 .thumb_set Sub_08011704, 0x08011704
 

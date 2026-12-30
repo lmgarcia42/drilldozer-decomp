@@ -218,15 +218,15 @@
       "src": "src/engine_11338.c",
       "start": "0x08011338",
       "end": "0x08011704",
-      "status": "next",
-      "notes": "First contiguous slice after engine_0f07c (2 functions: Sub_08011338 + Sub_08011600, 972 B; confirm boundaries with --asm)"
+      "status": "done",
+      "notes": "Complete 2-function player camera scroll step calculation & camera-rect clamping (972 B, 100% natural C, 0 FAKEMATCH)"
     },
     {
       "name": "engine_11704",
       "src": "src/engine_11704.c",
       "start": "0x08011704",
       "end": "0x08011BA8",
-      "status": "queued",
+      "status": "next",
       "notes": "Contiguous player/room accessor & event helpers slice (1,188 B; confirm boundaries with --asm)"
     },
     {
