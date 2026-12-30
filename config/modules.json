@@ -209,6 +209,19 @@
       ]
     },
     {
+      "name": "engine_12000",
+      "src": "src/engine_12000.c",
+      "start": "0x08012008",
+      "end": "0x08016034",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "player_ctrl",
       "src": "src/player_ctrl.c",
       "start": "0x08016034",
