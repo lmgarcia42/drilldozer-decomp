@@ -166,12 +166,28 @@
       "notes": "Complete 13-function special-block, map/parallax table accessors & clipped tilemap edge updater (1,380 B, 0 FAKEMATCH)"
     },
     {
+      "name": "map_break_tiles",
+      "src": "src/map_break_tiles.c",
+      "start": "0x08008DFC",
+      "end": "0x08009138",
+      "status": "done",
+      "notes": "Complete MapBlock_GetBreakTiles damage-stage metatile lookup & switch table (828 B, 100% natural C, 0 FAKEMATCH)"
+    },
+    {
       "name": "map_break_blocks",
       "src": "src/map_break_blocks.c",
       "start": "0x0800896C",
-      "end": "0x08009138",
+      "end": "0x08008DFC",
+      "status": "blocked",
+      "notes": "Time-boxed (2 funcs: MapBlock_UpdateBroken + MapBlock_BreakAt, 1,168 B); see docs/BLOCKERS.md for 32x32 regalloc diff"
+    },
+    {
+      "name": "engine_0e508",
+      "src": "src/engine_0e508.c",
+      "start": "0x0800E508",
+      "end": "0x0800F07C",
       "status": "next",
-      "notes": "Breakable block uncovering & metatile update helpers right after map_layer"
+      "notes": "Contiguous gap between engine_0c428 and engine_0f07c (confirm slice boundaries with --asm)"
     }
   ]
 }

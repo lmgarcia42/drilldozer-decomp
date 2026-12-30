@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 00:21
+- **Updated:** 2026-12-30 04:13
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **165,780 / 1,026,256 bytes (16.154%)** across **36** clean subsystem module(s)
+- **Matched Code:** **166,608 / 1,026,256 bytes (16.235%)** across **37** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -17,6 +17,7 @@
 | `math_rng` | `src/math_rng.c` | `0x080050F4..0x08005610` | 1,308 | MATCH |
 | `sprite_core` | `src/sprite_core.c` | `0x08005610..0x08006BF4` | 5,604 | MATCH |
 | `map_layer` | `src/map_layer.c` | `0x08006C48..0x0800896C` | 7,460 | MATCH |
+| `map_break_tiles` | `src/map_break_tiles.c` | `0x08008DFC..0x08009138` | 828 | MATCH |
 | `map_table_tilemap` | `src/map_table_tilemap.c` | `0x08009138..0x0800969C` | 1,380 | MATCH |
 | `game_init` | `src/game_init.c` | `0x0800969C..0x08009878` | 476 | MATCH |
 | `game_state` | `src/game_state.c` | `0x08009878..0x0800C428` | 11,184 | MATCH |

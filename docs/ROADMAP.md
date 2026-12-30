@@ -17,7 +17,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `dma_heap` (`0x080010F8–0x08002AB8`, 6,592 B) — DMA3 transfer queue & heap allocator
 - [x] `math_rng` (`0x080050F4–0x08005610`, 1,308 B) — Sin/Cos, RNG, CRC16, DMA0 & Sprite alloc core
 - [x] `sprite_core` + `map_layer` (`0x08005610–0x08006BF4`, `0x08006C48–0x0800896C`, 13,064 B) — Sprite engine & BG map layer renderer
-- [x] `map_table_tilemap` (`0x08009138–0x0800969C`, 1,380 B) — Special linked-layer blocks, map/parallax table accessors & clipped tilemap edge updater
+- [x] `map_break_tiles` + `map_table_tilemap` (`0x08008DFC–0x0800969C`, 2,208 B) — Breakable-block damage-stage metatile lookup, special linked-layer blocks, map/parallax table accessors & clipped tilemap edge updater
 - [x] `game_init` + `game_state` + `engine_0c428` (`0x0800969C–0x0800E508`, 20,076 B) — Map/task/game startup helpers, core `GameState` machine & room engine
 - [x] `charge_fx` + `gbp_rumble` + `rumble_mgr` (`0x080C204C–0x080C376C`, 5,920 B + 400 B `.rodata`) — Charge FX, Game Boy Player serial rumble & 3-gear drill haptic manager
 - [x] `agb_flash` + `sram_lib` (`0x080F8750–0x080F8DE4`, 1,684 B + 140 B `.rodata`) — Nintendo AGB Flash & SRAM libraries (`-O1`, 21 funcs, 0 FAKEMATCH)

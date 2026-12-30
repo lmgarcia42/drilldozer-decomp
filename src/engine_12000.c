@@ -2622,7 +2622,7 @@ bool32 Sub_08015D14(u32 blockId)
 }
 
 // 0x08015D54
-u16 Sub_08015D54(struct MapLayer *layer, u32 position)
+s32 Sub_08015D54(struct MapLayer *layer, u32 position)
 {
     if (layer->blockBuffer == NULL)
     {

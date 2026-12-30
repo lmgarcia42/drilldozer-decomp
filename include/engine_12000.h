@@ -308,7 +308,7 @@ u8 Sub_08015C38(struct MapLayer *layer, s16 x, s16 y);
 u8 Sub_08015C7C(struct MapLayer *layer, s16 x, s16 y);
 u8 Sub_08015CCC(struct MapLayer *layer, s16 x, s16 y);
 bool32 Sub_08015D14(u32 blockId);
-u16 Sub_08015D54(struct MapLayer *layer, u32 position);
+s32 Sub_08015D54(struct MapLayer *layer, u32 position);
 bool32 Sub_08015D88(struct MapLayer *layer, const struct MapRect *rect);
 s16 Sub_08015EB8(struct MapLayer *layer, u8 vertical);
 u16 Sub_08015ED0(struct Room *room);

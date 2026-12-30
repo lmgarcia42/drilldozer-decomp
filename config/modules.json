@@ -157,6 +157,19 @@
       ]
     },
     {
+      "name": "map_break_tiles",
+      "src": "src/map_break_tiles.c",
+      "start": "0x08008DFC",
+      "end": "0x08009138",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "map_table_tilemap",
       "src": "src/map_table_tilemap.c",
       "start": "0x08009138",
