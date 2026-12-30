@@ -1785,6 +1785,114 @@
       ]
     },
     {
+      "name": "engine_95e60",
+      "src": "src/engine_95e60.c",
+      "start": "0x08095E60",
+      "end": "0x080963C4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "rodata_start": "0x083CF58C",
+      "rodata_end": "0x083CF5A4",
+      "name": "engine_963c4",
+      "src": "src/engine_963c4.c",
+      "start": "0x080963C4",
+      "end": "0x08097A28",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_97a28",
+      "src": "src/engine_97a28.c",
+      "start": "0x08097A28",
+      "end": "0x08098448",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "rodata_start": "0x083E78C8",
+      "rodata_end": "0x083E78E0",
+      "name": "engine_98448",
+      "src": "src/engine_98448.c",
+      "start": "0x08098448",
+      "end": "0x080995DC",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_995dc",
+      "src": "src/engine_995dc.c",
+      "start": "0x080995DC",
+      "end": "0x0809A0DC",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_9a0dc",
+      "src": "src/engine_9a0dc.c",
+      "start": "0x0809A0DC",
+      "end": "0x0809A938",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_9a938",
+      "src": "src/engine_9a938.c",
+      "start": "0x0809A938",
+      "end": "0x0809B6C4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_9b6c4",
+      "src": "src/engine_9b6c4.c",
+      "start": "0x0809B6C4",
+      "end": "0x0809BF10",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",

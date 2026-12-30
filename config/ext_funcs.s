@@ -438,12 +438,6 @@
 
 
 
-.global Sub_0809A78C
-.thumb_set Sub_0809A78C, 0x0809A78C
-
-.global Sub_0809A7D0
-.thumb_set Sub_0809A7D0, 0x0809A7D0
-
 .global Sub_08019D60
 .thumb_set Sub_08019D60, 0x08019D60
 
@@ -544,12 +538,6 @@
 
 
 
-
-.global Sub_0809AD7C
-.thumb_set Sub_0809AD7C, 0x0809AD7C
-
-.global Sub_0809B648
-.thumb_set Sub_0809B648, 0x0809B648
 
 .global Sub_080A512C
 .thumb_set Sub_080A512C, 0x080A512C
@@ -712,8 +700,6 @@
 .thumb_set Sub_080B1850, 0x080B1850
 .global Sub_080B1E40
 .thumb_set Sub_080B1E40, 0x080B1E40
-.global Sub_08097930
-.thumb_set Sub_08097930, 0x08097930
 .global Sub_080C38A4
 .thumb_set Sub_080C38A4, 0x080C38A4
 .global Sub_080C38EC
@@ -809,10 +795,6 @@
 .thumb_set __negdf2, 0x080FA03C
 .global Sub_08019F64
 .thumb_set Sub_08019F64, 0x08019F64
-.global Sub_08097840
-.thumb_set Sub_08097840, 0x08097840
-.global Sub_0809951C
-.thumb_set Sub_0809951C, 0x0809951C
 .global Sub_080B6830
 .thumb_set Sub_080B6830, 0x080B6830
 .global Sub_080B6DB4
@@ -890,7 +872,39 @@
 .thumb_set Sub_08092C88, 0x08092C88
 .global Sub_08094260
 .thumb_set Sub_08094260, 0x08094260
-.global Sub_080962CC
-.thumb_set Sub_080962CC, 0x080962CC
 .global Sub_08019928
 .thumb_set Sub_08019928, 0x08019928
+
+/* Merged from w38 */
+.global Sub_080A0AB8
+.thumb_set Sub_080A0AB8, 0x080A0AB8
+.global Sub_080E59C4
+.thumb_set Sub_080E59C4, 0x080E59C4
+.global Sub_080F3CC0
+.thumb_set Sub_080F3CC0, 0x080F3CC0
+.global Sub_080F47F4
+.thumb_set Sub_080F47F4, 0x080F47F4
+.global Sub_0809C49C
+.thumb_set Sub_0809C49C, 0x0809C49C
+.global Sub_0809C4EC
+.thumb_set Sub_0809C4EC, 0x0809C4EC
+.global Sub_0809C52C
+.thumb_set Sub_0809C52C, 0x0809C52C
+.global Sub_0809C554
+.thumb_set Sub_0809C554, 0x0809C554
+.global Sub_0809C5C4
+.thumb_set Sub_0809C5C4, 0x0809C5C4
+.global Sub_0809C644
+.thumb_set Sub_0809C644, 0x0809C644
+.global Sub_0809C6DC
+.thumb_set Sub_0809C6DC, 0x0809C6DC
+.global Sub_0809C6FC
+.thumb_set Sub_0809C6FC, 0x0809C6FC
+.global Sub_0809C778
+.thumb_set Sub_0809C778, 0x0809C778
+.global Sub_0809C878
+.thumb_set Sub_0809C878, 0x0809C878
+.global Sub_0809C8B4
+.thumb_set Sub_0809C8B4, 0x0809C8B4
+.global Sub_0809C964
+.thumb_set Sub_0809C964, 0x0809C964
