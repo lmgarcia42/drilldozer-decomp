@@ -45,3 +45,20 @@ PROVIDE(gIntrTableRom      = 0x080FAB1C);
 PROVIDE(gDrillRumbleBase   = 0x08451BC0);
 PROVIDE(gDrillRumbleAmp    = 0x08451BC3);
 PROVIDE(gDrillRumbleFreq   = 0x08451BC6);
+
+/* irq_dma */
+PROVIDE(gBgControl         = 0x03000010);
+PROVIDE(gDispRegBuffer     = 0x03000028);
+PROVIDE(gDispRegQueue      = 0x03000088);
+PROVIDE(gIrqEnableDirty    = 0x030000E8);
+PROVIDE(gIrqEnableFlags    = 0x030000EA);
+PROVIDE(gDmaRequests       = 0x030000F0);
+PROVIDE(gDmaLocked         = 0x030008F0);
+PROVIDE(gDmaCursor         = 0x030008F1);
+PROVIDE(gIrqState          = 0x03004B30);
+PROVIDE(gTasks             = 0x02020000);
+PROVIDE(gTaskFreeStack     = 0x02020B40);
+PROVIDE(gTaskFreeIndex     = 0x02020D80);
+PROVIDE(gTaskListHead      = 0x02020D84);
+PROVIDE(gCurrentTask       = 0x02020D88);
+PROVIDE(gSoundMainDisabled = 0x02035890);

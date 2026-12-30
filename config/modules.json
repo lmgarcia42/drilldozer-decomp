@@ -19,6 +19,21 @@
       "end": "0x08000508"
     },
     {
+      "name": "irq_dma",
+      "src": "src/irq_dma.c",
+      "start": "0x08000508",
+      "end": "0x080010F8",
+      "rodata_start": "0x080FAB54",
+      "rodata_end": "0x080FAB58",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input",
       "src": "src/input.c",
       "start": "0x08002C80",

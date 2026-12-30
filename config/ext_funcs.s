@@ -30,41 +30,11 @@
 .global Input_GetKeyState
 .thumb_set Input_GetKeyState, 0x08002DD0
 
-.global Main_SoftReset
-.thumb_set Main_SoftReset, 0x08000710
-
-.global Main_VBlankIntrWait
-.thumb_set Main_VBlankIntrWait, 0x080006A8
-
-.global Gfx_InitDisplay
-.thumb_set Gfx_InitDisplay, 0x080010C0
-
-.global Gfx_ResetRegs
-.thumb_set Gfx_ResetRegs, 0x08000E78
-
-.global Gfx_InitOam
-.thumb_set Gfx_InitOam, 0x08000994
-
 .global Heap_Init
 .thumb_set Heap_Init, 0x080016B0
 
 .global Gfx_InitBgSystem
 .thumb_set Gfx_InitBgSystem, 0x08001800
-
-.global Gfx_InitSubSystem
-.thumb_set Gfx_InitSubSystem, 0x08000820
-
-.global Gfx_FinishFrame
-.thumb_set Gfx_FinishFrame, 0x08000868
-
-.global Gfx_GetDispReg
-.thumb_set Gfx_GetDispReg, 0x08000F88
-
-.global Gfx_SetDispReg
-.thumb_set Gfx_SetDispReg, 0x08000F28
-
-.global Irq_EnableFlags
-.thumb_set Irq_EnableFlags, 0x0800102C
 
 .global Sub_08015A08
 .thumb_set Sub_08015A08, 0x08015A08
@@ -80,9 +50,6 @@
 
 .global Sub_080C2B94
 .thumb_set Sub_080C2B94, 0x080C2B94
-
-.global Irq_SetTimer3Callback
-.thumb_set Irq_SetTimer3Callback, 0x08000508
 
 .global GbpRumble_InitA
 .thumb_set GbpRumble_InitA, 0x080C2CCC
@@ -140,3 +107,21 @@
 
 .global GbpRumble_GetStatus
 .thumb_set GbpRumble_GetStatus, 0x080C2D80
+
+.global SoftReset
+.thumb_set SoftReset, 0x080F871C
+
+.global BgAffineSet
+.thumb_set BgAffineSet, 0x080F86F4
+
+.global m4aSoundVSync
+.thumb_set m4aSoundVSync, 0x080F68A4
+
+.global m4aSoundMain
+.thumb_set m4aSoundMain, 0x080F6FB8
+
+.global Dma_ProcessRequests
+.thumb_set Dma_ProcessRequests, 0x080010F8
+
+.global Dma_RequestCopy
+.thumb_set Dma_RequestCopy, 0x08001370
