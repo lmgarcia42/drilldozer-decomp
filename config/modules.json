@@ -114,6 +114,19 @@
       ]
     },
     {
+      "name": "game_state",
+      "src": "src/game_state.c",
+      "start": "0x08009878",
+      "end": "0x0800C428",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_0c428",
       "src": "src/engine_0c428.c",
       "start": "0x0800C428",

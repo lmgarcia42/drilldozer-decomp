@@ -199,3 +199,22 @@ PROVIDE(gUnk_082230F4            = 0x082230F4);
 PROVIDE(gUnk_08224A5C            = 0x08224A5C);
 PROVIDE(gUnk_08224BFC            = 0x08224BFC);
 PROVIDE(gUnk_08227150            = 0x08227150);
+
+/* game_state */
+PROVIDE(gUnk_02025A60           = 0x02025A60);
+PROVIDE(gGameState              = 0x020345C8);
+PROVIDE(gDebugMap               = 0x0203472C);
+PROVIDE(gPlayTime               = 0x02034730);
+PROVIDE(gExitRequest            = 0x02034734);
+PROVIDE(gDemoIndex              = 0x0203473C);
+PROVIDE(gSpawnInfo              = 0x02034748);
+PROVIDE(gUnk_02034758           = 0x02034758);
+PROVIDE(gUnk_02035888           = 0x02035888);
+PROVIDE(gMapInfo                = 0x0821B314);
+PROVIDE(gUnk_08221228           = 0x08221228);
+PROVIDE(gDemos                  = 0x08221BA4);
+PROVIDE(gGameStateFuncs         = 0x08221BBC);
+PROVIDE(gUnk_08221BDC           = 0x08221BDC);
+PROVIDE(gUnk_08221BF0           = 0x08221BF0);
+PROVIDE(gUnk_08221C04           = 0x08221C04);
+PROVIDE(gUnk_08221C18           = 0x08221C18);
