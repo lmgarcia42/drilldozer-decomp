@@ -14,11 +14,13 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `input_replay` (`0x080C1F44–0x080C204C`, 264 B) — RLE demo/attract-mode input stream decoder
 - [x] `main_core` (`0x0800024C–0x08000508`, 700 B) — `AgbMain`, VBlank frame sync, IRQ init & callbacks
 - [x] `irq_dma` (`0x08000508–0x080010F8`, 3,056 B + 4 B `.rodata`) — IRQ handlers, task pool, BG config & display register sync
-- [ ] `dma_heap` (`0x080010F8–0x08001800`) — DMA3 transfer queue & heap allocator
+- [x] `dma_heap` (`0x080010F8–0x08002AB8`, 6,592 B) — DMA3 transfer queue & heap allocator
 - [x] `math_rng` (`0x080050F4–0x08005610`, 1,308 B) — Sin/Cos, RNG, CRC16, DMA0 & Sprite alloc core
-- [x] `gbp_rumble` + `rumble_mgr` (`0x080C2CCC–0x080C376C`, 2,720 B + 8 B `.rodata`) — Game Boy Player serial rumble driver & high-level 3-gear drill haptic manager (21 funcs, 0 FAKEMATCH)
+- [x] `sprite_core` + `map_layer` (`0x08005610–0x08006BF4`, `0x08006C48–0x0800896C`, 13,064 B) — Sprite engine & BG map layer renderer
+- [x] `game_init` + `game_state` + `engine_0c428` (`0x0800969C–0x0800E508`, 20,076 B) — Map/task/game startup helpers, core `GameState` machine & room engine
+- [x] `charge_fx` + `gbp_rumble` + `rumble_mgr` (`0x080C204C–0x080C376C`, 5,920 B + 400 B `.rodata`) — Charge FX, Game Boy Player serial rumble & 3-gear drill haptic manager
 - [x] `agb_flash` + `sram_lib` (`0x080F8750–0x080F8DE4`, 1,684 B + 140 B `.rodata`) — Nintendo AGB Flash & SRAM libraries (`-O1`, 21 funcs, 0 FAKEMATCH)
-- [ ] `m4a_audio` (`0x080F6E60–0x080F86F0`) — Nintendo MusicPlayer2000 C layer
+- [x] `m4a_audio` (`0x080F6E60–0x080F86F0`, 6,288 B via `old_agbcc`) — Nintendo MusicPlayer2000 C layer
 
 ### Milestone 2 — Gameplay Core (Jill & the Red Dozer)
 - Trace callers of `rumble_mgr` (`0x080C3200+`) to locate **Jill's 3-gear drill controller**, movement physics, hitstop, and destructible tile collision.

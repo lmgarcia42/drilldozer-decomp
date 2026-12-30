@@ -97,17 +97,81 @@
       "name": "dma_heap",
       "src": "src/dma_heap.c",
       "start": "0x080010F8",
-      "end": "0x08001800",
-      "status": "next",
-      "notes": "DMA3 transfer queue (0x080010F8..0x080014EC) and heap allocator"
+      "end": "0x08002AB8",
+      "status": "done",
+      "notes": "Complete DMA3 transfer queue and heap allocator (6,592 B)"
     },
     {
       "name": "m4a_audio",
       "src": "src/m4a.c",
       "start": "0x080F6E60",
       "end": "0x080F86F0",
+      "status": "done",
+      "notes": "Nintendo MusicPlayer2000 C layer (6,288 B via old_agbcc)"
+    },
+    {
+      "name": "sprite_core",
+      "src": "src/sprite_core.c",
+      "start": "0x08005610",
+      "end": "0x08006BF4",
+      "status": "done",
+      "notes": "Sprite animation, tile allocator & affine engine (5,604 B)"
+    },
+    {
+      "name": "map_layer",
+      "src": "src/map_layer.c",
+      "start": "0x08006C48",
+      "end": "0x0800896C",
+      "status": "done",
+      "notes": "BG map layer scrolling, block rendering & durability state (7,460 B)"
+    },
+    {
+      "name": "charge_fx",
+      "src": "src/charge_fx.c",
+      "start": "0x080C204C",
+      "end": "0x080C2CCC",
+      "status": "done",
+      "notes": "Charge/spark/ring FX & GBP logo helper (3,200 B + 392 B .rodata)"
+    },
+    {
+      "name": "engine_0c428",
+      "src": "src/engine_0c428.c",
+      "start": "0x0800C428",
+      "end": "0x0800E508",
+      "status": "done",
+      "notes": "Room/camera/parallax/tilemap engine (8,416 B)"
+    },
+    {
+      "name": "game_state",
+      "src": "src/game_state.c",
+      "start": "0x08009878",
+      "end": "0x0800C428",
+      "status": "done",
+      "notes": "Core GameState machine, flags, items, menus & transitions (11,184 B)"
+    },
+    {
+      "name": "game_init",
+      "src": "src/game_init.c",
+      "start": "0x0800969C",
+      "end": "0x08009878",
+      "status": "done",
+      "notes": "MapLayer active/rect helpers, Task_CreateWithData/DestroyWithData, Game_StartNew/StartFirstMap/Continue (476 B, 12 funcs, 0 FAKEMATCH)"
+    },
+    {
+      "name": "map_table_tilemap",
+      "src": "src/map_table_tilemap.c",
+      "start": "0x08009138",
+      "end": "0x0800969C",
+      "status": "next",
+      "notes": "Tilemap block/table accessors (0x08009138..0x08009324) + tilemap rect updater (0x08009324..0x0800969C), closes gap toward map_layer"
+    },
+    {
+      "name": "map_break_blocks",
+      "src": "src/map_break_blocks.c",
+      "start": "0x0800896C",
+      "end": "0x08009138",
       "status": "queued",
-      "notes": "Nintendo MusicPlayer2000 C layer"
+      "notes": "Breakable block uncovering & metatile update helpers right after map_layer"
     }
   ]
 }

@@ -213,6 +213,8 @@ struct DebugWarp
 
 typedef s32 (*GameStateFunc)(struct Task *task, struct GameState *gs);
 
+extern struct GameState gGameState; // 0x020345C8
+
 void Game_StartMap(u8 map);
 void Demo_Task(struct Task *task, void *arg);
 void Demo_Start(void);

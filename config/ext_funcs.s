@@ -722,3 +722,15 @@
 
 .global Sub_0800701C
 .thumb_set Sub_0800701C, 0x0800701C
+
+.global Sub_0802C04C
+.thumb_set Sub_0802C04C, 0x0802C04C
+
+.global Sub_0802C16C
+.thumb_set Sub_0802C16C, 0x0802C16C
+
+.global Sub_08076330
+.thumb_set Sub_08076330, 0x08076330
+
+.global Sub_0808D2BC
+.thumb_set Sub_0808D2BC, 0x0808D2BC

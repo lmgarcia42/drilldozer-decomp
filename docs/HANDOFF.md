@@ -34,10 +34,10 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Check `docs/PROGRESS.md`** for exact matched byte counts and **`config/queue.json`** for the next `"status": "next"` or `"queued"` subsystem.
+- **Progress:** `60,408 / 1,026,256` bytes (`5.886%`) across 19 modules (latest: `game_init` `0x0800969C..0x08009878`, 476 B, 12 funcs, 0 FAKEMATCH). Next up in `config/queue.json`: `map_table_tilemap` (`0x08009138..0x0800969C`).
 - **Active Blockers:** None (check `docs/BLOCKERS.md` if created). Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
 - **Adding a module:** add `name/src/start/end` (plus optional `rodata_start/rodata_end` for split `.rodata` and `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.
 - **Zero-mutation flag test:** `tools/test_flags.py` writes a temporary `build/_test_flags_modules.json` and passes `--config` to `build_rom.py`, leaving `config/modules.json` untouched.
 - **Local-only files (gitignored):** `baserom.gba`, `tools/agbcc.exe`, `tools/agbcc/`. A fresh clone or worktree lacks them: copy them over, or rebuild agbcc with `tools/build_agbcc.bat`.
-- **Git:** `main` is pushed to `origin` (`lmgarcia42/drilldozer-decomp`). Check `git status` and commit every verified green match.
+- **Git:** `main` tracks `origin/main` (`lmgarcia42/drilldozer-decomp`). Check `git status` and commit every verified green match by explicit file path.

@@ -114,6 +114,19 @@
       ]
     },
     {
+      "name": "game_init",
+      "src": "src/game_init.c",
+      "start": "0x0800969C",
+      "end": "0x08009878",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "game_state",
       "src": "src/game_state.c",
       "start": "0x08009878",
