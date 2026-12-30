@@ -34,8 +34,8 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 ```
 
 ## 5. Current State & Next Up
-- **Progress:** `444,900 / 1,026,256` bytes (`43.352%`) across 98 modules (`docs/PROGRESS.md` is authoritative).
-- **Claude is currently driving** (Gemini quota out until ~13:27 EST 2026-12-30). Parallel workers own `0x08072100..0x08083EA0` (`build/w32..w34`) and `0x08083EA0..0x0808A130` (`build/w35`); do NOT touch their uncommitted `src/engine_72*`..`engine_8*` files from the hourly sprint.
+- **Progress:** `498,408 / 1,026,256` bytes (`48.566%`) across 110 modules (`docs/PROGRESS.md` is authoritative).
+- **Opus 5.5 via Antigravity is driving** (Claude Code limit until ~14:10, Gemini until ~13:27 EST 2026-12-30). Parallel workers own `0x0807642C..0x08078004` (`build/w32`), `0x0807BA04..0x0807BAD4` + `0x0807CC54..0x0807DF58` (`build/w33`), `0x080821B0..0x08083EA0` (`build/w34`), `0x08083EA0..0x0808A130` (`build/w35`); do NOT touch their uncommitted `src/engine_7*`/`engine_8*` files from the hourly sprint.
 - **Hourly sprint next:** `engine_1cf78` (`0x0801CF78..0x0801E004`, 4,236 B; split it), then the other gaps in `config/queue.json`. `engine_21b98` is done.
 - **Next parallel block:** `0x0808A130+`. Merge finished sandboxes with `python build/merge_w.py w26` (local helper), then run the full gate.
 - **Active Blockers:** `map_break_blocks` (`0x0800896C..0x08008DFC`, 2 funcs, 1,168 B) and `Sub_0800EBDC` (`0x0800EBDC..0x0800EC90`, 1 func, 180 B — `r5`/`r6` regalloc diff); see `docs/BLOCKERS.md`. Find non-natural matches with `grep -rn FAKEMATCH src`.

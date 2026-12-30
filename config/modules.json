@@ -1196,6 +1196,162 @@
       ]
     },
     {
+      "name": "engine_72100",
+      "src": "src/engine_72100.c",
+      "start": "0x08072100",
+      "end": "0x08073554",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_73554",
+      "src": "src/engine_73554.c",
+      "start": "0x08073554",
+      "end": "0x08074334",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_74334",
+      "src": "src/engine_74334.c",
+      "start": "0x08074334",
+      "end": "0x08075DA4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_75da4",
+      "src": "src/engine_75da4.c",
+      "start": "0x08075DA4",
+      "end": "0x0807642C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_78004",
+      "src": "src/engine_78004.c",
+      "start": "0x08078004",
+      "end": "0x08079818",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_79818",
+      "src": "src/engine_79818.c",
+      "start": "0x08079818",
+      "end": "0x0807B020",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7b020",
+      "src": "src/engine_7b020.c",
+      "start": "0x0807B020",
+      "end": "0x0807BA04",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7bad4",
+      "src": "src/engine_7bad4.c",
+      "start": "0x0807BAD4",
+      "end": "0x0807CC54",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7df58",
+      "src": "src/engine_7df58.c",
+      "start": "0x0807DF58",
+      "end": "0x0807EB3C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7eb3c",
+      "src": "src/engine_7eb3c.c",
+      "start": "0x0807EB3C",
+      "end": "0x0807FE6C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_7fe6c",
+      "src": "src/engine_7fe6c.c",
+      "start": "0x0807FE6C",
+      "end": "0x08080DE4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_80de4",
+      "src": "src/engine_80de4.c",
+      "start": "0x08080DE4",
+      "end": "0x080821B0",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",

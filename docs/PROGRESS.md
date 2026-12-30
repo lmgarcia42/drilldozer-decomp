@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 10:41
+- **Updated:** 2026-12-30 11:08
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **444,900 / 1,026,256 bytes (43.352%)** across **98** clean subsystem module(s)
+- **Matched Code:** **498,408 / 1,026,256 bytes (48.566%)** across **110** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -96,6 +96,18 @@
 | `engine_6f35c` | `src/engine_6f35c.c` | `0x0806F35C..0x08070368` | 4,108 | MATCH |
 | `engine_70368` | `src/engine_70368.c` | `0x08070368..0x08071454` | 4,332 | MATCH |
 | `engine_71454` | `src/engine_71454.c` | `0x08071454..0x08072100` | 3,244 | MATCH |
+| `engine_72100` | `src/engine_72100.c` | `0x08072100..0x08073554` | 5,204 | MATCH |
+| `engine_73554` | `src/engine_73554.c` | `0x08073554..0x08074334` | 3,552 | MATCH |
+| `engine_74334` | `src/engine_74334.c` | `0x08074334..0x08075DA4` | 6,768 | MATCH |
+| `engine_75da4` | `src/engine_75da4.c` | `0x08075DA4..0x0807642C` | 1,672 | MATCH |
+| `engine_78004` | `src/engine_78004.c` | `0x08078004..0x08079818` | 6,164 | MATCH |
+| `engine_79818` | `src/engine_79818.c` | `0x08079818..0x0807B020` | 6,152 | MATCH |
+| `engine_7b020` | `src/engine_7b020.c` | `0x0807B020..0x0807BA04` | 2,532 | MATCH |
+| `engine_7bad4` | `src/engine_7bad4.c` | `0x0807BAD4..0x0807CC54` | 4,480 | MATCH |
+| `engine_7df58` | `src/engine_7df58.c` | `0x0807DF58..0x0807EB3C` | 3,044 | MATCH |
+| `engine_7eb3c` | `src/engine_7eb3c.c` | `0x0807EB3C..0x0807FE6C` | 4,912 | MATCH |
+| `engine_7fe6c` | `src/engine_7fe6c.c` | `0x0807FE6C..0x08080DE4` | 3,960 | MATCH |
+| `engine_80de4` | `src/engine_80de4.c` | `0x08080DE4..0x080821B0` | 5,068 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
