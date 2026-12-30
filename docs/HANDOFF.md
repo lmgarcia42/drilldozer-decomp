@@ -38,6 +38,6 @@ python tools/build_rom.py                         # Full 8MB SHA-1 gate + update
 - **Active Blockers:** None (check `docs/BLOCKERS.md` if created). Find non-natural matches with `grep -rn FAKEMATCH src`.
 - **After a match:** set the module `"done"` and the following one `"next"` in `config/queue.json`, and tick `docs/ROADMAP.md`. If ranges disagree, `queue.json` wins; its queued ranges are estimates, so confirm with `--asm`.
 - **Adding a module:** add `name/src/start/end` (plus `cflags` if non-default) to `config/modules.json`; external callees go in `config/ext_funcs.s`.
-- **Interrupted `test_flags.py`:** it rewrites `config/modules.json` while running; if killed, check that module's `cflags`.
+- **Zero-mutation flag test:** `tools/test_flags.py` writes a temporary `build/_test_flags_modules.json` and passes `--config` to `build_rom.py`, leaving `config/modules.json` untouched.
 - **Local-only files (gitignored):** `baserom.gba`, `tools/agbcc.exe`, `tools/agbcc/`. A fresh clone or worktree lacks them: copy them over, or rebuild agbcc with `tools/build_agbcc.bat`.
-- **Git:** check `git status` first. As of 2026-12-29 there are no commits, so all work exists only in this working tree.
+- **Git:** `main` is pushed to `origin` (`lmgarcia42/drilldozer-decomp`). Check `git status` and commit every verified green match.

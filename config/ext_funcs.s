@@ -72,8 +72,20 @@
 .global Sub_080C2B94
 .thumb_set Sub_080C2B94, 0x080C2B94
 
-.global RumbleMgr_Init
-.thumb_set RumbleMgr_Init, 0x080C31FC
+.global Irq_SetTimer3Callback
+.thumb_set Irq_SetTimer3Callback, 0x08000508
+
+.global GbpRumble_InitA
+.thumb_set GbpRumble_InitA, 0x080C2CCC
+
+.global GbpRumble_InitB
+.thumb_set GbpRumble_InitB, 0x080C2CD8
+
+.global GbpRumble_SerialIsr
+.thumb_set GbpRumble_SerialIsr, 0x080C2D8C
+
+.global GbpRumble_Timer3Isr
+.thumb_set GbpRumble_Timer3Isr, 0x080C31C0
 
 .global Sub_0802C7E8
 .thumb_set Sub_0802C7E8, 0x0802C7E8

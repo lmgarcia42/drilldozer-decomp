@@ -21,6 +21,13 @@ PROVIDE(gVBlankReady       = 0x03005350);
 
 PROVIDE(gHeapBuffer        = 0x02000000);
 PROVIDE(gMainInitFlag      = 0x02034C50);
+PROVIDE(gRumbleCmd         = 0x020391C4);
+PROVIDE(gRumbleFlags       = 0x020391CC);
+PROVIDE(gRumbleTimers      = 0x020391CE);
+PROVIDE(gRumbleMode        = 0x020391D4);
+PROVIDE(gRumbleOnTime      = 0x020391D5);
+PROVIDE(gRumbleOffTime     = 0x020391D6);
+PROVIDE(gRumblePulse       = 0x020391D8);
 PROVIDE(gBootCheckResult   = 0x0203FFF8);
 PROVIDE(gColdBootFlag      = 0x0203FFFC);
 

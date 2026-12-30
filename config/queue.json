@@ -38,12 +38,28 @@
       "notes": "AgbMain, main frame loop, VBlank sync & IRQ init/callbacks (12 functions, 700 B)"
     },
     {
-      "name": "rumble_mgr",
-      "src": "src/rumble_mgr.c",
+      "name": "rumble_mgr_init",
+      "src": "src/rumble_mgr_init.c",
       "start": "0x080C31FC",
-      "end": "0x080C3740",
+      "end": "0x080C32B4",
+      "status": "done",
+      "notes": "RumbleMgr_Init (184 B, 100% natural C; routes to GBP Serial IRQ when BOOT_CHECK_REG & 1)"
+    },
+    {
+      "name": "rumble_mgr_ctrl",
+      "src": "src/rumble_mgr_ctrl.c",
+      "start": "0x080C3594",
+      "end": "0x080C376C",
+      "status": "done",
+      "notes": "RumbleMgr_StepPattern/StartPattern/StopAll/Enable/Disable/SetFlag4/ClearFlag4/IsGameBoyPlayer (472 B, 8 funcs, 100% natural C)"
+    },
+    {
+      "name": "rumble_mgr_update",
+      "src": "src/rumble_mgr_update.c",
+      "start": "0x080C32B4",
+      "end": "0x080C3594",
       "status": "next",
-      "notes": "High-level haptic/rumble pattern manager (calls Rumble_Init(3) at 0x080C3234 & Rumble_Start x5; routes to Game Boy Player Serial IRQ when gBootCheckResult & 1)"
+      "notes": "RumbleMgr_Update (736 B); merge with init+ctrl into src/rumble_mgr.c once matched"
     },
     {
       "name": "dma_core",
