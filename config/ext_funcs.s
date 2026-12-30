@@ -24,9 +24,6 @@
 .global InputReplay_LoadStream
 .thumb_set InputReplay_LoadStream, 0x080051C4
 
-.global Rng_Seed
-.thumb_set Rng_Seed, 0x080051C4
-
 .global Input_GetKeyState
 .thumb_set Input_GetKeyState, 0x08002DD0
 
@@ -81,9 +78,6 @@
 .global Sub_080A234C
 .thumb_set Sub_080A234C, 0x080A234C
 
-.global Sin
-.thumb_set Sin, 0x080050F4
-
 .global Sub_0800B234
 .thumb_set Sub_0800B234, 0x0800B234
 
@@ -125,3 +119,24 @@
 
 .global Dma_RequestCopy
 .thumb_set Dma_RequestCopy, 0x08001370
+
+.global __udivsi3
+.thumb_set __udivsi3, 0x080F91FC
+
+.global __umodsi3
+.thumb_set __umodsi3, 0x080F9274
+
+.global Sub_08002AB8
+.thumb_set Sub_08002AB8, 0x08002AB8
+
+.global Sub_080065D0
+.thumb_set Sub_080065D0, 0x080065D0
+
+.global Sub_080066B8
+.thumb_set Sub_080066B8, 0x080066B8
+
+.global Sub_08006724
+.thumb_set Sub_08006724, 0x08006724
+
+.global Sub_0800686C
+.thumb_set Sub_0800686C, 0x0800686C

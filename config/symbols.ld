@@ -62,3 +62,20 @@ PROVIDE(gTaskFreeIndex     = 0x02020D80);
 PROVIDE(gTaskListHead      = 0x02020D84);
 PROVIDE(gCurrentTask       = 0x02020D88);
 PROVIDE(gSoundMainDisabled = 0x02035890);
+
+/* math_rng */
+PROVIDE(gRngValue               = 0x03000A20);
+PROVIDE(gDma0Config             = 0x03000A28);
+PROVIDE(gDma0State              = 0x03000A34);
+PROVIDE(gSprites                = 0x02021848);
+PROVIDE(gSpriteOrder            = 0x02023048);
+PROVIDE(gSpriteAffineSlots      = 0x020231C8);
+PROVIDE(gSpriteUnk_020239C8     = 0x020239C8);
+PROVIDE(gSpriteAffineTablePtr   = 0x020239D0);
+PROVIDE(gSinTable               = 0x080FAC70);
+PROVIDE(gSinDegTable            = 0x080FAD70);
+PROVIDE(gSpriteAffineTableA     = 0x080FAF20);
+PROVIDE(gSpriteAffineReservedCount = 0x080FAF38);
+PROVIDE(gDefaultSprite          = 0x080FAF48);
+PROVIDE(gSpriteOamTemplates     = 0x080FAF78);
+PROVIDE(gSpriteAnimFuncs        = 0x080FAFD8);

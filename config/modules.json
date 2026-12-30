@@ -40,6 +40,19 @@
       "end": "0x08002DA0"
     },
     {
+      "name": "math_rng",
+      "src": "src/math_rng.c",
+      "start": "0x080050F4",
+      "end": "0x08005610",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "input_replay",
       "src": "src/input_replay.c",
       "start": "0x080C1F44",
