@@ -93,3 +93,40 @@ PROVIDE(gGbpState               = 0x030019F4);
 PROVIDE(gGbpLinkMode            = 0x030019F5);
 PROVIDE(gGbpDeviceParam         = 0x030019F8);
 PROVIDE(gRumblePort             = 0x020391C8);
+
+/* dma_heap */
+PROVIDE(gHeapAllocCount         = 0x02020D8C);
+PROVIDE(gHeapUsedBytes          = 0x02020D90);
+PROVIDE(gHeapFreeBytes          = 0x02020D94);
+PROVIDE(gHeapHead               = 0x02020D98);
+PROVIDE(gHeapPos                = 0x02020D9C);
+PROVIDE(gHeapSplitBlock         = 0x02020DA0);
+PROVIDE(gHeapStart              = 0x030008F4);
+PROVIDE(gHeapSize               = 0x030008F8);
+PROVIDE(gHeapCorruptBlock       = 0x030008FC);
+PROVIDE(gBgStates               = 0x03000900);
+PROVIDE(gBgDmaBusyBits          = 0x03000940);
+
+/* m4a (MusicPlayer2000) */
+PROVIDE(SoundMainRAM_Buffer       = 0x030042E8);
+PROVIDE(gSoundInfo                = 0x03005720);
+PROVIDE(gPokemonCrySongs          = 0x030066D0);
+PROVIDE(gPokemonCryMusicPlayers   = 0x03006740);
+PROVIDE(gMPlayJumpTable           = 0x030067C0);
+PROVIDE(gCgbChans                 = 0x03006850);
+PROVIDE(gPokemonCryTracks         = 0x03006950);
+PROVIDE(gPokemonCrySong           = 0x03006A90);
+PROVIDE(gMPlayMemAccArea          = 0x03006BD0);
+PROVIDE(gScaleTable               = 0x084F9AC8);
+PROVIDE(gFreqTable                = 0x084F9B7C);
+PROVIDE(gPcmSamplesPerVBlankTable = 0x084F9BAC);
+PROVIDE(gCgbScaleTable            = 0x084F9BC4);
+PROVIDE(gCgbFreqTable             = 0x084F9C48);
+PROVIDE(gNoiseTable               = 0x084F9C60);
+PROVIDE(gCgb3Vol                  = 0x084F9C9C);
+PROVIDE(gPokemonCrySongTemplate   = 0x084F9CE0);
+PROVIDE(gXcmdTable                = 0x084F9D14);
+PROVIDE(gMPlayTable               = 0x0850797C);
+PROVIDE(gSongTable                = 0x085079B8);
+PROVIDE(gNumMusicPlayers          = 5);
+PROVIDE(gMaxLines                 = 0);

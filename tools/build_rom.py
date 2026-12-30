@@ -55,10 +55,13 @@ def compile_module(mod, default_cflags, build_dir="build"):
     with open(i_path, "wb") as f:
         f.write(pp)
 
-    # 2. Compile with pret/agbcc
+    # 2. Compile with pret/agbcc (or per-module cc such as tools/old_agbcc.exe)
+    cc = mod.get("cc", AGBCC)
+    if not os.path.exists(cc):
+        sys.exit(f"ERROR: {cc} not found for module '{name}'.")
     env = os.environ.copy()
     env["PATH"] = r"C:\devkitPro\msys2\usr\bin;" + env.get("PATH", "")
-    res = subprocess.run([AGBCC] + cflags + ["-o", s_path, i_path], env=env, capture_output=True)
+    res = subprocess.run([cc] + cflags + ["-o", s_path, i_path], env=env, capture_output=True)
     if res.returncode != 0:
         sys.stderr.write(f"agbcc failed on {src}:\n{res.stderr.decode('utf-8', 'replace')}")
         sys.exit(res.returncode)

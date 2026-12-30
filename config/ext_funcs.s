@@ -18,17 +18,8 @@
 .global RegisterRamReset
 .thumb_set RegisterRamReset, 0x080F8718
 
-.global m4aSoundInit
-.thumb_set m4aSoundInit, 0x080F6F04
-
 .global InputReplay_LoadStream
 .thumb_set InputReplay_LoadStream, 0x080051C4
-
-.global Heap_Init
-.thumb_set Heap_Init, 0x080016B0
-
-.global Gfx_InitBgSystem
-.thumb_set Gfx_InitBgSystem, 0x08001800
 
 .global Sub_08015A08
 .thumb_set Sub_08015A08, 0x08015A08
@@ -93,15 +84,6 @@
 .global m4aSoundVSync
 .thumb_set m4aSoundVSync, 0x080F68A4
 
-.global m4aSoundMain
-.thumb_set m4aSoundMain, 0x080F6FB8
-
-.global Dma_ProcessRequests
-.thumb_set Dma_ProcessRequests, 0x080010F8
-
-.global Dma_RequestCopy
-.thumb_set Dma_RequestCopy, 0x08001370
-
 .global __udivsi3
 .thumb_set __udivsi3, 0x080F91FC
 
@@ -122,3 +104,45 @@
 
 .global Sub_0800686C
 .thumb_set Sub_0800686C, 0x0800686C
+
+.global LZ77UnCompWram
+.thumb_set LZ77UnCompWram, 0x080F8710
+
+.global umul3232H32
+.thumb_set umul3232H32, 0x080F5EE0
+
+.global SoundMain
+.thumb_set SoundMain, 0x080F5EF0
+
+.global SoundMainRAM
+.thumb_set SoundMainRAM, 0x080F5F74
+
+.global MPlayJumpTableCopy
+.thumb_set MPlayJumpTableCopy, 0x080F66E0
+
+.global MPlayMain
+.thumb_set MPlayMain, 0x080F68F0
+
+.global TrackStop
+.thumb_set TrackStop, 0x080F6B58
+
+.global ply_note
+.thumb_set ply_note, 0x080F6BCC
+
+.global ply_endtie
+.thumb_set ply_endtie, 0x080F6DD0
+
+.global ply_lfos
+.thumb_set ply_lfos, 0x080F6E38
+
+.global ply_mod
+.thumb_set ply_mod, 0x080F6E4C
+
+.global _call_via_r1
+.thumb_set _call_via_r1, 0x080F8FB8
+
+.global __divsi3
+.thumb_set __divsi3, 0x080F8FF0
+
+.global memcpy
+.thumb_set memcpy, 0x080FAA68

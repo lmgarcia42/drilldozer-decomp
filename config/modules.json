@@ -34,6 +34,19 @@
       ]
     },
     {
+      "name": "dma_heap",
+      "src": "src/dma_heap.c",
+      "start": "0x080010F8",
+      "end": "0x08002AB8",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "oam",
       "src": "src/oam.c",
       "start": "0x08002AB8",
@@ -107,6 +120,20 @@
       "src": "src/rumble_mgr.c",
       "start": "0x080C31FC",
       "end": "0x080C376C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "m4a",
+      "src": "src/m4a.c",
+      "start": "0x080F6E60",
+      "end": "0x080F86F0",
+      "cc": "tools/old_agbcc.exe",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",
