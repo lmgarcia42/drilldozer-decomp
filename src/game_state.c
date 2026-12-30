@@ -1830,7 +1830,7 @@ u8 Sub_0800B42C(struct GameState *gs)
 }
 
 // 0x0800B434
-u8 Sub_0800B434(struct GameState *gs)
+bool32 Sub_0800B434(struct GameState *gs)
 {
     return gs->unkF1;
 }

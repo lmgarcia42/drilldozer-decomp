@@ -306,17 +306,8 @@
 .global Sub_08007ECC
 .thumb_set Sub_08007ECC, 0x08007ECC
 
-.global Sub_0800E9AC
-.thumb_set Sub_0800E9AC, 0x0800E9AC
-
 .global Sub_08011FF0
 .thumb_set Sub_08011FF0, 0x08011FF0
-
-.global Sub_0800E508
-.thumb_set Sub_0800E508, 0x0800E508
-
-.global Sub_0800E81C
-.thumb_set Sub_0800E81C, 0x0800E81C
 
 .global Sub_0800E9E8
 .thumb_set Sub_0800E9E8, 0x0800E9E8

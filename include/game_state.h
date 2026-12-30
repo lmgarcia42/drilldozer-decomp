@@ -321,7 +321,7 @@ void Sub_0800B414(struct GameState *gs, u8 value);
 void Sub_0800B41C(struct GameState *gs, u8 value);
 u8 Sub_0800B424(struct GameState *gs);
 u8 Sub_0800B42C(struct GameState *gs);
-u8 Sub_0800B434(struct GameState *gs);
+bool32 Sub_0800B434(struct GameState *gs);
 u8 Sub_0800B43C(struct GameState *gs);
 u8 Sub_0800B444(struct GameState *gs);
 void Sub_0800B450(struct GameState *gs, u8 value);

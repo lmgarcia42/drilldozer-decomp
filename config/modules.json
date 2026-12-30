@@ -222,6 +222,19 @@
       ]
     },
     {
+      "name": "engine_0e508",
+      "src": "src/engine_0e508.c",
+      "start": "0x0800E508",
+      "end": "0x0800E9E8",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_0f07c",
       "src": "src/engine_0f07c.c",
       "start": "0x0800F07C",

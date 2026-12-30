@@ -185,9 +185,17 @@
       "name": "engine_0e508",
       "src": "src/engine_0e508.c",
       "start": "0x0800E508",
+      "end": "0x0800E9E8",
+      "status": "done",
+      "notes": "Complete 3-function room warp/door trigger detection & player hitbox helper (1,248 B, 100% natural C, 0 FAKEMATCH)"
+    },
+    {
+      "name": "engine_0e9e8",
+      "src": "src/engine_0e9e8.c",
+      "start": "0x0800E9E8",
       "end": "0x0800F07C",
       "status": "next",
-      "notes": "Contiguous gap between engine_0c428 and engine_0f07c (confirm slice boundaries with --asm)"
+      "notes": "Remaining contiguous gap between engine_0e508 and engine_0f07c (9 functions, 1,684 B; confirm slice boundaries with --asm)"
     }
   ]
 }
