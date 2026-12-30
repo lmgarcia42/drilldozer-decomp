@@ -226,15 +226,15 @@
       "src": "src/engine_11704.c",
       "start": "0x08011704",
       "end": "0x08011BA8",
-      "status": "next",
-      "notes": "Contiguous player/room accessor & event helpers slice (1,188 B; confirm boundaries with --asm)"
+      "status": "done",
+      "notes": "Complete 73-function player/room accessor, position/hitbox query, event/flag bit helper & drill SFX trigger module (1,188 B, 100% natural C, 0 FAKEMATCH)"
     },
     {
       "name": "engine_11ba8",
       "src": "src/engine_11ba8.c",
       "start": "0x08011BA8",
       "end": "0x08012008",
-      "status": "queued",
+      "status": "next",
       "notes": "Final contiguous slice before engine_12000 (1,120 B; confirm boundaries with --asm)"
     }
   ]

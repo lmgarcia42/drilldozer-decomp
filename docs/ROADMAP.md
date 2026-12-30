@@ -19,7 +19,7 @@ This project deliberately avoids the pitfalls of previous AI-only GBA decomps:
 - [x] `sprite_core` + `map_layer` (`0x08005610–0x08006BF4`, `0x08006C48–0x0800896C`, 13,064 B) — Sprite engine & BG map layer renderer
 - [x] `map_break_tiles` + `map_table_tilemap` (`0x08008DFC–0x0800969C`, 2,208 B) — Breakable-block damage-stage metatile lookup, special linked-layer blocks, map/parallax table accessors & clipped tilemap edge updater
 - [x] `game_init` + `game_state` + `engine_0c428` + `engine_0e508` + `engine_0e9e8` + `engine_0ec90` (`0x0800969C–0x0800EBDC`, `0x0800EC90–0x0800F07C`, 22,828 B) — Map/task/game startup helpers, core `GameState` machine, room engine, door/warp resolution & breakable-block dispatch
-- [x] `engine_0f07c` + `engine_11338` (`0x0800F07C–0x08011704`, 9,864 B) — Block collisions, line probes, screen shake, player lifecycle & camera scroll clamping
+- [x] `engine_0f07c` + `engine_11338` + `engine_11704` (`0x0800F07C–0x08011BA8`, 11,052 B) — Block collisions, line probes, screen shake, player lifecycle, camera scroll clamping & player/room accessors/SFX helpers
 - [x] `charge_fx` + `gbp_rumble` + `rumble_mgr` (`0x080C204C–0x080C376C`, 5,920 B + 400 B `.rodata`) — Charge FX, Game Boy Player serial rumble & 3-gear drill haptic manager
 - [x] `agb_flash` + `sram_lib` (`0x080F8750–0x080F8DE4`, 1,684 B + 140 B `.rodata`) — Nintendo AGB Flash & SRAM libraries (`-O1`, 21 funcs, 0 FAKEMATCH)
 - [x] `m4a_audio` (`0x080F6E60–0x080F86F0`, 6,288 B via `old_agbcc`) — Nintendo MusicPlayer2000 C layer
