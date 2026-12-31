@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 16:36
+- **Updated:** 2026-12-30 19:17
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **606,352 / 1,026,256 bytes (59.084%)** across **162** clean subsystem module(s)
+- **Matched Code:** **624,504 / 1,026,256 bytes (60.853%)** across **168** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -133,7 +133,9 @@
 | `engine_869a0` | `src/engine_869a0.c` | `0x080869A0..0x08086A04` | 100 | MATCH |
 | `engine_86a04` | `src/engine_86a04.c` | `0x08086A04..0x080870B0` | 1,708 | MATCH |
 | `engine_870b0` | `src/engine_870b0.c` | `0x080870B0..0x0808738C` | 732 | MATCH |
+| `engine_8738c` | `src/engine_8738c.c` | `0x0808738C..0x080880B0` | 3,364 | MATCH |
 | `engine_880b0` | `src/engine_880b0.c` | `0x080880B0..0x0808810C` | 92 | MATCH |
+| `engine_8810c` | `src/engine_8810c.c` | `0x0808810C..0x08088390` | 644 | MATCH |
 | `engine_88390` | `src/engine_88390.c` | `0x08088390..0x08088DB0` | 2,592 | MATCH |
 | `engine_88db0` | `src/engine_88db0.c` | `0x08088DB0..0x080894DC` | 1,836 | MATCH |
 | `engine_8a790` | `src/engine_8a790.c` | `0x0808A790..0x0808BBFC` | 5,228 | MATCH |
@@ -160,6 +162,10 @@
 | `engine_9a0dc` | `src/engine_9a0dc.c` | `0x0809A0DC..0x0809A938` | 2,140 | MATCH |
 | `engine_9a938` | `src/engine_9a938.c` | `0x0809A938..0x0809B6C4` | 3,468 | MATCH |
 | `engine_9b6c4` | `src/engine_9b6c4.c` | `0x0809B6C4..0x0809BF10` | 2,124 | MATCH |
+| `engine_9bf10` | `src/engine_9bf10.c` | `0x0809BF10..0x0809CA2C` | 2,844 | MATCH |
+| `engine_9ca2c` | `src/engine_9ca2c.c` | `0x0809CA2C..0x0809DCF4` | 4,808 | MATCH |
+| `engine_a1ee8` | `src/engine_a1ee8.c` | `0x080A1EE8..0x080A2370` | 1,160 | MATCH |
+| `engine_a2370` | `src/engine_a2370.c` | `0x080A2370..0x080A3844` | 5,332 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |

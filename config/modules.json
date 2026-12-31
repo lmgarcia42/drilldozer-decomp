@@ -1679,10 +1679,36 @@
       ]
     },
     {
+      "name": "engine_8738c",
+      "src": "src/engine_8738c.c",
+      "start": "0x0808738C",
+      "end": "0x080880B0",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_880b0",
       "src": "src/engine_880b0.c",
       "start": "0x080880B0",
       "end": "0x0808810C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_8810c",
+      "src": "src/engine_8810c.c",
+      "start": "0x0808810C",
+      "end": "0x08088390",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",
@@ -2027,6 +2053,58 @@
       "src": "src/engine_9b6c4.c",
       "start": "0x0809B6C4",
       "end": "0x0809BF10",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_9bf10",
+      "src": "src/engine_9bf10.c",
+      "start": "0x0809BF10",
+      "end": "0x0809CA2C",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_9ca2c",
+      "src": "src/engine_9ca2c.c",
+      "start": "0x0809CA2C",
+      "end": "0x0809DCF4",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_a1ee8",
+      "src": "src/engine_a1ee8.c",
+      "start": "0x080A1EE8",
+      "end": "0x080A2370",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
+      "name": "engine_a2370",
+      "src": "src/engine_a2370.c",
+      "start": "0x080A2370",
+      "end": "0x080A3844",
       "cflags": [
         "-mthumb-interwork",
         "-Wimplicit",
