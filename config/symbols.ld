@@ -311,7 +311,7 @@ PROVIDE(gUnk_0822829C = 0x0822829C);
 PROVIDE(gRewards                = 0x030012A0);
 PROVIDE(gRisingItem             = 0x030012A4);
 PROVIDE(gRewardScreenFuncs      = 0x0823E1E4);
-PROVIDE(gUnk_0203587C           = 0x0203587C);
+PROVIDE(gEnergyHud              = 0x0203587C);
 PROVIDE(gUnk_02035880           = 0x02035880);
 PROVIDE(gUnk_08233F68           = 0x08233F68);
 PROVIDE(gUnk_0823494C           = 0x0823494C);
@@ -1679,6 +1679,13 @@ PROVIDE(gHitGauge = 0x02035878);
 PROVIDE(gGaugePartAnims = 0x08236F6C);
 PROVIDE(gGaugePartFrames = 0x08236F9C);
 PROVIDE(gGaugeTiles = 0x08236FE4);
+PROVIDE(gEnergyHudPalette = 0x08237144);
+PROVIDE(gEnergyHudFrameTiles = 0x08237184);
+PROVIDE(gEnergyHudBarTiles = 0x08237384);
+PROVIDE(gEnergyHudLabelTiles = 0x08237504);
+PROVIDE(gEnergyHudFullTankTiles = 0x08237784);
+PROVIDE(gEnergyHudEmptyTankTiles = 0x082377A4);
+PROVIDE(gUnk_082EBDA0 = 0x082EBDA0);
 
 /* Merged from w32 */
 PROVIDE(gUnk_083634A4 = 0x083634A4);

@@ -397,6 +397,21 @@
       ]
     },
     {
+      "name": "engine_1d940",
+      "src": "src/engine_1d940.c",
+      "start": "0x0801D940",
+      "end": "0x0801E004",
+      "rodata_start": "0x082377D0",
+      "rodata_end": "0x08237800",
+      "cflags": [
+        "-mthumb-interwork",
+        "-Wimplicit",
+        "-Wparentheses",
+        "-O2",
+        "-fhex-asm"
+      ]
+    },
+    {
       "name": "engine_1e004",
       "src": "src/engine_1e004.c",
       "start": "0x0801E004",

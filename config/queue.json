@@ -274,15 +274,15 @@
       "src": "src/engine_1d940.c",
       "start": "0x0801D940",
       "end": "0x0801E004",
-      "status": "next",
-      "notes": "Rest of the gap (1,732 B); looks like a second gauge built like engine_1d460 (level = value * 700 / max, 24-frame drain), likely the player energy bar"
+      "status": "done",
+      "notes": "Energy bar and energy tank HUD (17 functions, 1,732 B .text + 48 B .rodata at 0x082377D0..0x08237800, 0 FAKEMATCH)"
     },
     {
       "name": "engine_18e94",
       "src": "src/engine_18e94.c",
       "start": "0x08018E94",
       "end": "0x0801A004",
-      "status": "queued",
+      "status": "next",
       "notes": "Gap between matched modules; take ~300-1500 B per sprint and split as needed"
     },
     {

@@ -5,6 +5,7 @@
 #include "irq_dma.h"
 #include "map_layer.h"
 #include "engine_0f07c.h"
+#include "engine_1d940.h"
 
 // Reward sprites that fly out of a boss or a chest, the banners shown with
 // them, and the full screen BG1 effect played behind the banners.
@@ -27,14 +28,6 @@
 // Return values of the RewardScreen mode functions (else: the next mode)
 #define REWARD_SCREEN_STAY    3
 #define REWARD_SCREEN_END     4
-
-// Sprites and scroll position of the HUD part handled by the previous file
-struct HudGroup
-{
-    /* 0x00 */ u8 unk00[0x18];
-    /* 0x18 */ struct MapOffset offset;
-    /* 0x1C */ struct SpriteObj *sprites[6];
-};
 
 // Palette tint that pulses between 0 and 16
 struct ScreenPulse
@@ -165,7 +158,6 @@ struct RisingItem
 
 typedef u32 (*RewardScreenFunc)(struct RewardScreen *screen);
 
-extern struct HudGroup *gUnk_0203587C;                      // 0x0203587C
 extern u8 gUnk_02035880;                                    // 0x02035880 (reward sequence running)
 extern struct RewardManager *gRewards;                      // 0x030012A0
 extern struct RisingItem *gRisingItem;                      // 0x030012A4

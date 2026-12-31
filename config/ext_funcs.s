@@ -412,12 +412,6 @@
 .thumb_set Sub_08019D9C, 0x08019D9C
 
 
-.global Sub_0801DE88
-.thumb_set Sub_0801DE88, 0x0801DE88
-
-.global Sub_0801DF44
-.thumb_set Sub_0801DF44, 0x0801DF44
-
 
 
 
@@ -691,8 +685,6 @@
 .thumb_set Sub_080D31DC, 0x080D31DC
 .global Sub_080E44D4
 .thumb_set Sub_080E44D4, 0x080E44D4
-.global Sub_0801DFE4
-.thumb_set Sub_0801DFE4, 0x0801DFE4
 .global Sub_080EDB80
 .thumb_set Sub_080EDB80, 0x080EDB80
 .global Sub_080EDBA8

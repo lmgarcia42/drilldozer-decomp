@@ -59,8 +59,6 @@ u8 Sub_08019B88(void);                                                          
 void Sub_08019D3C(const u16 *colors, u16 offset, u32 size);
 void Sub_08019D9C(s32 offset, s32 count, u8 level, s32 color);                      // Blend palette
 void Sub_0801B07C(struct SpriteObj *sprite, const void *tiles);
-void Sub_0801DE88(s16 amount);
-void Sub_0801DF44(s32 arg);
 s32 Sub_08020DB0(struct Room *room);
 s32 Sub_08020E44(struct Room *room);
 void Sub_08020E54(s32 arg);
@@ -92,22 +90,22 @@ void Sub_0809A7D0(struct SpriteObj *sprite, s32 applyOnly);
 
 void Sub_0801E004(u32 hidden)
 {
-    gUnk_0203587C->sprites[2]->hidden = hidden;
-    gUnk_0203587C->sprites[3]->hidden = hidden;
+    gEnergyHud->sprites[2]->hidden = hidden;
+    gEnergyHud->sprites[3]->hidden = hidden;
 }
 
 void Sub_0801E018(const struct MapOffset *offset)
 {
     u32 i;
 
-    if (gUnk_0203587C != NULL)
+    if (gEnergyHud != NULL)
     {
         for (i = 0; i < 6; i++)
         {
-            gUnk_0203587C->sprites[i]->offsetX = offset->x;
-            gUnk_0203587C->sprites[i]->offsetY = offset->y;
+            gEnergyHud->sprites[i]->offsetX = offset->x;
+            gEnergyHud->sprites[i]->offsetY = offset->y;
         }
-        gUnk_0203587C->offset = *offset;
+        gEnergyHud->offset = *offset;
     }
 }
 
