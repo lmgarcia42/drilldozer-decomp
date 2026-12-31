@@ -33,3 +33,7 @@ Functions time-boxed after 6 edit/build attempts. Keep entries concise (address,
 - `Sub_08092EDC` (92 B): `r1`/`r3` (`pos = 0`) and `r2`/`r3` (`i` vs `enemy->typeId`) swapped.
 - `Sub_08093BA4` (332 B): 4 B too long; `s16 y = Sub_08094304(data)` gets an extra register copy.
 - `Sub_08094260` (164 B): `r6`/`r7` swapped between `y` and `&view`.
+
+## `Sub_080A0284` (660 B, from W39) & `Sub_080A4F40` (420 B, from W40)
+- **`Sub_080A0284`** (`0x080A0284..0x080A0518`, draws the on-screen part of a tilemap; draft `build/w39/t/A0284_draft.c`): ORIG keeps an early tile X/Y calculation with two dead `lsls`, which agbcc deletes from ours; register allocation differs from there on.
+- **`Sub_080A4F40`** (`0x080A4F40..0x080A50E4`; draft `build/w40/sub_080a4f40_draft.c`): ORIG keeps a second copy of the sprite pointer and computes `&menu->icons[i][j]` between the sign extension of `x` and the `+ 8`; only registers and stack slots differ.

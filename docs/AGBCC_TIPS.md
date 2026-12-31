@@ -16,3 +16,5 @@
 7. **A call result compared twice against the same big constant:** if your build compares the second result with the first one's register, reuse one variable for both results (`index = A(); if (index == X) { index = B(); ...`) (`Sub_0801D1A0`).
 8. **Loop body blocks laid out in the wrong order around `return i`:** invert the test (`if (a != b) { cleanup; return NONE; } return i;`) (`Sub_0801D2E0`).
 9. **ROM reloads a table address inside a loop, yours hoists it (all registers shifted by one):** keep the loop's base values in `s16` locals set in the `for` init and index with `arr[i]` instead of a moving pointer (`Sub_0801D590`).
+10. **ROM copies a pointer in the loop preheader and bumps it right after each use:** index with a counter that has its own `++` after each call (`&top[n]`, then `n++`), one counter per pointer. A `break` that turns the loop upside down: use `goto` past the loop (`Sub_0801DA84`).
+11. **Only the stack slots of spilled values are permuted:** the order depends on expression hashing; try equivalent address expressions (`OBJ(tile) + 4` instead of `top + 4`) (`Sub_0801DA84`).

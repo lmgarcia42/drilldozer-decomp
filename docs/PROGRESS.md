@@ -1,8 +1,8 @@
 # Drill Dozer (USA, V49E) — Verified Decompilation Progress
 
-- **Updated:** 2026-12-30 20:28
+- **Updated:** 2026-12-30 20:32
 - **Full-ROM Check:** `MATCH` (`8388608` bytes, SHA-1 `c1058cc2482b91204100cc8515da99aeb06773f5`)
-- **Matched Code:** **631,680 / 1,026,256 bytes (61.552%)** across **171** clean subsystem module(s)
+- **Matched Code:** **713,844 / 1,026,256 bytes (69.558%)** across **197** clean subsystem module(s)
 
 | Module | Source | ROM Range | Bytes | Status |
 |---|---|---|---:|---|
@@ -167,8 +167,34 @@
 | `engine_9b6c4` | `src/engine_9b6c4.c` | `0x0809B6C4..0x0809BF10` | 2,124 | MATCH |
 | `engine_9bf10` | `src/engine_9bf10.c` | `0x0809BF10..0x0809CA2C` | 2,844 | MATCH |
 | `engine_9ca2c` | `src/engine_9ca2c.c` | `0x0809CA2C..0x0809DCF4` | 4,808 | MATCH |
+| `engine_9dcf4` | `src/engine_9dcf4.c` | `0x0809DCF4..0x0809F844` | 6,992 | MATCH |
+| `engine_9f844` | `src/engine_9f844.c` | `0x0809F844..0x080A0284` | 2,624 | MATCH |
+| `engine_a0518` | `src/engine_a0518.c` | `0x080A0518..0x080A0AB8` | 1,440 | MATCH |
+| `engine_a0ab8` | `src/engine_a0ab8.c` | `0x080A0AB8..0x080A0BF8` | 320 | MATCH |
+| `engine_a0bf8` | `src/engine_a0bf8.c` | `0x080A0BF8..0x080A1EE8` | 4,848 | MATCH |
 | `engine_a1ee8` | `src/engine_a1ee8.c` | `0x080A1EE8..0x080A2370` | 1,160 | MATCH |
 | `engine_a2370` | `src/engine_a2370.c` | `0x080A2370..0x080A3844` | 5,332 | MATCH |
+| `engine_a3844` | `src/engine_a3844.c` | `0x080A3844..0x080A4F40` | 5,884 | MATCH |
+| `engine_a50e4` | `src/engine_a50e4.c` | `0x080A50E4..0x080A52E4` | 512 | MATCH |
+| `engine_a52e4` | `src/engine_a52e4.c` | `0x080A52E4..0x080A6820` | 5,436 | MATCH |
+| `engine_a6820` | `src/engine_a6820.c` | `0x080A6820..0x080A7014` | 2,036 | MATCH |
+| `engine_a7014` | `src/engine_a7014.c` | `0x080A7014..0x080A7E34` | 3,616 | MATCH |
+| `engine_a7e34` | `src/engine_a7e34.c` | `0x080A7E34..0x080A8064` | 560 | MATCH |
+| `engine_a8064` | `src/engine_a8064.c` | `0x080A8064..0x080A9CF8` | 7,316 | MATCH |
+| `engine_a9cf8` | `src/engine_a9cf8.c` | `0x080A9CF8..0x080AB1CC` | 5,332 | MATCH |
+| `engine_ab1cc` | `src/engine_ab1cc.c` | `0x080AB1CC..0x080ABC2C` | 2,656 | MATCH |
+| `engine_abc2c` | `src/engine_abc2c.c` | `0x080ABC2C..0x080AC084` | 1,112 | MATCH |
+| `engine_ac084` | `src/engine_ac084.c` | `0x080AC084..0x080AD21C` | 4,504 | MATCH |
+| `engine_ad21c` | `src/engine_ad21c.c` | `0x080AD21C..0x080AD5EC` | 976 | MATCH |
+| `engine_ad5ec` | `src/engine_ad5ec.c` | `0x080AD5EC..0x080ADDF8` | 2,060 | MATCH |
+| `engine_addf8` | `src/engine_addf8.c` | `0x080ADDF8..0x080AEFC0` | 4,552 | MATCH |
+| `engine_aefc0` | `src/engine_aefc0.c` | `0x080AEFC0..0x080AFAE4` | 2,852 | MATCH |
+| `engine_afae4` | `src/engine_afae4.c` | `0x080AFAE4..0x080B1850` | 7,532 | MATCH |
+| `engine_b1850` | `src/engine_b1850.c` | `0x080B1850..0x080B2254` | 2,564 | MATCH |
+| `engine_b2254` | `src/engine_b2254.c` | `0x080B2254..0x080B27CC` | 1,400 | MATCH |
+| `engine_b27cc` | `src/engine_b27cc.c` | `0x080B27CC..0x080B2E54` | 1,672 | MATCH |
+| `engine_b2e54` | `src/engine_b2e54.c` | `0x080B2E54..0x080B342C` | 1,496 | MATCH |
+| `engine_b342c` | `src/engine_b342c.c` | `0x080B342C..0x080B3B7C` | 1,872 | MATCH |
 | `input_replay` | `src/input_replay.c` | `0x080C1F44..0x080C204C` | 264 | MATCH |
 | `charge_fx` | `src/charge_fx.c` | `0x080C204C..0x080C2CCC` | 3,200 | MATCH |
 | `gbp_rumble` | `src/gbp_rumble.c` | `0x080C2CCC..0x080C31FC` | 1,328 | MATCH |
