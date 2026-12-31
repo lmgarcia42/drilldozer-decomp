@@ -867,8 +867,6 @@
 .thumb_set Sub_080E76E0, 0x080E76E0
 .global Sub_080E7718
 .thumb_set Sub_080E7718, 0x080E7718
-.global Sub_08086050
-.thumb_set Sub_08086050, 0x08086050
 .global Sub_080ABAFC
 .thumb_set Sub_080ABAFC, 0x080ABAFC
 .global Sub_080ABBC0
@@ -877,8 +875,6 @@
 .thumb_set Sub_080C1C4C, 0x080C1C4C
 
 /* Merged from w35, w39, w40 */
-.global Sub_080894DC
-.thumb_set Sub_080894DC, 0x080894DC
 .global Sub_080C1EE8
 .thumb_set Sub_080C1EE8, 0x080C1EE8
 .global Sub_0809F7B8
@@ -939,3 +935,5 @@
 .thumb_set Sub_080A4F40, 0x080A4F40
 .global Sub_080A50E4
 .thumb_set Sub_080A50E4, 0x080A50E4
+
+/* Merged from w35 */

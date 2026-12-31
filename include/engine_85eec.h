@@ -80,7 +80,7 @@ void Sub_08085EEC(struct Enemy *enemy, const struct EnemySpawn *spawn);
 void Sub_08085F2C(struct GameState *gs);
 void Sub_08085F74(struct Task *task, void *arg);
 u32 Sub_08086030(struct BombThrower *thrower);
-u32 Sub_08086050(struct BombThrower *thrower);    // not decompiled
+u32 Sub_08086050(struct BombThrower *thrower);
 u32 Sub_080862E0(struct BombThrower *thrower);
 u32 Sub_08086424(struct BombThrower *thrower);
 u32 Sub_0808647C(struct BombThrower *thrower);
