@@ -15,7 +15,8 @@ This project runs across **two frontier providers** in T3 Code:
 - **Bidirectional Failover Rule:**
   - If **Gemini Neon** hits quota/rate limits, **Claude Opus 5.6** takes over the hourly sprint directly by reading this file + `config/queue.json` + `docs/AGBCC_TIPS.md` + `docs/PROGRESS.md`.
   - If **Claude Opus 5.6** hits quota/rate limits, **Gemini Neon** takes over identically.
-- **Cross-Model Validation Rule:** After landing new matched subsystem(s), delegate a concise independent verification/review task to the *other* model (Opus 5.6 when Neon builds, or Neon when Opus builds) to:
+- **Gemini review is DEFERRED (user request, 2026-12-30).** Do not start or queue any Gemini verification until the user asks for it again, even once its quota is back. The full ROM gate still applies to every commit. Already sent to Gemini: `471c738`, `ecc19d1`; later commits are the review backlog.
+- **Cross-Model Validation Rule (suspended, see above):** After landing new matched subsystem(s), delegate a concise independent verification/review task to the *other* model (Opus 5.6 when Neon builds, or Neon when Opus builds) to:
   1. Re-run `python tools/build_rom.py` and verify 100% byte-identical SHA-1.
   2. Audit struct cleanliness (no stub soup / conflicting view structs), `config/ext_funcs.s` `.thumb_set` hygiene, and `.gitignore` safety.
   3. Catch any missed compiler-flag optimizations or edge cases.
